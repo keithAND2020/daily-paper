@@ -29,7 +29,7 @@ a:hover { color: var(--hover); }
 h1, h2, h3, h4, p, figure, dl, dd { margin: 0; }
 h1, h2, h3, h4 { line-height: 1.35; }
 p, dd, h3 { overflow-wrap: anywhere; }
-.wrap { width: min(74rem, calc(100% - 3rem)); margin-inline: auto; }
+.wrap { width: min(150rem, calc(100% - clamp(2rem, 3.4vw, 5rem))); margin-inline: auto; }
 .meta { color: var(--muted); font-size: .89rem; }
 .eyebrow { color: var(--accent); font-size: .82rem; font-weight: 750; }
 .skip { position: fixed; z-index: 2; left: 1rem; top: 1rem; padding: .5rem 1rem; background: var(--white); transform: translateY(-180%); }
@@ -145,12 +145,12 @@ p, dd, h3 { overflow-wrap: anywhere; }
 .archive-row time { color: var(--ink); font-variant-numeric: tabular-nums; font-weight: 800; }
 .archive-count { color: var(--muted); font-size: .86rem; white-space: nowrap; }
 
-.issue-heading { min-height: 15rem; margin-block: 1.6rem 1.5rem; }
+.issue-heading { min-height: clamp(15rem, 20vw, 24rem); margin-block: 1.6rem 1.5rem; }
 .issue-heading-copy { padding: clamp(1.1rem, 3.5vw, 2.65rem); }
 .issue-heading h1 { font-size: clamp(2.25rem, 6vw, 4.45rem); margin-block: .22rem; }
 .issue-heading .button { margin-top: .8rem; }
-.issue-cover { position: absolute; inset: 0 0 0 auto; width: 57.5%; --art-position: 65% 43%; }
-.issue-layout { display: grid; grid-template-columns: minmax(10rem, 12.25rem) minmax(0, 1fr); align-items: start; gap: clamp(1.15rem, 3vw, 2.15rem); margin-block: 1.65rem 3rem; }
+.issue-cover { position: absolute; inset: 0 0 0 auto; width: 57.5%; --art-position: 65% 14%; }
+.issue-layout { display: grid; grid-template-columns: clamp(10rem, 12vw, 13rem) minmax(0, 1fr); align-items: start; gap: clamp(1rem, 1.5vw, 1.75rem); margin-block: 1.65rem 3rem; }
 .issue-nav { position: sticky; top: 1rem; background: var(--white); border: 1px solid var(--line); padding: .85rem .85rem .65rem; border-radius: .9rem; }
 .issue-nav ul { list-style: none; margin: .38rem 0 0; padding: 0; }
 .issue-nav a { display: flex; gap: .6rem; align-items: center; border-radius: .4rem; padding: .35rem .25rem; font-size: .88rem; text-decoration: none; }

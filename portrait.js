@@ -1,5 +1,5 @@
-// Landmarks use a 960 x 640 reference frame. The closed outline pins the outer
-// ring of each subject. Head and hair fields taper continuously inside it.
+// Landmarks use a 960 x 640 reference frame. The full silhouette sways about
+// its seated base. Local breathing, head tilt and hair lag ride on that motion.
 (() => {
   const fromScript = document.currentScript.src;
   const BW = 960, BH = 640, columns = 96, rows = 64;
@@ -12,15 +12,15 @@
   }
   const rigs = {
     cover: [{ head: [648,148,142,164], chest: [727,348,185,132], hair: [545,257,58,107],
-      outline: [[493,185],[503,92],[570,26],[694,7],[766,28],[813,100],[800,193],[824,219],[887,230],[943,344],[951,465],[867,493],[748,447],[670,466],[553,431],[491,372],[481,308],[515,235]] }],
+      outline: [[493,185],[503,92],[570,26],[694,7],[766,28],[813,100],[800,193],[824,219],[887,230],[962,379],[962,544],[882,554],[750,547],[663,525],[627,501],[589,466],[551,430],[480,408],[430,498],[426,474],[455,395],[458,368],[450,343],[481,308],[515,235]] }],
     reconstruction: [{ head: [793,198,139,139], chest: [862,354,119,118], hair: [890,256,85,93],
-      outline: [[653,206],[673,139],[723,92],[791,79],[851,96],[906,137],[940,162],[953,193],[946,230],[934,248],[963,272],[963,407],[901,403],[837,457],[779,478],[730,416],[749,346],[758,301],[723,289],[699,261],[686,236],[671,239]] }],
+      outline: [[653,206],[673,139],[723,92],[791,79],[851,96],[906,137],[940,162],[953,193],[946,230],[934,248],[963,272],[963,358],[923,376],[885,426],[855,495],[808,570],[756,567],[678,542],[641,532],[611,520],[558,493],[547,475],[584,445],[621,461],[639,425],[657,384],[667,345],[676,304],[698,271],[686,236],[671,239]] }],
     'detection-tracking': [{ head: [215,201,140,125], chest: [138,378,130,130], hair: [96,289,80,120],
       outline: [[1,438],[15,330],[43,279],[74,248],[66,204],[89,167],[125,143],[151,109],[211,88],[267,88],[306,108],[335,149],[344,199],[320,229],[323,258],[309,283],[267,290],[242,324],[264,379],[293,451],[244,511],[158,531],[37,541],[-2,528]] }],
     agents: [{ head: [619,163,163,155], chest: [746,307,133,105], hair: [504,250,55,104],
-      outline: [[462,140],[490,79],[563,39],[598,6],[668,-5],[710,10],[750,58],[756,101],[781,143],[785,184],[809,206],[836,218],[866,259],[891,325],[861,344],[808,348],[752,371],[694,332],[629,318],[598,307],[553,326],[510,349],[477,331],[479,258],[498,225],[470,211]] }],
+      outline: [[462,140],[490,79],[563,39],[598,6],[668,-5],[710,10],[750,58],[756,101],[781,143],[785,184],[809,206],[836,218],[866,259],[891,325],[851,333],[787,351],[730,396],[729,466],[746,540],[579,534],[523,502],[552,462],[584,416],[601,384],[566,371],[582,329],[551,326],[510,349],[477,331],[479,258],[498,225],[470,211]] }],
     'food-ai': [{ head: [383,116,148,153], chest: [242,243,121,111], hair: [285,113,65,78],
-      outline: [[230,113],[242,64],[271,37],[289,22],[315,-4],[466,-4],[503,35],[531,100],[530,159],[506,201],[518,232],[472,245],[415,239],[370,259],[315,311],[245,359],[161,364],[118,325],[145,237],[177,183],[214,160],[255,155]] }],
+      outline: [[230,113],[242,64],[271,37],[289,22],[315,-4],[466,-4],[503,35],[531,100],[530,159],[506,201],[518,232],[472,245],[451,254],[414,271],[403,324],[359,359],[375,397],[336,445],[222,466],[171,480],[122,460],[100,397],[111,342],[132,274],[145,237],[177,183],[214,160],[255,155]] }],
     conference: [{ head: [395,117,55,52], chest: [392,184,57,37], hair: [363,116,25,33], gain: .58,
       outline: [[336,221],[351,168],[373,149],[347,143],[340,112],[352,84],[380,73],[414,72],[437,84],[446,110],[434,145],[421,155],[448,180],[441,190],[391,205]] },
       spectator(39,485,65), spectator(217,507,64), spectator(759,503,65), spectator(935,515,62)],
@@ -36,22 +36,35 @@
       const t = Math.min(1, Math.max(0, ((x-ax)*dx + (y-ay)*dy)/(dx*dx + dy*dy)));
       distance = Math.min(distance, Math.hypot(x-ax-t*dx, y-ay-t*dy));
     }
-    return inside ? smooth(distance/17) : 0;
+    // Blend into a narrow band outside the outline so the outline moves too.
+    return smooth(((inside ? distance : -distance) + 22) / 29);
   }
   const meshes = new Map();
   function meshFor(key) {
     if (meshes.has(key)) return meshes.get(key);
+    const subjects = rigs[key].map(rig => {
+      const xs = rig.outline.map(p => p[0]), ys = rig.outline.map(p => p[1]);
+      return { rig, left: Math.min(...xs)-22, right: Math.max(...xs)+22,
+        top: Math.min(...ys), base: Math.max(...ys) };
+    });
     const vertices = [];
     for (let j = 0; j <= rows; j++) for (let i = 0; i <= columns; i++) {
       const u = i/columns, v = j/rows, x = u*BW, y = v*BH;
-      let weights = [0,0,0,0,0];
-      if (i && j && i < columns && j < rows) for (const [actor, rig] of rigs[key].entries()) {
-        const h = field(x,y,rig.head), chest = field(x,y,rig.chest), hair = field(x,y,rig.hair);
-        if (!(h || chest || hair)) continue;
-        const pin = boundary(x, y, rig.outline) * (rig.gain ?? 1);
+      let weights = [0,0,0,0,0,0,0];
+      if (i && j && i < columns && j < rows) for (const [actor, subject] of subjects.entries()) {
+        const {rig,left,right,top,base} = subject;
+        if (x < left || x > right || y < top-22 || y > base+22) continue;
+        const edge = smooth(Math.min(x, BW-x, y, BH-y)/22);
+        const pin = boundary(x, y, rig.outline) * edge * (rig.gain ?? 1);
         if (!pin) continue;
         const [cx,cy,,ry] = rig.head;
-        weights = [pin*(chest + h*.32), pin*h*(2.4 - .022*(y-cy-ry*.7)), pin*h*.022*(x-cx), pin*hair, actor];
+        const h = field(x,y,rig.head), chest = field(x,y,rig.chest), hair = field(x,y,rig.hair);
+        const height = Math.max(1, base-top);
+        const balance = smooth((base + 12 - y) / (height * .76));
+        const swayX = pin * balance * (4 + Math.min(height, base-y) * .021);
+        const swayY = pin * balance * (1.4 + (x-cx) * .015);
+        weights = [pin*(chest + h*.32), pin*h*(2.4 - .014*(y-cy-ry*.7)),
+          pin*h*.014*(x-cx), pin*hair, swayX, swayY, actor];
         break;
       }
       vertices.push(u,v,...weights);
@@ -63,13 +76,14 @@
   // One indexed surface. Adjacent triangles share their positions and UVs.
   const vertexSource = `attribute vec2 uv;
     attribute vec4 weights;
+    attribute vec2 sway;
     attribute float actor;
     uniform vec4 crop;
-    uniform vec3 beats[5];
+    uniform vec4 beats[5];
     varying mediump vec2 texCoord;
     void main() {
-      vec3 b = beats[int(actor)];
-      vec2 shift = vec2(weights.y*b.y + weights.w*b.z*4.5,
+      vec4 b = beats[int(actor)];
+      vec2 shift = sway*b.w + vec2(weights.y*b.y + weights.w*b.z*3.8,
                         -weights.x*b.x*5.5 + weights.z*b.y + weights.w*b.z*.85);
       vec2 p = (uv + shift/vec2(960.,640.))*crop.xy + crop.zw;
       gl_Position = vec4(2.*p.x-1., 1.-2.*p.y, 0., 1.);
@@ -96,10 +110,10 @@
     gl.useProgram(program);
     const vertices = gl.createBuffer();
     gl.bindBuffer(gl.ARRAY_BUFFER, vertices);
-    for (const [name,count,offset] of [['uv',2,0],['weights',4,2],['actor',1,6]]) {
+    for (const [name,count,offset] of [['uv',2,0],['weights',4,2],['sway',2,6],['actor',1,8]]) {
       const loc = gl.getAttribLocation(program, name);
       gl.enableVertexAttribArray(loc);
-      gl.vertexAttribPointer(loc, count, gl.FLOAT, false, 28, offset*4);
+      gl.vertexAttribPointer(loc, count, gl.FLOAT, false, 36, offset*4);
     }
     const indices = [];
     for (let j=0; j<rows; j++) for (let i=0; i<columns; i++) {
@@ -112,7 +126,7 @@
     for (const p of [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER]) gl.texParameteri(gl.TEXTURE_2D,p,gl.LINEAR);
     for (const p of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE);
     const crop = gl.getUniformLocation(program, 'crop'), beats = gl.getUniformLocation(program, 'beats[0]');
-    const values = new Float32Array(15);
+    const values = new Float32Array(20);
     let seed = 0, persons = 0;
     return {
       load(key, image) {
@@ -136,11 +150,12 @@
       draw(time, look) {
         for (let i=0; i<persons; i++) {
           const p = seed+i*2.41, t = time*(1+.045*Math.sin(p+.5));
-          values[i*3] = .83*Math.sin(t*1.31+p) + .17*Math.sin(t*2.62+p*2-.38);
-          values[i*3+1] = .74*Math.sin(t*.91+p+.6) + .17*Math.sin(t*1.74+p) + .4*look;
-          values[i*3+2] = .66*Math.sin(t*.91+p-.22) + .34*Math.sin(t*2.17+p+1.2);
+          values[i*4] = .83*Math.sin(t*1.31+p) + .17*Math.sin(t*2.62+p*2-.38);
+          values[i*4+1] = .74*Math.sin(t*.91+p+.6) + .17*Math.sin(t*1.74+p) + .4*look;
+          values[i*4+2] = .66*Math.sin(t*.91+p-.22) + .34*Math.sin(t*2.17+p+1.2);
+          values[i*4+3] = .92*Math.sin(t*1.48+i*1.9) + .08*Math.sin(t*2.65+p);
         }
-        gl.uniform3fv(beats,values);
+        gl.uniform4fv(beats,values);
         gl.drawElements(gl.TRIANGLES,indices.length,gl.UNSIGNED_SHORT,0);
       },
     };
@@ -239,11 +254,12 @@
       for (const art of visible) {
         if (failed.has(art)) continue;
         const card = art.classList.contains('topic-art');
-        if (card && !art.parentElement.matches(':hover, :focus-visible')) continue;
+        const pointed = art.matches(':hover') || (card && art.parentElement.matches(':focus-visible'));
         const box = art.getBoundingClientRect();
         const height = Math.max(0,Math.min(innerHeight,box.bottom)-Math.max(0,box.top));
         if (height < 12) continue;
-        const rank = (card ? 2 : 0) + height/box.height;
+        const centerDistance = Math.abs((box.top+box.bottom)/2-innerHeight/2) / innerHeight;
+        const rank = (pointed ? 3 : 0) + (card ? 0 : 1) + height/box.height - .15*centerDistance;
         if (rank > score) { score = rank; best = art; }
       }
       if (best !== active) attach(best);
@@ -265,8 +281,9 @@
     for (const art of document.querySelectorAll('[data-character]')) {
       if (!Object.hasOwn(rigs,art.dataset.character)) continue;
       observer.observe(art);
+      for (const event of ['pointerenter','pointerleave']) art.addEventListener(event,choose);
       if (art.classList.contains('topic-art')) {
-        for (const event of ['pointerenter','pointerleave','focus','blur']) art.parentElement.addEventListener(event,choose);
+        for (const event of ['focus','blur']) art.parentElement.addEventListener(event,choose);
       }
       art.addEventListener('pointermove', event => {
         if (art !== active || paused || event.pointerType !== 'mouse') return;
