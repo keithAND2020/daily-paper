@@ -2,7 +2,7 @@
 // its seated base. Local breathing, head tilt and hair lag ride on that motion.
 (() => {
   const fromScript = document.currentScript.src;
-  const BW = 960, BH = 640, columns = 96, rows = 64;
+  const BW = 960, BH = 640, columns = 66, rows = 44;
   function spectator(x, y, r) {
     return { head: [x, y, r, r * 1.18], chest: [x, y + r * 1.8, r * 1.55, r],
       hair: [x - r * .2, y - r * .2, r * .65, r * .65], gain: .55,
@@ -34,10 +34,11 @@
       const dx = bx-ax, dy = by-ay;
       if ((ay > y) !== (by > y) && x < ax + dx*(y-ay)/dy) inside = !inside;
       const t = Math.min(1, Math.max(0, ((x-ax)*dx + (y-ay)*dy)/(dx*dx + dy*dy)));
-      distance = Math.min(distance, Math.hypot(x-ax-t*dx, y-ay-t*dy));
+      const ex = x-ax-t*dx, ey = y-ay-t*dy;
+      distance = Math.min(distance, ex*ex + ey*ey);
     }
     // Blend into a narrow band outside the outline so the outline moves too.
-    return smooth(((inside ? distance : -distance) + 22) / 29);
+    return smooth(((inside ? 1 : -1) * Math.sqrt(distance) + 22) / 29);
   }
   const meshes = new Map();
   function meshFor(key) {
@@ -138,7 +139,7 @@
       fit(art, image) {
         const {width:w,height:h} = art.getBoundingClientRect();
         if (!w || !h) return;
-        const density = Math.min(devicePixelRatio || 1, 1.5, Math.sqrt(420000/(w*h)));
+        const density = Math.min(devicePixelRatio || 1, 1.5, Math.sqrt(380000/(w*h)));
         const cw = Math.max(1,Math.round(w*density)), ch = Math.max(1,Math.round(h*density));
         if (canvas.width !== cw || canvas.height !== ch) { canvas.width = cw; canvas.height = ch; }
         gl.viewport(0,0,cw,ch);
@@ -228,12 +229,12 @@
       active = art;
       const ticket = revision, key = art.dataset.character, image = art.querySelector('img');
       try {
+        const source = await sourceFor(image,key);
+        if (ticket !== revision) return;
         if (!gpu) {
           try { gpu = renderer(canvas); }
           catch (error) { unavailable = true; throw error; }
         }
-        const source = await sourceFor(image,key);
-        if (ticket !== revision) return;
         gpu.load(key,source);
         art.append(canvas);
         gpu.fit(art,image);

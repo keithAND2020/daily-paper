@@ -8,7 +8,12 @@
   const desktopMotion = matchMedia('(min-width: 641px) and (hover: hover) and (pointer: fine)');
   const frameInterval = 1000 / 24;
   const backgroundIdleDelay = 1500;
-  const portrait = window.createPortraitMotion?.();
+  const portraitUrl = document.currentScript.dataset.portrait;
+  let portrait;
+  let portraitPending = false;
+  let portraitFailed = false;
+  let pageReady = false;
+  let sized = false;
   const backgroundContext = background.getContext('2d');
   const sparkleContext = sparkles.getContext('2d');
   const canAnimate = Boolean(backgroundContext && sparkleContext);
@@ -47,6 +52,7 @@
   function resize() {
     width = window.innerWidth;
     height = window.innerHeight;
+    sized = true;
     const scale = Math.min(1, Math.sqrt(600_000 / (width * height)));
     for (const [canvas, context] of [[background, backgroundContext], [sparkles, sparkleContext]]) {
       canvas.width = Math.ceil(width * scale);
@@ -116,6 +122,7 @@
 
   function newSparks(x, y, count, like = false, trail = false) {
     if (!drawingAllowed() || (!desktopMotion.matches && !like)) return;
+    if (!sized) resize();
     for (let index = 0; index < count; index += 1) {
       const angle = Math.random() * Math.PI * 2;
       const speed = trail ? .27 : .65 + Math.random() * 2.45;
@@ -176,6 +183,7 @@
 
   function wakeBackground() {
     if (!drawingAllowed() || !desktopMotion.matches) return;
+    if (!sized) resize();
     backgroundUntil = performance.now() + backgroundIdleDelay;
     requestFrame();
   }
@@ -211,18 +219,43 @@
     else previousTime = null;
   }
 
+  function portraitAllowed() {
+    return pageReady && enabled && desktopMotion.matches && !motion.matches && !document.hidden && !scrolling;
+  }
+
+  function syncPortrait() {
+    if (portrait) {
+      portrait.sync(enabled && desktopMotion.matches && !motion.matches && !document.hidden, scrolling);
+      return;
+    }
+    if (portraitPending || portraitFailed || !portraitAllowed()) return;
+    portraitPending = true;
+    const load = () => {
+      if (!portraitAllowed()) { portraitPending = false; return; }
+      const script = document.createElement('script');
+      script.src = portraitUrl;
+      script.fetchPriority = 'low';
+      script.onload = () => {
+        portraitPending = false;
+        portrait = window.createPortraitMotion?.();
+        portraitFailed = !portrait;
+        syncPortrait();
+      };
+      script.onerror = () => { portraitPending = false; portraitFailed = true; };
+      document.head.append(script);
+    };
+    if ('requestIdleCallback' in window) window.requestIdleCallback(load, { timeout: 1200 });
+    else setTimeout(load, 60);
+  }
+
   function syncMotion() {
     const motionEnabled = enabled && !motion.matches && !document.hidden;
     document.documentElement.classList.toggle('motion-enabled', motionEnabled);
-    portrait?.sync(motionEnabled && desktopMotion.matches, scrolling);
+    syncPortrait();
     toggle.hidden = motion.matches;
     toggle.setAttribute('aria-pressed', String(enabled));
     stopDrawing();
     background.hidden = !motionEnabled || !canAnimate || !desktopMotion.matches;
-    if (motionEnabled && canAnimate) {
-      resize();
-      wakeBackground();
-    }
   }
 
   likeButton.addEventListener('applause-confirmed', () => {
@@ -241,25 +274,22 @@
     }
   });
   window.addEventListener('resize', () => {
-    if (!drawingAllowed()) return;
-    resize();
-    wakeBackground();
+    sized = false;
+    if (drawingAllowed() && (pointer || sparks.length)) resize();
   });
   window.addEventListener('scroll', () => {
     if (!enabled || motion.matches || !desktopMotion.matches) return;
     if (!scrolling) {
       scrolling = true;
-      portrait?.sync(enabled && !document.hidden, true);
+      syncPortrait();
       document.documentElement.classList.add('motion-scrolling');
       stopDrawing();
     }
     clearTimeout(scrollTimer);
     scrollTimer = setTimeout(() => {
       scrolling = false;
-      portrait?.sync(enabled && desktopMotion.matches && !motion.matches && !document.hidden, false);
+      syncPortrait();
       document.documentElement.classList.remove('motion-scrolling');
-      if (drawingAllowed() && (width !== window.innerWidth || height !== window.innerHeight)) resize();
-      wakeBackground();
     }, 160);
   }, { passive: true });
   window.addEventListener('blur', () => { pointer = null; });
@@ -282,5 +312,12 @@
   document.addEventListener('visibilitychange', syncMotion);
   motion.addEventListener('change', syncMotion);
   desktopMotion.addEventListener('change', syncMotion);
+  // Give the cover and article controls a chance to paint before compiling shaders.
+  const startMotion = () => requestAnimationFrame(() => requestAnimationFrame(() => {
+    pageReady = true;
+    syncPortrait();
+  }));
+  if (document.readyState === 'complete') startMotion();
+  else window.addEventListener('load', startMotion, { once: true });
   syncMotion();
 })();

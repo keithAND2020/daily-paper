@@ -117,7 +117,6 @@ p, dd, h3 { overflow-wrap: anywhere; }
   visibility: hidden;
 }
 [data-mesh-ready] > .portrait-mesh { visibility: visible; }
-[data-mesh-ready] > img { visibility: hidden; }
 .latest { margin-top: 1.5rem; display: flex; flex-direction: column; align-items: flex-start; border-radius: .9rem; background: #fffafedc; border: 1px solid #fffafd; padding: .8rem 1rem 1rem; }
 .latest time { font: 700 1.7rem/1.15 var(--display); font-variant-numeric: lining-nums tabular-nums; margin-top: .15rem; }
 .latest .meta { margin-block: .25rem .7rem; }
