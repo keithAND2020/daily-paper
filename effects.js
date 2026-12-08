@@ -9,7 +9,15 @@
   const desktopMotion = matchMedia('(min-width: 641px) and (hover: hover) and (pointer: fine)');
   const frameInterval = 1000 / 24;
   const backgroundIdleDelay = 1500;
-  const artwork = document.querySelectorAll('.art-motion');
+  // Rectangles in the uncropped illustration, as fractions of its width and height.
+  const characterParts = {
+    cover: { shoulder: [.746, .375, .246, .35], hair: [.706, .318, .115, .29] },
+    reconstruction: { shoulder: [.796, .455, .198, .345], hair: [.853, .254, .145, .217] },
+    'detection-tracking': { shoulder: [.006, .465, .266, .38], hair: [.018, .28, .22, .325] },
+    agents: { shoulder: [.739, .329, .203, .25], hair: [.679, .06, .142, .265] },
+    'food-ai': { shoulder: [.126, .291, .242, .335], hair: [.231, .053, .146, .211] },
+    conference: { shoulder: [.348, .268, .16, .105], hair: [.35, .106, .089, .151] },
+  };
   const backgroundContext = background.getContext('2d');
   const sparkleContext = sparkles.getContext('2d');
   const canAnimate = Boolean(backgroundContext && sparkleContext);
@@ -221,6 +229,7 @@
   function syncMotion() {
     const motionEnabled = enabled && !motion.matches && !document.hidden;
     document.documentElement.classList.toggle('motion-enabled', motionEnabled);
+    syncCharacters();
     toggle.hidden = motion.matches;
     toggle.setAttribute('aria-pressed', String(enabled));
     stopDrawing();
@@ -295,30 +304,73 @@
   document.addEventListener('visibilitychange', syncMotion);
   motion.addEventListener('change', syncMotion);
   desktopMotion.addEventListener('change', syncMotion);
-  const observer = 'IntersectionObserver' in window
-    ? new IntersectionObserver(entries => {
-      for (const entry of entries) entry.target.toggleAttribute('data-in-view', entry.isIntersecting);
-    })
-    : null;
-  for (const art of artwork) {
-    if (observer) observer.observe(art);
-    else art.setAttribute('data-in-view', '');
-    let lastParallax = -Infinity;
-    art.addEventListener('pointermove', event => {
-      if (event.pointerType !== 'mouse' || !enabled || !desktopMotion.matches || motion.matches || scrolling) return;
-      if (event.timeStamp - lastParallax < 65) return;
-      lastParallax = event.timeStamp;
-      const bounds = art.getBoundingClientRect();
-      const horizontal = (event.clientX - bounds.left) / bounds.width - .5;
-      const vertical = (event.clientY - bounds.top) / bounds.height - .5;
-      const travel = Math.min(bounds.width, bounds.height) * .045;
-      art.style.setProperty('--parallax-x', `${horizontal * travel}px`);
-      art.style.setProperty('--parallax-y', `${vertical * travel}px`);
-    }, { passive: true });
-    art.addEventListener('pointerleave', () => {
-      art.style.removeProperty('--parallax-x');
-      art.style.removeProperty('--parallax-y');
+  const visibleCharacters = new Set();
+  const characterLayers = new Map();
+
+  function fitCharacter(art) {
+    const rig = characterLayers.get(art);
+    if (!rig || !visibleCharacters.has(art) || !desktopMotion.matches || !enabled || motion.matches || document.hidden) return;
+    const { image, layers } = rig;
+    if (!image.complete || !image.currentSrc || !image.naturalWidth) return;
+    const scale = Math.max(art.clientWidth / image.naturalWidth, art.clientHeight / image.naturalHeight);
+    const width = image.naturalWidth * scale;
+    const height = image.naturalHeight * scale;
+    const [x, y] = getComputedStyle(image).objectPosition.split(' ').map(parseFloat);
+    layers.style.width = `${width}px`;
+    layers.style.height = `${height}px`;
+    layers.style.left = `${(art.clientWidth - width) * x / 100}px`;
+    layers.style.top = `${(art.clientHeight - height) * y / 100}px`;
+    layers.style.setProperty('--character-image', `url(${JSON.stringify(image.currentSrc)})`);
+  }
+
+  function mountCharacter(art) {
+    if (characterLayers.has(art)) {
+      fitCharacter(art);
+      return;
+    }
+    const image = art.querySelector('img');
+    const layers = document.createElement('div');
+    layers.className = 'character-layers';
+    for (const [name, [x, y, width, height]] of Object.entries(characterParts[art.dataset.character])) {
+      const part = document.createElement('span');
+      part.className = `character-part character-${name}`;
+      Object.assign(part.style, { left: `${x * 100}%`, top: `${y * 100}%`, width: `${width * 100}%`, height: `${height * 100}%` });
+      part.style.setProperty('--part-background-size', `${100 / width}% ${100 / height}%`);
+      part.style.setProperty('--part-background-position', `${x * 100 / (1 - width)}% ${y * 100 / (1 - height)}%`);
+      layers.append(part);
+    }
+    characterLayers.set(art, { image, layers });
+    art.append(layers);
+    image.addEventListener('load', () => fitCharacter(art));
+    fitCharacter(art);
+  }
+
+  function syncCharacters() {
+    if (!desktopMotion.matches || !enabled || motion.matches || document.hidden) return;
+    visibleCharacters.forEach(mountCharacter);
+  }
+
+  if ('IntersectionObserver' in window && 'ResizeObserver' in window) {
+    const resizeObserver = new ResizeObserver(entries => {
+      for (const entry of entries) fitCharacter(entry.target);
     });
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        const art = entry.target;
+        art.toggleAttribute('data-in-view', entry.isIntersecting);
+        if (entry.isIntersecting) {
+          visibleCharacters.add(art);
+          resizeObserver.observe(art);
+        } else {
+          visibleCharacters.delete(art);
+          resizeObserver.unobserve(art);
+        }
+      }
+      syncCharacters();
+    }, { threshold: .1 });
+    for (const art of document.querySelectorAll('[data-character]')) {
+      if (Object.hasOwn(characterParts, art.dataset.character)) observer.observe(art);
+    }
   }
   likeButton.hidden = false;
   updateLikeButton();
