@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-08 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=9eeab710c318">
+  <link rel="stylesheet" href="../styles.css?v=43d0e8dc677e">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -51,7 +51,7 @@
       </nav>
       <div class="issue-content">
         <div class="brief"><p><strong>优先读</strong> FRED 和 AffineUp 都研究特征上采样。前者在粗网格上先细化特征，后者同时改监督信号和重建算子。做高光谱或多光谱重建时，可以用 SAT 的跟踪评测思路检验光谱细节对下游关联的影响。</p>
-<p><strong>本期范围</strong> 新论文选自北京时间 2026-12-08 可读的 arXiv <code>cs.CV</code> 新刊，官方列表标记为美国东部日期 2026-12-07。「食品 + AI」补选一篇近期的多模态膳食分析预印本。经典和顶会回读各一篇。</p></div>
+<p><strong>本期范围</strong> 本期于北京时间 2026-12-08 选编。新论文选自 arXiv <code>cs.CV</code> 分类列表中标为 2026-12-07 的一批。「食品 + AI」补选一篇近期的多模态膳食分析预印本。经典和顶会回读各一篇。</p></div>
 
     <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
       <div class="section-banner">
@@ -64,6 +64,7 @@
       <article class="paper">
     <h3>FRED：在无需稠密目标的情况下细化粗特征，实现稠密特征上采样</h3>
     <p class="paper-title-en" lang="en">FRED: Refining Coarse Features for Dense Feature Upsampling without Dense Feature Targets</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Xiaoqiong Liu</span> · <span class="credit-item">Weishi Shi</span> · <span class="credit-item">Heng Fan</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">北得克萨斯大学计算机科学与工程系</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.06530v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">视觉基础模型只观测到粗网格特征，直接回归由粗特征构造的稠密伪标签容易抹掉细节。FRED 在图像引导的上采样之前增加轻量局部 token 细化模块。监督在已观测锚点保留特征值，在未观测位置约束特征属性和关系。作者在多种骨干和上采样器上进行了实验，边界 mIoU 最高提升 10.89 个百分点，DAVIS 的 J&amp;F 最高提升 8.75 分。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Vision foundation models expose features only on a coarse grid. Regressing dense targets derived from those features can therefore wash out fine detail. FRED adds a lightweight local token refiner before image-guided upsampling. The loss preserves feature values at observed anchors and constrains feature properties and relations elsewhere. Across multiple backbones and upsamplers, the authors report gains of up to 10.89 percentage points in boundary mIoU and 8.75 points in DAVIS J&amp;F.</p></section>
@@ -115,6 +116,7 @@
 <article class="paper">
     <h3>AffineUp：从监督与表征两方面重新审视特征上采样</h3>
     <p class="paper-title-en" lang="en">AffineUp: Rethinking Feature Upsampling through Supervision and Representation</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yiming Ma<sup>[1]</sup></span> · <span class="credit-item">Lixu Wang<sup>[7]</sup></span> · <span class="credit-item">Jianzhi Teng<sup>[2]</sup></span> · <span class="credit-item">Xiongwei Zhao<sup>[3]</sup></span> · <span class="credit-item">Peng Gao<sup>[4]</sup></span> · <span class="credit-item">Xinjie Li<sup>[5]</sup></span> · <span class="credit-item">Yudie Liu<sup>[6]</sup></span> · <span class="credit-item">Lionel Z. Wang<sup>[2]</sup></span> · <span class="credit-item">Bin Chen<sup>[1,3,8,9]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 哈尔滨工业大学重庆研究院</span> · <span class="credit-item"><sup>[2]</sup> 香港理工大学</span> · <span class="credit-item"><sup>[3]</sup> 哈尔滨工业大学（深圳）</span> · <span class="credit-item"><sup>[4]</sup> 香港浸会大学</span> · <span class="credit-item"><sup>[5]</sup> 独立研究者</span> · <span class="credit-item"><sup>[6]</sup> 哈尔滨工业大学</span> · <span class="credit-item"><sup>[7]</sup> 香港中文大学（深圳）</span> · <span class="credit-item"><sup>[8]</sup> 中国科学院大学</span> · <span class="credit-item"><sup>[9]</sup> National Key Laboratory of Smart Farm Technologies and Systems</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.06770v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">从局部裁剪提取伪目标时，上下文和位置编码的变化可能使同一像素收到冲突监督。另一方面，非负且归一化的权重把输出限制在粗特征的凸包内。AffineUp 用原始网格、跨尺度和密度匹配的局部裁剪特征构建混合监督，再用正负两路注意力对冻结 token 做有界仿射组合。作者在语义分割、单目深度和视觉对应上报告了改善。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Proxy features extracted from local crops can disagree at the same pixel because context and position encodings change between windows. Nonnegative weights that sum to one also confine the result to the convex hull of the coarse features. AffineUp combines features from the native grid, multiple scales, and density-matched local crops to build supervision. It reconstructs dense features with a bounded affine combination of frozen tokens using positive and negative attention branches. The authors report improvements in semantic segmentation, monocular depth estimation, and visual correspondence.</p></section>
@@ -176,6 +178,7 @@
       <article class="paper">
     <h3>EVHW：面向不同光照条件的路侧高速公路感知 RGB–事件数据集与基准</h3>
     <p class="paper-title-en" lang="en">EVHW: An RGB-Event Dataset and Benchmark for Roadside Highway Perception Across Lighting Conditions</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Haidong Wang<sup>[1]</sup></span> · <span class="credit-item">Weipeng Hu<sup>[1]</sup></span> · <span class="credit-item">Hengxing Cai<sup>[1]</sup></span> · <span class="credit-item">Junzhou Chen<sup>[1]</sup></span> · <span class="credit-item">Kaifeng Lin<sup>[2]</sup></span> · <span class="credit-item">Xiying Li<sup>[1]</sup></span> · <span class="credit-item">Xiaogang Xiong<sup>[2]</sup></span> · <span class="credit-item">Renxin Zhong<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 中山大学</span> · <span class="credit-item"><sup>[2]</sup> 哈尔滨工业大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.06771v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">EVHW 在两处高速公路路侧固定点位采集配对 RGB 与事件相机数据，包含白天、黄昏、有照明夜间和无照明夜间场景。数据标注车辆框和持续的轨迹 ID。实验显示 RGB 检测在无照明环境中明显衰减，事件相机基线显示出跨点位迁移能力，融合的收益则随模型而变化。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">EVHW provides paired RGB and event-camera observations from two fixed roadside sites on highways. It covers daylight, dusk, and nighttime with and without road lighting, and includes vehicle boxes and persistent track IDs. RGB detection deteriorates markedly without road lighting. Event-only baselines show some ability to transfer between sites, while the benefits of combining RGB and event data vary by architecture.</p></section>
@@ -227,6 +230,7 @@
 <article class="paper">
     <h3>Tracking-by-text：用文本记忆补充基于外观的目标追踪器</h3>
     <p class="paper-title-en" lang="en">Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Aarush Umap</span> · <span class="credit-item">Bharath Hariharan</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">康奈尔大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.07918v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">第一视角视频里的急剧相机运动、模糊和遮挡，容易使基于外观与空间连续性的追踪器丢失目标。Tracking-by-text 用目标及其上下文的文本描述形成长期记忆，在检测到跟丢后触发重定位，随后继续用基础追踪器追踪。该插件不需训练基础追踪器，作者报告在第一视角追踪基准上提升近 7 分。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Rapid camera motion, blur, and occlusions in egocentric video can cause trackers that rely on appearance and spatial continuity to lose an object. Tracking-by-text stores long-term descriptions of the target and its context, triggers relocalization when a loss is detected, and resumes tracking with the base tracker. The plug-in requires no retraining of the base tracker. The authors report a gain of nearly seven points on an egocentric tracking benchmark.</p></section>
@@ -278,6 +282,7 @@
 <article class="paper">
     <h3>恶劣航空感知场景下的光谱感知多目标跟踪</h3>
     <p class="paper-title-en" lang="en">Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Leandro Di Bella<sup>[1,2]</sup></span> · <span class="credit-item">Joseph Mimassi<sup>[1,3]</sup></span> · <span class="credit-item">Leon Denis<sup>[1,2]</sup></span> · <span class="credit-item">Adrian Munteanu<sup>[1,2]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 布鲁塞尔自由大学（Vrije Universiteit Brussel）</span> · <span class="credit-item"><sup>[2]</sup> imec</span> · <span class="credit-item"><sup>[3]</sup> 比利时皇家军事学院 Robotics and Autonomous Systems Lab</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.07930v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">相似 RGB 外观的物体仍可能有不同的多波段反射特征。SAT 将检测框内的光谱描述子加入数据关联代价。在八波段 MMOT 基准上，作者报告在线 HOTA 为 55.8，离线为 56.5，分别比 BoT-SORT 高 2.2 和 2.9 分。描述子实验还发现，逐波段均值已能保留大部分收益。作者分析了目标像素数较少时的光谱采样噪声。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Objects with similar RGB appearance can differ in their reflectance across spectral bands. SAT adds a descriptor of the spectral measurements inside each detection box to the matching cost. On the eight-band MMOT benchmark, the authors report HOTA scores of 55.8 online and 56.5 offline, 2.2 and 2.9 points higher than BoT-SORT, respectively. Per-band means retained most of the observed gain. The study also analyzes spectral sampling noise when targets occupy few pixels.</p></section>
@@ -339,6 +344,7 @@
       <article class="paper">
     <h3>VideoPkg：让小型视频智能体用可执行代码完成操作</h3>
     <p class="paper-title-en" lang="en">VideoPkg: Bringing Code-as-Action to Small Video Agents</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Chengqi Duan<sup>[1]</sup></span> · <span class="credit-item">Zhekai Chen<sup>[1]</sup></span> · <span class="credit-item">Donglei Yu<sup>[2]</sup></span> · <span class="credit-item">Auden<sup>[2]</sup></span> · <span class="credit-item">Yueman Feng<sup>[1]</sup></span> · <span class="credit-item">Zirun Guo<sup>[3]</sup></span> · <span class="credit-item">Weiyang Jin<sup>[1]</sup></span> · <span class="credit-item">Ruichuan An<sup>[4]</sup></span> · <span class="credit-item">Binxiao Xu<sup>[4]</sup></span> · <span class="credit-item">Steve Yves<sup>[2]</sup></span> · <span class="credit-item">Xihui Liu<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 香港大学</span> · <span class="credit-item"><sup>[2]</sup> 腾讯</span> · <span class="credit-item"><sup>[3]</sup> 浙江大学</span> · <span class="credit-item"><sup>[4]</sup> 北京大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.06392v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">可执行 Python 方便视频智能体搜集证据与计算，但小模型常在取片段和裁剪等环节写错代码。VideoPkg 把常用处理和感知操作包装为可调用函数。其 CAVH 执行环境维护任务状态并返回反馈与观测。作者筛选答对且有证据支持的教师轨迹，再用监督微调和强化学习训练 2B 视频智能体，在长视频理解和视频研究任务上取得改善。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Executable Python gives video agents a flexible way to gather evidence and run calculations, but small models often make errors when selecting clips or cropping frames. VideoPkg exposes common video-processing and perception operations as callable functions. CAVH preserves task state and returns feedback and observations. The authors filter teacher trajectories for correct, evidence-grounded answers and train a 2B agent with supervised fine-tuning followed by reinforcement learning. They report gains on long-video understanding and video research tasks.</p></section>
@@ -400,6 +406,7 @@
       <article class="paper">
     <h3>Plato：用于真实场景膳食记录和营养分析的对话式多模态聊天机器人</h3>
     <p class="paper-title-en" lang="en">Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Shreyoshi Ghosh</span> · <span class="credit-item">Brayden Abo</span> · <span class="credit-item">Samantha Kleinberg</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">史蒂文斯理工学院计算学院</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.05792v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">单张餐食照片往往看不出配料、烹饪方式和额外添加的糖或酱料。Plato 先从照片识别食物和饮品，再通过针对性追问补全信息，估计份量、能量和宏量营养素。研究用 12,115 餐带营养评估的日常照片做回顾性实验。与只看照片相比，加入追问后，食物名称识别 F1 从 0.86 提升到 0.98，能量估计的平均绝对误差下降约 11.05 千卡，达到 120.82 千卡。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">A meal photograph often leaves out ingredients, preparation details, and additions such as sugar or sauce. Plato identifies foods and beverages from the image, then asks targeted questions before estimating portion size, energy, and macronutrients. The authors retrospectively evaluated the system on photos of 12,115 everyday meals with nutrition assessments. Compared with using the photo alone, adding follow-up information raised food-name F1 from 0.86 to 0.98 and reduced energy mean absolute error by about 11.05 kcal to 120.82 kcal.</p></section>
@@ -461,6 +468,7 @@
       <article class="paper">
     <h3>去噪预测编码：端到端生成式世界模型</h3>
     <p class="paper-title-en" lang="en">Denoising Predictive Coding: End-to-End Generative World Models</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Dongwon Kim<sup>[1]</sup></span> · <span class="credit-item">Yeho Gwon<sup>[2]</sup></span> · <span class="credit-item">Gawon Seo<sup>[2]</sup></span> · <span class="credit-item">Ying Wang<sup>[3]</sup></span> · <span class="credit-item">Gaoyue Zhou<sup>[3]</sup></span> · <span class="credit-item">Jeany Son<sup>[2]</sup></span> · <span class="credit-item">Suha Kwak<sup>[2]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 韩国科学技术院（KAIST）</span> · <span class="credit-item"><sup>[2]</sup> 浦项科技大学（POSTECH）</span> · <span class="credit-item"><sup>[3]</sup> 纽约大学（NYU）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.07941v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">世界模型从历史观察与动作预测环境演化。DPC 用历史上下文对未来潜变量去噪，以同一个损失学习表征与随机动力学，编码器只从较早帧的干净上下文接收梯度。作者在真实驾驶和导航中对照了冻结表征与确定性预测，并用约 4,500 小时机器人数据训练 DPC-WAM，以较少参数与近期 VLA 和世界动作模型竞争。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">World models forecast how an environment evolves from past observations and actions. DPC denoises future latents using past context and uses the same loss to learn both the representation and stochastic dynamics. The encoder receives gradients only through clean context from earlier frames. The authors compare DPC with frozen representations and deterministic prediction in real-world driving and navigation. They also train DPC-WAM on about 4,500 hours of robot data and report results comparable to recent vision-language-action and world-action models with fewer parameters.</p></section>
@@ -522,6 +530,7 @@
       <article class="paper">
     <h3>使用高效亚像素卷积神经网络实现实时单图像与视频超分辨率</h3>
     <p class="paper-title-en" lang="en">Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Wenzhe Shi</span> · <span class="credit-item">Jose Caballero</span> · <span class="credit-item">Ferenc Huszár</span> · <span class="credit-item">Johannes Totz</span> · <span class="credit-item">Andrew P. Aitken</span> · <span class="credit-item">Rob Bishop</span> · <span class="credit-item">Daniel Rueckert</span> · <span class="credit-item">Zehan Wang</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">Twitter（arXiv v2 署名）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/1609.05158v2#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">ESPCN 将特征提取放在低分辨率域，在末端由可学习的亚像素卷积一次性重排为空间输出。论文在公开图像和视频上报告相比所选既有 CNN 方法更快，并分别获得 0.15 dB 和 0.39 dB 的提升。作者报告可在单张 K2 GPU 上实时处理 1080p 视频。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">ESPCN extracts features at low resolution and rearranges the output of a learned sub-pixel convolution into the final high-resolution image. On public image and video datasets, the authors report faster processing than the selected earlier CNN methods, along with gains of 0.15 dB for images and 0.39 dB for videos. They also report real-time processing of 1080p video on a single K2 GPU.</p></section>
@@ -583,6 +592,7 @@
       <article class="paper">
     <h3>D4RT：以统一查询高效重建动态场景</h3>
     <p class="paper-title-en" lang="en">Efficiently Reconstructing Dynamic Scenes One D4RT at a Time</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Chuhan Zhang<sup>[1]</sup></span> · <span class="credit-item">Guillaume Le Moing<sup>[1]</sup></span> · <span class="credit-item">Skanda Koppula<sup>[1,2]</sup></span> · <span class="credit-item">Ignacio Rocco<sup>[1]</sup></span> · <span class="credit-item">Liliane Momeni<sup>[1]</sup></span> · <span class="credit-item">Junyu Xie<sup>[3]</sup></span> · <span class="credit-item">Shuyang Sun<sup>[1]</sup></span> · <span class="credit-item">Rahul Sukthankar<sup>[1]</sup></span> · <span class="credit-item">Joëlle K. Barral<sup>[1]</sup></span> · <span class="credit-item">Raia Hadsell<sup>[1]</sup></span> · <span class="credit-item">Zoubin Ghahramani<sup>[1]</sup></span> · <span class="credit-item">Andrew Zisserman<sup>[1,3]</sup></span> · <span class="credit-item">Junlin Zhang<sup>[1]</sup></span> · <span class="credit-item">Mehdi S. M. Sajjadi<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> Google DeepMind</span> · <span class="credit-item"><sup>[2]</sup> 伦敦大学学院</span> · <span class="credit-item"><sup>[3]</sup> 牛津大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2512.08924v2#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">D4RT 用一个前馈 Transformer 编码整段视频，再通过时空坐标查询共享场景表征。查询可返回任意指定位置和时刻的三维点，进而得到深度、跨帧对应和相机参数。作者在多项动态重建任务上报告较高精度，并通过轻量查询头提高训练和推理效率。该论文获 CVPR 2026 Best Paper，并在时空重建 Oral Session 2D 报告。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">D4RT encodes a video with a feed-forward Transformer and queries a shared scene representation by space and time. The query returns the 3D position at a specified location and time, which supports depth estimation, cross-frame correspondence, and camera parameter estimation. The authors report strong results across dynamic reconstruction tasks and use a lightweight query decoder to improve efficiency. The paper received the CVPR 2026 Best Paper award and was presented in the spatio-temporal reconstruction oral session 2D.</p></section>
@@ -638,10 +648,10 @@
         <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
 
       </div>
-      <p><a href="https://arxiv.org/list/cs.CV/new?show=2000">arXiv cs.CV 新刊</a> · <a href="https://info.arxiv.org/help/availability.html">arXiv 公告日程</a></p>
+      <p><a href="https://arxiv.org/list/cs.CV/2026-12?show=2000">arXiv cs.CV 2026 年 12 月档案</a> · <a href="https://info.arxiv.org/help/availability.html">arXiv 公告日程</a></p>
 
     </section>
-
+        <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-07.html">← 上一期 2026-12-07</a></nav>
       </div>
     </div></main>
   <footer class="wrap footer">

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf5fa">
+  <title>2026-12-01 · arXiv 日报</title>
+  <link rel="stylesheet" href="../styles.css?v=43d0e8dc677e">
+</head>
+<body>
+  <canvas class="particle-background" aria-hidden="true" hidden></canvas>
+  <canvas class="particle-sparkles" aria-hidden="true" hidden></canvas>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
+      <div class="masthead-actions">
+        <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
+        <div class="like-widget">
+          <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
+            <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
+          </button>
+          <span class="like-status" role="status"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="issue-heading">
+      <div class="issue-heading-copy">
+        <p class="eyebrow">本期日报</p>
+        <h1><time datetime="2026-12-01">2026-12-01</time></h1>
+        <p class="meta issue-meta">星期二<span aria-hidden="true"> · </span>2 篇阅读条目</p>
+        <a class="button button-secondary" href="2026-12-01.md">打开 Markdown <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="issue-cover art-motion" data-character="cover" aria-hidden="true">
+        <img src="../assets/cover-anime-768.webp" srcset="../assets/cover-anime-768.webp 768w, ../assets/cover-anime-1536.webp 1536w" sizes="(max-width: 640px) calc(100vw - 1.5rem), (max-width: 155rem) 56vw, 86.25rem" width="1536" height="1024" decoding="async" alt="">
+      </div>
+    </div>
+    <div class="issue-layout">
+      <nav class="issue-nav" aria-label="本期目录">
+        <span class="eyebrow">本期目录</span>
+        <ul><li><a href="#reconstruction"><span aria-hidden="true">✦</span>超分重建</a></li>
+<li><a href="#detection-tracking"><span aria-hidden="true">◎</span>目标检测和追踪</a></li>
+<li><a href="#agents"><span aria-hidden="true">◇</span>智能体</a></li>
+<li><a href="#food-ai"><span aria-hidden="true">◉</span>食品 + AI</a></li>
+<li><a href="#highlights"><span aria-hidden="true">✿</span>主流文章</a></li>
+<li><a href="#classics"><span aria-hidden="true">☾</span>经典文章</a></li>
+<li><a href="#conference"><span aria-hidden="true">☆</span>顶会 Oral / Best Paper</a></li>
+<li><a href="#sources"><span aria-hidden="true">↗</span>来源</a></li></ul>
+      </nav>
+      <div class="issue-content">
+        <div class="brief"><p><strong>优先读</strong> 广角图像确定整幅几何，局部长焦提供细节；RGB-D-T 跟踪则在每一帧判断哪些传感器值得信任。两篇论文都可以从“何时采用辅助观测”这一问题切入。</p>
+<p><strong>本期范围</strong> 北京时间 2026-12-01 可读的 arXiv 公告精选。日期按公开批次归档，论文编号沿用 arXiv 的月份和版本。</p></div>
+
+    <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
+      <div class="section-banner">
+        <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
+        <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
+      <img src="../assets/topics/reconstruction.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper">
+    <h3>用手机双摄和多张长焦参考图重建高分辨率全景</h3>
+    <p class="paper-title-en" lang="en">Dual-Camera Multi-Reference Smartphone Super-Resolution</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Alexander Yakovenko</span> · <span class="credit-item">Aleksei Denisov</span> · <span class="credit-item">Iaroslav Koshelev</span> · <span class="credit-item">Violetta Firyaridi</span> · <span class="credit-item">Aleksei Leonov</span> · <span class="credit-item">Xueyi Zou</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">Huawei Noah’s Ark Lab（深圳）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2611.41664v1#page=1">论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">手机先拍一张广角锚点图，再用长焦扫描同一场景。系统从重叠区域转移实拍细节，在缺少可靠参考的位置用广角图引导生成修复。演示最多使用 36 张长焦图。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">A wide-angle anchor guides the reconstruction while up to 36 telephoto views supply fine detail. Generative restoration fills regions that lack a reliable reference.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Modern smartphones increasingly target very high-resolution imaging through advances in both optics and computational photography. Telephoto cameras provide access to finer spatial detail, but only cover a restricted field of view. One way to extend this detail across a larger scene is to capture multiple telephoto views and stitch them together; however, stitching lacks a global reference for preserving consistent geometry and appearance. Conventional dual-camera reference-based super-resolution (RefSR) instead uses a wide-angle image as the reconstruction target and transfers high-resolution details from a telephoto image, but enhancement remains limited to their fixed overlap. We generalize this setting to multi-reference super-resolution, where a wide-angle anchor is enhanced using multiple telephoto observations covering its full field-of-view. We develop a guided smartphone capture and processing pipeline for these sequentially captured, unsynchronized references, which may differ due to perspective, parallax, exposure, and occlusions. The pipeline retrieves local telephoto references, transfers their details using a RefSR transformer, and applies generative restoration conditioned on the wide-angle anchor where reliable reference information is unavailable. We demonstrate the system with scans containing up to 36 telephoto images and produce full-frame outputs at resolutions up to $15\mathrm{K}\times20\mathrm{K}$. Project page: https://dual-camera-multi-ref-sr.github.io/</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2611.41664v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">随着光学和计算摄影的发展，现代手机正朝着更高成像分辨率发展。长焦相机能获取更细的空间细节，但视场有限。一种扩大细节覆盖范围的办法是拍摄多个长焦视图并拼接，然而拼接缺少维持几何与外观一致的全局参照。传统双摄参考超分辨率以广角图像为重建目标，从一张长焦图像中转移高分辨率细节，增强仅限于两者固定的重叠区域。本文将该设定推广到多参考超分辨率，用覆盖整个广角视场的多张长焦观测来增强广角锚点图。作者为这些先后拍摄、未同步的参考图开发了手机引导采集和处理流程，处理视角、视差、曝光及遮挡差异。流程检索局部长焦参考图，用参考超分 Transformer 转移细节，在缺少可靠参考信息处用广角锚点作为条件进行生成式修复。演示中的扫描序列最多包含 36 张长焦图像，可输出最高 15K × 20K 的完整图像。项目页见 https://dual-camera-multi-ref-sr.github.io/ 。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2611.41664v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：广角锚点与多张长焦参考图的采集和重建流程。">
+        <img src="../assets/figures/2611.41664v1/fig-1.webp" alt="广角锚点与多张长焦参考图的采集和重建流程。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 广角锚点与多张长焦参考图的采集和重建流程。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2611.41664v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：三种获得高分辨率全幅图像的方式。">
+        <img src="../assets/figures/2611.41664v1/fig-2.webp" alt="三种获得高分辨率全幅图像的方式。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 三种获得高分辨率全幅图像的方式。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2611.41664v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：广角和长焦扫描的手机取景界面。">
+        <img src="../assets/figures/2611.41664v1/fig-3.webp" alt="广角和长焦扫描的手机取景界面。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 广角和长焦扫描的手机取景界面。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>从多张长焦照片中为广角图的不同位置寻找可用参考。</dd></div>
+      <div><dt>改进点</dt><dd>把细节转移的覆盖范围从一个固定重叠区扩展到整个扫描区域，同时保留统一的空间参照。</dd></div>
+      <div><dt>局限</dt><dd>顺序采集要求多次拍摄。运动物体、遮挡和视差会减少可靠参考，生成补全处的纹理需要单独判断。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2611.41664v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2611.41664v1">论文 PDF</a> · <a href="https://arxiv.org/html/2611.41664v1">论文图注</a></p>
+  </article>
+    </section>
+
+    <section class="issue-section" id="detection-tracking" aria-labelledby="detection-tracking-title">
+      <div class="section-banner">
+        <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
+        <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
+      <img src="../assets/topics/detection-tracking.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper">
+    <h3>HiGRTrack：用分层门控残差融合可见光、深度和热成像跟踪目标</h3>
+    <p class="paper-title-en" lang="en">HiGRTrack: Hierarchical Gated Residual Collaboration for RGB-D-T Object Tracking</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Mingzhe Liu<sup>[1,7]</sup></span> · <span class="credit-item">Junkai Ding<sup>[1]</sup></span> · <span class="credit-item">Zhihao Chen<sup>[2]</sup></span> · <span class="credit-item">Yihan Ba<sup>[1]</sup></span> · <span class="credit-item">Yuk-Kit Hou<sup>[3,7]</sup></span> · <span class="credit-item">Junhan Sun<sup>[4,7]</sup></span> · <span class="credit-item">Weiyang Huang<sup>[5]</sup></span> · <span class="credit-item">Hang Guo<sup>[6]</sup></span> · <span class="credit-item">Tao Dai<sup>[1,6]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 深圳大学</span> · <span class="credit-item"><sup>[2]</sup> 吉林大学</span> · <span class="credit-item"><sup>[3]</sup> 北京大学</span> · <span class="credit-item"><sup>[4]</sup> 浙江大学</span> · <span class="credit-item"><sup>[5]</sup> 华盛顿大学</span> · <span class="credit-item"><sup>[6]</sup> 清华大学</span> · <span class="credit-item"><sup>[7]</sup> RoboParty Lab</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2611.39786v1#page=1">论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">HiGRTrack 保留 RGB 跟踪主干，按位置和通道选择深度、热成像提供的信息。在 RGBDT500 上，作者报告 AUC 为 0.759，距离精度 DP 为 0.804。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">HiGRTrack routes depth and thermal signals into a frozen RGB tracking backbone. It reports 0.759 AUC and 0.804 distance precision on RGBDT500.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">RGB-D-T tracking combines appearance, geometry, and thermal contrast, providing complementary evidence for target localization under diverse conditions. However, the three modalities play different roles, and their useful information varies across targets, regions, and frames. Direct fusion can weaken reliable RGB representations and mix redundant responses from depth and thermal inputs. We propose HiGRTrack (Hierarchical Gated Residual Tracking), a hierarchical collaboration framework that coordinates the three modalities according to their roles. First, frozen DINOv3 features enrich RGB semantics, and a residual gate controls their contribution to the tracker tokens. In parallel, a bidirectional residual interaction processes depth and thermal features, while spatial and channel routing selects their contributions. The calibrated representations are then delivered to a frozen tracking backbone through recurrent deep prompts. Experiments on RGBDT500 show that HiGRTrack achieves 0.759 AUC and 0.804 DP, and ablation results support the complete configuration.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2611.39786v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">RGB-D-T 跟踪将外观、几何和热对比相结合，为不同条件下的目标定位提供互补证据。三种模态承担的作用不同，其有效信息会随目标、区域和帧而变化。直接融合可能削弱可靠的 RGB 表征，并把深度与热输入的冗余响应混在一起。作者提出分层门控残差跟踪框架 HiGRTrack，按模态的作用协调三者。首先用冻结的 DINOv3 特征丰富 RGB 语义，并通过残差门控控制这些特征对跟踪 token 的贡献。同时以双向残差交互处理深度和热特征，通过空间与通道路由选择它们的贡献。校准后的表征通过循环深层提示传入冻结的跟踪主干。在 RGBDT500 上，HiGRTrack 的 AUC 达到 0.759，DP 达到 0.804，消融结果支持采用完整配置。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2611.39786v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：三模态的信息流、门控和提示注入位置。">
+        <img src="../assets/figures/2611.39786v1/fig-1.webp" alt="三模态的信息流、门控和提示注入位置。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 三模态的信息流、门控和提示注入位置。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2611.39786v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：RGBDT500 上的成功率曲线与精度曲线。">
+        <img src="../assets/figures/2611.39786v1/fig-2.webp" alt="RGBDT500 上的成功率曲线与精度曲线。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> RGBDT500 上的成功率曲线与精度曲线。</figcaption>
+    </figure></div></div>
+    <p class="figure-note">本文正文的编号插图止于 Fig. 2。</p>
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>让已有 RGB 跟踪器在每帧中选择辅助传感器的证据。</dd></div>
+      <div><dt>改进点</dt><dd>对主模态和辅助模态采用不同的融合路径，能单独检验门控、路由和深层提示的作用。</dd></div>
+      <div><dt>局限</dt><dd>摘要中的量化结果来自 RGBDT500。更换传感器或缺失一路输入时的表现仍需验证。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2611.39786v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2611.39786v1">论文 PDF</a> · <a href="https://arxiv.org/html/2611.39786v1">论文图注</a></p>
+  </article>
+    </section>
+
+    <section class="issue-section" id="agents" aria-labelledby="agents-title">
+      <div class="section-banner">
+        <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
+        <div class="section-art art-motion" data-character="agents" aria-hidden="true">
+      <img src="../assets/topics/agents.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>本期选文未收录该方向的论文。</p>
+
+    </section>
+
+    <section class="issue-section" id="food-ai" aria-labelledby="food-ai-title">
+      <div class="section-banner">
+        <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
+        <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
+      <img src="../assets/topics/food-ai.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>本期选文未收录该方向的论文。</p>
+
+    </section>
+
+    <section class="issue-section" id="highlights" aria-labelledby="highlights-title">
+      <div class="section-banner">
+        <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
+        <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
+      <img src="../assets/topics/highlights.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>本期选文未收录该方向的论文。</p>
+
+    </section>
+
+    <section class="issue-section" id="classics" aria-labelledby="classics-title">
+      <div class="section-banner">
+        <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
+        <div class="section-art art-motion" data-character="classics" aria-hidden="true">
+      <img src="../assets/topics/classics.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>本期选文未收录该方向的论文。</p>
+
+    </section>
+
+    <section class="issue-section" id="conference" aria-labelledby="conference-title">
+      <div class="section-banner">
+        <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
+        <div class="section-art art-motion" data-character="conference" aria-hidden="true">
+      <img src="../assets/topics/conference.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>本期选文未收录该方向的论文。</p>
+
+    </section>
+
+    <section class="issue-section" id="sources" aria-labelledby="sources-title">
+      <div class="section-plain">
+        <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
+
+      </div>
+      <p><a href="https://info.arxiv.org/help/availability.html">arXiv 公告时间</a> · <a href="https://arxiv.org/list/cs.CV/2026-11">cs.CV 月度档案</a> · <a href="https://arxiv.org/list/cs.AI/2026-12?show=2000">cs.AI 月度档案</a></p>
+
+    </section>
+        <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-02.html">下一期 2026-12-02 →</a></nav>
+      </div>
+    </div></main>
+  <footer class="wrap footer">
+    <span>arXiv 日报 · 日期按北京时间记录</span>
+    <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
+  </footer>
+  <script src="../applause.js?v=3c4f3ecb93db" defer></script>
+  <script src="../portrait.js?v=a131613ac4de" defer></script>
+  <script src="../effects.js?v=4a5671c78e9d" defer></script>
+  <dialog class="figure-modal" aria-label="论文原图">
+    <form method="dialog"><button value="close" aria-label="关闭原图" autofocus>×</button></form>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <a class="figure-open" target="_blank" rel="noopener">在新标签页打开原图 ↗</a>
+  </dialog><script src="../gallery.js" defer></script>
+</body>
+</html>
