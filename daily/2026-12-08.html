@@ -8,11 +8,18 @@
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
+  <canvas class="particle-background" aria-hidden="true" hidden></canvas>
+  <canvas class="particle-sparkles" aria-hidden="true" hidden></canvas>
   <a class="skip" href="#main">跳到正文</a>
   <header class="masthead">
     <div class="wrap masthead-inner">
       <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
-      <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
+      <div class="masthead-actions">
+        <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
+        <button type="button" class="like-button" aria-label="为 arXiv 日报点赞" aria-pressed="false" hidden>
+          <span class="like-heart" aria-hidden="true">♡</span><span class="like-label" aria-hidden="true">点赞</span>
+        </button>
+      </div>
     </div>
   </header>
   <main id="main" class="wrap">
@@ -23,7 +30,9 @@
         <p class="meta issue-meta">星期二<span aria-hidden="true"> · </span>10 篇阅读条目</p>
         <a class="button button-secondary" href="2026-12-08.md">打开 Markdown <span aria-hidden="true">↗</span></a>
       </div>
-      <img class="issue-cover" src="../assets/cover-anime.png" width="1536" height="1024" alt="">
+      <div class="issue-cover art-motion" aria-hidden="true">
+        <img src="../assets/cover-anime.png" width="1536" height="1024" alt="">
+      </div>
     </div>
     <div class="issue-layout">
       <nav class="issue-nav" aria-label="本期目录">
@@ -44,7 +53,9 @@
     <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
       <div class="section-banner">
         <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
-        <img class="section-art" src="../assets/topics/reconstruction.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+        <div class="section-art art-motion" aria-hidden="true">
+      <img src="../assets/topics/reconstruction.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
       </div>
 
       <article class="paper">
@@ -154,7 +165,9 @@
     <section class="issue-section" id="detection-tracking" aria-labelledby="detection-tracking-title">
       <div class="section-banner">
         <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
-        <img class="section-art" src="../assets/topics/detection-tracking.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+        <div class="section-art art-motion" aria-hidden="true">
+      <img src="../assets/topics/detection-tracking.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
       </div>
 
       <article class="paper">
@@ -315,7 +328,9 @@
     <section class="issue-section" id="agents" aria-labelledby="agents-title">
       <div class="section-banner">
         <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
-        <img class="section-art" src="../assets/topics/agents.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+        <div class="section-art art-motion" aria-hidden="true">
+      <img src="../assets/topics/agents.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
       </div>
 
       <article class="paper">
@@ -374,7 +389,9 @@
     <section class="issue-section" id="food-ai" aria-labelledby="food-ai-title">
       <div class="section-banner">
         <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
-        <img class="section-art" src="../assets/topics/food-ai.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+        <div class="section-art art-motion" aria-hidden="true">
+      <img src="../assets/topics/food-ai.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
       </div>
 
       <article class="paper">
@@ -433,7 +450,9 @@
     <section class="issue-section" id="highlights" aria-labelledby="highlights-title">
       <div class="section-banner">
         <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
-        <img class="section-art" src="../assets/topics/highlights.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+        <div class="section-art art-motion" aria-hidden="true">
+      <img src="../assets/topics/highlights.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
       </div>
 
       <article class="paper">
@@ -492,7 +511,9 @@
     <section class="issue-section" id="classics" aria-labelledby="classics-title">
       <div class="section-banner">
         <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
-        <img class="section-art" src="../assets/topics/classics.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+        <div class="section-art art-motion" aria-hidden="true">
+      <img src="../assets/topics/classics.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
       </div>
 
       <article class="paper">
@@ -551,7 +572,9 @@
     <section class="issue-section" id="conference" aria-labelledby="conference-title">
       <div class="section-banner">
         <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
-        <img class="section-art" src="../assets/topics/conference.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+        <div class="section-art art-motion" aria-hidden="true">
+      <img src="../assets/topics/conference.jpg" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
       </div>
 
       <article class="paper">
@@ -618,7 +641,11 @@
 
       </div>
     </div></main>
-  <footer class="wrap footer"><span>arXiv 日报</span><span>日期按北京时间记录</span></footer>
+  <footer class="wrap footer">
+    <span>arXiv 日报 · 日期按北京时间记录</span>
+    <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
+  </footer>
+  <script src="../effects.js" defer></script>
   <dialog class="figure-modal" aria-label="论文原图">
     <form method="dialog"><button value="close" aria-label="关闭原图" autofocus>×</button></form>
     <figure><img alt=""><figcaption></figcaption></figure>
