@@ -6,7 +6,9 @@
   const background = document.querySelector('.particle-background');
   const sparkles = document.querySelector('.particle-sparkles');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const finePointer = matchMedia('(any-pointer: fine)');
+  const desktopMotion = matchMedia('(min-width: 641px) and (hover: hover) and (pointer: fine)');
+  const frameInterval = 1000 / 24;
+  const backgroundIdleDelay = 1500;
   const artwork = document.querySelectorAll('.art-motion');
   const backgroundContext = background.getContext('2d');
   const sparkleContext = sparkles.getContext('2d');
@@ -35,6 +37,9 @@
   let height = 0;
   let frame = null;
   let previousTime = null;
+  let scrolling = false;
+  let scrollTimer;
+  let backgroundUntil = 0;
   let dots = [];
   let sparks = [];
   let lastTrail = { x: 0, y: 0, time: -Infinity };
@@ -47,16 +52,15 @@
   }
 
   function resize() {
-    width = background.clientWidth;
-    height = background.clientHeight;
-    const scale = Math.min(window.devicePixelRatio || 1, 2);
+    width = window.innerWidth;
+    height = window.innerHeight;
+    const scale = Math.min(1, Math.sqrt(600_000 / (width * height)));
     for (const [canvas, context] of [[background, backgroundContext], [sparkles, sparkleContext]]) {
       canvas.width = Math.ceil(width * scale);
       canvas.height = Math.ceil(height * scale);
       context.setTransform(scale, 0, 0, scale, 0, 0);
     }
-    const limit = finePointer.matches && width > 640 ? 64 : 24;
-    const density = Math.max(10, Math.min(limit, Math.round(width * height / 15_000)));
+    const density = Math.max(14, Math.min(32, Math.round(width * height / 23_000)));
     dots = Array.from({ length: density }, (_, index) => ({
       x: Math.random() * width,
       y: Math.random() * height,
@@ -91,22 +95,24 @@
 
     const linkDistance = 107;
     context.lineWidth = .85;
+    context.strokeStyle = '#ac74da';
+    context.globalAlpha = .19;
+    context.beginPath();
     for (let index = 0; index < dots.length; index += 1) {
       const dot = dots[index];
-      context.strokeStyle = dot.color;
       for (let other = index + 1; other < dots.length; other += 1) {
         const next = dots[other];
         const dx = dot.x - next.x;
         const dy = dot.y - next.y;
         const squared = dx * dx + dy * dy;
         if (squared >= linkDistance * linkDistance) continue;
-        context.globalAlpha = (1 - Math.sqrt(squared) / linkDistance) * .4;
-        context.beginPath();
         context.moveTo(dot.x, dot.y);
         context.lineTo(next.x, next.y);
-        context.stroke();
       }
-      context.globalAlpha = .63;
+    }
+    context.stroke();
+    context.globalAlpha = .63;
+    for (const dot of dots) {
       context.fillStyle = dot.color;
       context.beginPath();
       context.arc(dot.x, dot.y, dot.radius, 0, Math.PI * 2);
@@ -116,7 +122,7 @@
   }
 
   function newSparks(x, y, count, like = false, trail = false) {
-    if (!enabled || frame === null) return;
+    if (!drawingAllowed() || (!desktopMotion.matches && !like)) return;
     for (let index = 0; index < count; index += 1) {
       const angle = Math.random() * Math.PI * 2;
       const speed = trail ? .27 : .65 + Math.random() * 2.45;
@@ -131,7 +137,9 @@
         heart: like && index % 3 === 0,
       });
     }
-    if (sparks.length > 86) sparks.splice(0, sparks.length - 86);
+    if (sparks.length > 36) sparks.splice(0, sparks.length - 36);
+    sparkles.hidden = false;
+    requestFrame();
   }
 
   function drawSparkles(elapsed, step) {
@@ -165,30 +173,61 @@
     context.globalAlpha = 1;
   }
 
+  function drawingAllowed() {
+    return canAnimate && enabled && !motion.matches && !document.hidden && !scrolling;
+  }
+
+  function requestFrame() {
+    if (frame === null) frame = requestAnimationFrame(animate);
+  }
+
+  function wakeBackground() {
+    if (!drawingAllowed() || !desktopMotion.matches) return;
+    backgroundUntil = performance.now() + backgroundIdleDelay;
+    requestFrame();
+  }
+
+  function stopDrawing() {
+    if (frame !== null) cancelAnimationFrame(frame);
+    frame = null;
+    previousTime = null;
+    pointer = null;
+    sparks = [];
+    if (!sparkles.hidden) sparkleContext.clearRect(0, 0, width, height);
+    sparkles.hidden = true;
+  }
+
   function animate(time) {
-    const elapsed = previousTime === null ? 16 : Math.min(time - previousTime, 40);
-    previousTime = time;
-    drawBackground(elapsed / 16.7);
-    drawSparkles(elapsed, elapsed / 16.7);
-    frame = requestAnimationFrame(animate);
+    frame = null;
+    const drawNetwork = desktopMotion.matches && time < backgroundUntil;
+    if (!drawNetwork && sparks.length === 0) {
+      previousTime = null;
+      return;
+    }
+    const elapsed = previousTime === null ? frameInterval : time - previousTime;
+    if (elapsed >= frameInterval - .5) {
+      previousTime = time;
+      const step = Math.min(elapsed, 70) / 16.7;
+      if (drawNetwork) drawBackground(step);
+      if (sparks.length > 0) {
+        drawSparkles(elapsed, step);
+        sparkles.hidden = sparks.length === 0;
+      }
+    }
+    if (drawNetwork || sparks.length > 0) requestFrame();
+    else previousTime = null;
   }
 
   function syncMotion() {
     const motionEnabled = enabled && !motion.matches && !document.hidden;
-    const active = canAnimate && motionEnabled;
     document.documentElement.classList.toggle('motion-enabled', motionEnabled);
     toggle.hidden = motion.matches;
     toggle.setAttribute('aria-pressed', String(enabled));
-    background.hidden = sparkles.hidden = !active;
-    if (active && frame === null) {
+    stopDrawing();
+    background.hidden = !motionEnabled || !canAnimate || !desktopMotion.matches;
+    if (motionEnabled && canAnimate) {
       resize();
-      frame = requestAnimationFrame(animate);
-    } else if (!active && frame !== null) {
-      cancelAnimationFrame(frame);
-      frame = null;
-      previousTime = null;
-      pointer = null;
-      sparks = [];
+      wakeBackground();
     }
   }
 
@@ -198,7 +237,7 @@
     updateLikeButton();
     if (liked) {
       const box = likeButton.getBoundingClientRect();
-      newSparks(box.left + box.width / 2, box.top + box.height / 2, 18, true);
+      newSparks(box.left + box.width / 2, box.top + box.height / 2, desktopMotion.matches ? 14 : 8, true);
     }
   });
   toggle.addEventListener('click', () => {
@@ -217,15 +256,33 @@
     }
   });
   window.addEventListener('resize', () => {
-    if (frame !== null) resize();
+    if (!drawingAllowed()) return;
+    resize();
+    wakeBackground();
   });
+  window.addEventListener('scroll', () => {
+    if (!enabled || motion.matches || !desktopMotion.matches) return;
+    if (!scrolling) {
+      scrolling = true;
+      document.documentElement.classList.add('motion-scrolling');
+      stopDrawing();
+    }
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(() => {
+      scrolling = false;
+      document.documentElement.classList.remove('motion-scrolling');
+      if (drawingAllowed() && (width !== window.innerWidth || height !== window.innerHeight)) resize();
+      wakeBackground();
+    }, 160);
+  }, { passive: true });
   window.addEventListener('blur', () => { pointer = null; });
   document.documentElement.addEventListener('pointerleave', () => { pointer = null; });
   document.addEventListener('pointermove', event => {
-    if (frame === null || event.pointerType !== 'mouse' || !finePointer.matches) return;
+    if (!drawingAllowed() || event.pointerType !== 'mouse' || !desktopMotion.matches) return;
     const { clientX: x, clientY: y, timeStamp: time } = event;
     pointer = { x, y };
-    if (time - lastTrail.time >= 52 && Math.hypot(x - lastTrail.x, y - lastTrail.y) >= 16) {
+    wakeBackground();
+    if (time - lastTrail.time >= 68 && Math.hypot(x - lastTrail.x, y - lastTrail.y) >= 18) {
       newSparks(x, y, 1, false, true);
       lastTrail = { x, y, time };
     }
@@ -237,9 +294,7 @@
   }, { passive: true });
   document.addEventListener('visibilitychange', syncMotion);
   motion.addEventListener('change', syncMotion);
-  finePointer.addEventListener('change', () => {
-    if (frame !== null) resize();
-  });
+  desktopMotion.addEventListener('change', syncMotion);
   const observer = 'IntersectionObserver' in window
     ? new IntersectionObserver(entries => {
       for (const entry of entries) entry.target.toggleAttribute('data-in-view', entry.isIntersecting);
@@ -248,8 +303,11 @@
   for (const art of artwork) {
     if (observer) observer.observe(art);
     else art.setAttribute('data-in-view', '');
+    let lastParallax = -Infinity;
     art.addEventListener('pointermove', event => {
-      if (event.pointerType !== 'mouse' || !enabled || motion.matches) return;
+      if (event.pointerType !== 'mouse' || !enabled || !desktopMotion.matches || motion.matches || scrolling) return;
+      if (event.timeStamp - lastParallax < 65) return;
+      lastParallax = event.timeStamp;
       const bounds = art.getBoundingClientRect();
       const horizontal = (event.clientX - bounds.left) / bounds.width - .5;
       const vertical = (event.clientY - bounds.top) / bounds.height - .5;

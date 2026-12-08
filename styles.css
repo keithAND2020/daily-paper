@@ -105,23 +105,35 @@ p, dd, h3 { overflow-wrap: anywhere; }
 }
 .hero-cover { min-width: 0; aspect-ratio: 3 / 2; --art-position: 66% 46%; --art-duration: 17s; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .motion-enabled .art-motion[data-in-view] > img {
+@media (prefers-reduced-motion: no-preference) and (min-width: 641px) and (hover: hover) and (pointer: fine) {
+  .motion-enabled :is(.hero-cover, .issue-cover, .section-art)[data-in-view] > img,
+  .motion-enabled .topic-art[data-in-view]:hover > img {
     transform: scale(1.055);
     translate: var(--parallax-x, 0px) var(--parallax-y, 0px);
     transition: translate .55s ease-out;
     animation: art-drift var(--art-duration) cubic-bezier(.42, 0, .58, 1) infinite alternate;
   }
-  .motion-enabled :is(.hero-cover, .issue-cover, .section-art)[data-in-view]::after {
+  .motion-enabled :is(.hero-cover, .issue-cover)[data-in-view]::after {
     content: '';
     position: absolute;
     inset: 0;
     pointer-events: none;
     background: linear-gradient(115deg, transparent 30%, #ffebf7 47%, #fff7d4 51%, transparent 68%);
-    mix-blend-mode: screen;
     opacity: 0;
     animation: art-light 18s 2s ease-in-out infinite;
   }
+  .motion-enabled.motion-scrolling .art-motion[data-in-view] > img,
+  .motion-enabled.motion-scrolling :is(.hero-cover, .issue-cover)[data-in-view]::after {
+    animation-play-state: paused;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .motion-enabled:not(.motion-scrolling) .like-button[aria-pressed="true"] .like-heart {
+    animation: heart-pop .24s ease-out;
+  }
+}
+@keyframes heart-pop {
+  50% { transform: scale(1.2); }
 }
 @keyframes art-drift {
   from { transform: translate3d(-.4%, .2%, 0) scale(1.055); }
