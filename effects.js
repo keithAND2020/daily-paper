@@ -12,7 +12,7 @@
   // Rectangles in the uncropped illustration, as fractions of its width and height.
   const characterParts = {
     cover: { shoulder: [.746, .375, .246, .35], hair: [.706, .318, .115, .29] },
-    reconstruction: { shoulder: [.796, .455, .198, .345], hair: [.853, .254, .145, .217] },
+    reconstruction: { shoulder: [.795, .46, .205, .29], hair: [.84, .28, .16, .29] },
     'detection-tracking': { shoulder: [.006, .465, .266, .38], hair: [.018, .28, .22, .325] },
     agents: { shoulder: [.739, .329, .203, .25], hair: [.679, .06, .142, .265] },
     'food-ai': { shoulder: [.126, .291, .242, .335], hair: [.231, .053, .146, .211] },
@@ -312,14 +312,15 @@
     if (!rig || !visibleCharacters.has(art) || !desktopMotion.matches || !enabled || motion.matches || document.hidden) return;
     const { image, layers } = rig;
     if (!image.complete || !image.currentSrc || !image.naturalWidth) return;
-    const scale = Math.max(art.clientWidth / image.naturalWidth, art.clientHeight / image.naturalHeight);
+    const { width: artWidth, height: artHeight } = image.getBoundingClientRect();
+    const scale = Math.max(artWidth / image.naturalWidth, artHeight / image.naturalHeight);
     const width = image.naturalWidth * scale;
     const height = image.naturalHeight * scale;
     const [x, y] = getComputedStyle(image).objectPosition.split(' ').map(parseFloat);
     layers.style.width = `${width}px`;
     layers.style.height = `${height}px`;
-    layers.style.left = `${(art.clientWidth - width) * x / 100}px`;
-    layers.style.top = `${(art.clientHeight - height) * y / 100}px`;
+    layers.style.left = `${(artWidth - width) * x / 100}px`;
+    layers.style.top = `${(artHeight - height) * y / 100}px`;
     layers.style.setProperty('--character-image', `url(${JSON.stringify(image.currentSrc)})`);
   }
 

@@ -126,11 +126,11 @@ p, dd, h3 { overflow-wrap: anywhere; }
   }
   .character-shoulder::before {
     transform-origin: 52% 91%;
-    animation: character-breathe 5.8s ease-in-out infinite;
+    animation: character-breathe 4.8s ease-in-out infinite;
   }
   .character-hair::before {
     transform-origin: 49% 9%;
-    animation: character-hair-sway 6.8s .23s ease-in-out infinite;
+    animation: character-hair-sway 4.2s ease-in-out infinite;
   }
   .motion-scrolling .character-part::before { animation-play-state: paused; }
 }
@@ -143,12 +143,11 @@ p, dd, h3 { overflow-wrap: anywhere; }
   50% { transform: scale(1.2); }
 }
 @keyframes character-breathe {
-  45% { transform: translateY(-2px) scaleY(1.012); }
-  75% { transform: translateY(-.55px); }
+  46% { transform: translateY(-3.4px) scaleY(1.022); }
 }
 @keyframes character-hair-sway {
-  32% { transform: translateX(1.65px) rotate(1.9deg); }
-  71% { transform: translateX(-.9px) rotate(-.9deg); }
+  32% { transform: translateX(2.4px) rotate(-3.2deg); }
+  74% { transform: translateX(-1.7px) rotate(2deg); }
 }
 .latest { margin-top: 1.5rem; display: flex; flex-direction: column; align-items: flex-start; border-radius: .9rem; background: #fffafedc; border: 1px solid #fffafd; padding: .8rem 1rem 1rem; }
 .latest time { font: 700 1.7rem/1.15 var(--display); font-variant-numeric: lining-nums tabular-nums; margin-top: .15rem; }
@@ -194,9 +193,25 @@ p, dd, h3 { overflow-wrap: anywhere; }
 .issue-section { margin-top: 2rem; scroll-margin-top: 1rem; min-width: 0; }
 .issue-section h2 { display: flex; gap: .55rem; align-items: center; font-size: 1.42rem; }
 .section-plain { margin-bottom: .75rem; }
-.section-banner { --band: #eee7fb; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); min-height: 8.1rem; background: var(--band); overflow: hidden; border: 1px solid var(--line); border-radius: .95rem; margin-bottom: .8rem; position: relative; }
+.section-banner {
+  --band: #eee7fb;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  min-height: 9rem;
+  background: var(--band);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .95rem;
+  margin-bottom: .8rem;
+}
 .section-banner h2 { padding: .9rem 1.2rem; }
-.section-art { position: absolute; inset: 0 0 0 auto; width: 55.56%; }
+.section-art {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 2.45;
+  align-self: stretch;
+}
+.section-art[data-character="reconstruction"] { --art-position: 100% 22%; }
 #detection-tracking .section-banner { --band: #e4f2ee; }
 #food-ai .section-banner { --band: #fcebe2; }
 #highlights .section-banner { --band: #fae8f1; }
@@ -269,7 +284,7 @@ p, dd, h3 { overflow-wrap: anywhere; }
   .topics ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .topic-name { gap: .35rem; padding: .5rem; }
   .abstract-grid { grid-template-columns: minmax(0, 1fr); }
-  .section-banner { min-height: 5.5rem; }
+  .section-banner { min-height: 6.75rem; }
   .section-banner h2 { font-size: 1.12rem; padding: .7rem; }
   .section-banner .section-icon { width: 1.45rem; height: 1.45rem; }
   .topic-icon { width: 1.45rem; height: 1.45rem; }
