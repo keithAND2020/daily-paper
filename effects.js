@@ -1,5 +1,4 @@
 (() => {
-  const likeKey = 'arxiv-day:liked';
   const particleKey = 'arxiv-day:particles';
   const likeButton = document.querySelector('.like-button');
   const toggle = document.querySelector('.particle-toggle');
@@ -9,15 +8,7 @@
   const desktopMotion = matchMedia('(min-width: 641px) and (hover: hover) and (pointer: fine)');
   const frameInterval = 1000 / 24;
   const backgroundIdleDelay = 1500;
-  // Rectangles in the uncropped illustration, as fractions of its width and height.
-  const characterParts = {
-    cover: { shoulder: [.746, .375, .246, .35], hair: [.706, .318, .115, .29] },
-    reconstruction: { shoulder: [.795, .46, .205, .29], hair: [.84, .28, .16, .29] },
-    'detection-tracking': { shoulder: [.006, .465, .266, .38], hair: [.018, .28, .22, .325] },
-    agents: { shoulder: [.739, .329, .203, .25], hair: [.679, .06, .142, .265] },
-    'food-ai': { shoulder: [.126, .291, .242, .335], hair: [.231, .053, .146, .211] },
-    conference: { shoulder: [.348, .268, .16, .105], hair: [.35, .106, .089, .151] },
-  };
+  const portrait = window.createPortraitMotion?.();
   const backgroundContext = background.getContext('2d');
   const sparkleContext = sparkles.getContext('2d');
   const canAnimate = Boolean(backgroundContext && sparkleContext);
@@ -39,7 +30,6 @@
     }
   }
 
-  let liked = readPreference(likeKey) === 'true';
   let enabled = readPreference(particleKey) !== 'false';
   let width = 0;
   let height = 0;
@@ -53,11 +43,6 @@
   let lastTrail = { x: 0, y: 0, time: -Infinity };
   let pointer = null;
 
-  function updateLikeButton() {
-    likeButton.setAttribute('aria-pressed', String(liked));
-    likeButton.querySelector('.like-heart').textContent = liked ? '♥' : '♡';
-    likeButton.querySelector('.like-label').textContent = liked ? '已点赞' : '点赞';
-  }
 
   function resize() {
     width = window.innerWidth;
@@ -229,7 +214,7 @@
   function syncMotion() {
     const motionEnabled = enabled && !motion.matches && !document.hidden;
     document.documentElement.classList.toggle('motion-enabled', motionEnabled);
-    syncCharacters();
+    portrait?.sync(motionEnabled && desktopMotion.matches, scrolling);
     toggle.hidden = motion.matches;
     toggle.setAttribute('aria-pressed', String(enabled));
     stopDrawing();
@@ -240,14 +225,9 @@
     }
   }
 
-  likeButton.addEventListener('click', () => {
-    liked = !liked;
-    savePreference(likeKey, liked);
-    updateLikeButton();
-    if (liked) {
-      const box = likeButton.getBoundingClientRect();
-      newSparks(box.left + box.width / 2, box.top + box.height / 2, desktopMotion.matches ? 14 : 8, true);
-    }
+  likeButton.addEventListener('applause-confirmed', () => {
+    const box = likeButton.getBoundingClientRect();
+    newSparks(box.left + box.width / 2, box.top + box.height / 2, desktopMotion.matches ? 14 : 8, true);
   });
   toggle.addEventListener('click', () => {
     enabled = !enabled;
@@ -255,10 +235,6 @@
     syncMotion();
   });
   window.addEventListener('storage', event => {
-    if (event.key === likeKey) {
-      liked = event.newValue === 'true';
-      updateLikeButton();
-    }
     if (event.key === particleKey) {
       enabled = event.newValue !== 'false';
       syncMotion();
@@ -273,12 +249,14 @@
     if (!enabled || motion.matches || !desktopMotion.matches) return;
     if (!scrolling) {
       scrolling = true;
+      portrait?.sync(enabled && !document.hidden, true);
       document.documentElement.classList.add('motion-scrolling');
       stopDrawing();
     }
     clearTimeout(scrollTimer);
     scrollTimer = setTimeout(() => {
       scrolling = false;
+      portrait?.sync(enabled && desktopMotion.matches && !motion.matches && !document.hidden, false);
       document.documentElement.classList.remove('motion-scrolling');
       if (drawingAllowed() && (width !== window.innerWidth || height !== window.innerHeight)) resize();
       wakeBackground();
@@ -304,76 +282,5 @@
   document.addEventListener('visibilitychange', syncMotion);
   motion.addEventListener('change', syncMotion);
   desktopMotion.addEventListener('change', syncMotion);
-  const visibleCharacters = new Set();
-  const characterLayers = new Map();
-
-  function fitCharacter(art) {
-    const rig = characterLayers.get(art);
-    if (!rig || !visibleCharacters.has(art) || !desktopMotion.matches || !enabled || motion.matches || document.hidden) return;
-    const { image, layers } = rig;
-    if (!image.complete || !image.currentSrc || !image.naturalWidth) return;
-    const { width: artWidth, height: artHeight } = image.getBoundingClientRect();
-    const scale = Math.max(artWidth / image.naturalWidth, artHeight / image.naturalHeight);
-    const width = image.naturalWidth * scale;
-    const height = image.naturalHeight * scale;
-    const [x, y] = getComputedStyle(image).objectPosition.split(' ').map(parseFloat);
-    layers.style.width = `${width}px`;
-    layers.style.height = `${height}px`;
-    layers.style.left = `${(artWidth - width) * x / 100}px`;
-    layers.style.top = `${(artHeight - height) * y / 100}px`;
-    layers.style.setProperty('--character-image', `url(${JSON.stringify(image.currentSrc)})`);
-  }
-
-  function mountCharacter(art) {
-    if (characterLayers.has(art)) {
-      fitCharacter(art);
-      return;
-    }
-    const image = art.querySelector('img');
-    const layers = document.createElement('div');
-    layers.className = 'character-layers';
-    for (const [name, [x, y, width, height]] of Object.entries(characterParts[art.dataset.character])) {
-      const part = document.createElement('span');
-      part.className = `character-part character-${name}`;
-      Object.assign(part.style, { left: `${x * 100}%`, top: `${y * 100}%`, width: `${width * 100}%`, height: `${height * 100}%` });
-      part.style.setProperty('--part-background-size', `${100 / width}% ${100 / height}%`);
-      part.style.setProperty('--part-background-position', `${x * 100 / (1 - width)}% ${y * 100 / (1 - height)}%`);
-      layers.append(part);
-    }
-    characterLayers.set(art, { image, layers });
-    art.append(layers);
-    image.addEventListener('load', () => fitCharacter(art));
-    fitCharacter(art);
-  }
-
-  function syncCharacters() {
-    if (!desktopMotion.matches || !enabled || motion.matches || document.hidden) return;
-    visibleCharacters.forEach(mountCharacter);
-  }
-
-  if ('IntersectionObserver' in window && 'ResizeObserver' in window) {
-    const resizeObserver = new ResizeObserver(entries => {
-      for (const entry of entries) fitCharacter(entry.target);
-    });
-    const observer = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        const art = entry.target;
-        art.toggleAttribute('data-in-view', entry.isIntersecting);
-        if (entry.isIntersecting) {
-          visibleCharacters.add(art);
-          resizeObserver.observe(art);
-        } else {
-          visibleCharacters.delete(art);
-          resizeObserver.unobserve(art);
-        }
-      }
-      syncCharacters();
-    }, { threshold: .1 });
-    for (const art of document.querySelectorAll('[data-character]')) {
-      if (Object.hasOwn(characterParts, art.dataset.character)) observer.observe(art);
-    }
-  }
-  likeButton.hidden = false;
-  updateLikeButton();
   syncMotion();
 })();

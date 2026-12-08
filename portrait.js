@@ -1,0 +1,280 @@
+// Landmarks use a 960 x 640 reference frame. The closed outline pins the outer
+// ring of each subject. Head and hair fields taper continuously inside it.
+(() => {
+  const fromScript = document.currentScript.src;
+  const BW = 960, BH = 640, columns = 96, rows = 64;
+  function spectator(x, y, r) {
+    return { head: [x, y, r, r * 1.18], chest: [x, y + r * 1.8, r * 1.55, r],
+      hair: [x - r * .2, y - r * .2, r * .65, r * .65], gain: .55,
+      outline: [[x-r,y-r*.65],[x-r*.5,y-r],[x+r*.5,y-r],[x+r,y-r*.5],[x+r,y+r*.25],
+        [x+r*.55,y+r],[x+r*.65,y+r*1.2],[x+r*1.55,y+r*1.6],[x+r*1.7,650],[x-r*1.7,650],
+        [x-r*1.55,y+r*1.6],[x-r*.55,y+r*1.2],[x-r*.5,y+r],[x-r,y+r*.3]] };
+  }
+  const rigs = {
+    cover: [{ head: [648,148,142,164], chest: [727,348,185,132], hair: [545,257,58,107],
+      outline: [[493,185],[503,92],[570,26],[694,7],[766,28],[813,100],[800,193],[824,219],[887,230],[943,344],[951,465],[867,493],[748,447],[670,466],[553,431],[491,372],[481,308],[515,235]] }],
+    reconstruction: [{ head: [793,198,139,139], chest: [862,354,119,118], hair: [890,256,85,93],
+      outline: [[653,206],[673,139],[723,92],[791,79],[851,96],[906,137],[940,162],[953,193],[946,230],[934,248],[963,272],[963,407],[901,403],[837,457],[779,478],[730,416],[749,346],[758,301],[723,289],[699,261],[686,236],[671,239]] }],
+    'detection-tracking': [{ head: [215,201,140,125], chest: [138,378,130,130], hair: [96,289,80,120],
+      outline: [[1,438],[15,330],[43,279],[74,248],[66,204],[89,167],[125,143],[151,109],[211,88],[267,88],[306,108],[335,149],[344,199],[320,229],[323,258],[309,283],[267,290],[242,324],[264,379],[293,451],[244,511],[158,531],[37,541],[-2,528]] }],
+    agents: [{ head: [619,163,163,155], chest: [746,307,133,105], hair: [504,250,55,104],
+      outline: [[462,140],[490,79],[563,39],[598,6],[668,-5],[710,10],[750,58],[756,101],[781,143],[785,184],[809,206],[836,218],[866,259],[891,325],[861,344],[808,348],[752,371],[694,332],[629,318],[598,307],[553,326],[510,349],[477,331],[479,258],[498,225],[470,211]] }],
+    'food-ai': [{ head: [383,116,148,153], chest: [242,243,121,111], hair: [285,113,65,78],
+      outline: [[230,113],[242,64],[271,37],[289,22],[315,-4],[466,-4],[503,35],[531,100],[530,159],[506,201],[518,232],[472,245],[415,239],[370,259],[315,311],[245,359],[161,364],[118,325],[145,237],[177,183],[214,160],[255,155]] }],
+    conference: [{ head: [395,117,55,52], chest: [392,184,57,37], hair: [363,116,25,33], gain: .58,
+      outline: [[336,221],[351,168],[373,149],[347,143],[340,112],[352,84],[380,73],[414,72],[437,84],[446,110],[434,145],[421,155],[448,180],[441,190],[391,205]] },
+      spectator(39,485,65), spectator(217,507,64), spectator(759,503,65), spectator(935,515,62)],
+  };
+  function smooth(t) { t = Math.min(1, Math.max(0, t)); return t*t*(3-2*t); }
+  function field(x, y, [cx, cy, rx, ry]) { return smooth((1 - Math.hypot((x-cx)/rx, (y-cy)/ry)) / .65); }
+  function boundary(x, y, points) {
+    let inside = false, distance = Infinity;
+    for (let i = 0, j = points.length - 1; i < points.length; j = i++) {
+      const [ax, ay] = points[i], [bx, by] = points[j];
+      const dx = bx-ax, dy = by-ay;
+      if ((ay > y) !== (by > y) && x < ax + dx*(y-ay)/dy) inside = !inside;
+      const t = Math.min(1, Math.max(0, ((x-ax)*dx + (y-ay)*dy)/(dx*dx + dy*dy)));
+      distance = Math.min(distance, Math.hypot(x-ax-t*dx, y-ay-t*dy));
+    }
+    return inside ? smooth(distance/17) : 0;
+  }
+  const meshes = new Map();
+  function meshFor(key) {
+    if (meshes.has(key)) return meshes.get(key);
+    const vertices = [];
+    for (let j = 0; j <= rows; j++) for (let i = 0; i <= columns; i++) {
+      const u = i/columns, v = j/rows, x = u*BW, y = v*BH;
+      let weights = [0,0,0,0,0];
+      if (i && j && i < columns && j < rows) for (const [actor, rig] of rigs[key].entries()) {
+        const h = field(x,y,rig.head), chest = field(x,y,rig.chest), hair = field(x,y,rig.hair);
+        if (!(h || chest || hair)) continue;
+        const pin = boundary(x, y, rig.outline) * (rig.gain ?? 1);
+        if (!pin) continue;
+        const [cx,cy,,ry] = rig.head;
+        weights = [pin*(chest + h*.32), pin*h*(2.4 - .022*(y-cy-ry*.7)), pin*h*.022*(x-cx), pin*hair, actor];
+        break;
+      }
+      vertices.push(u,v,...weights);
+    }
+    const mesh = new Float32Array(vertices);
+    meshes.set(key, mesh);
+    return mesh;
+  }
+  // One indexed surface. Adjacent triangles share their positions and UVs.
+  const vertexSource = `attribute vec2 uv;
+    attribute vec4 weights;
+    attribute float actor;
+    uniform vec4 crop;
+    uniform vec3 beats[5];
+    varying mediump vec2 texCoord;
+    void main() {
+      vec3 b = beats[int(actor)];
+      vec2 shift = vec2(weights.y*b.y + weights.w*b.z*4.5,
+                        -weights.x*b.x*5.5 + weights.z*b.y + weights.w*b.z*.85);
+      vec2 p = (uv + shift/vec2(960.,640.))*crop.xy + crop.zw;
+      gl_Position = vec4(2.*p.x-1., 1.-2.*p.y, 0., 1.);
+      texCoord = uv;
+    }`;
+  const fragmentSource = `precision mediump float;
+    uniform sampler2D picture;
+    varying mediump vec2 texCoord;
+    void main() { gl_FragColor = texture2D(picture, texCoord); }`;
+
+  function renderer(canvas) {
+    const gl = canvas.getContext('webgl', {alpha:false, antialias:false, depth:false, stencil:false, powerPreference:'low-power'});
+    if (!gl) throw new Error('WebGL unavailable');
+    const program = gl.createProgram();
+    for (const [type, source] of [[gl.VERTEX_SHADER,vertexSource],[gl.FRAGMENT_SHADER,fragmentSource]]) {
+      const shader = gl.createShader(type);
+      gl.shaderSource(shader, source);
+      gl.compileShader(shader);
+      gl.attachShader(program, shader);
+      gl.deleteShader(shader);
+    }
+    gl.linkProgram(program);
+    if (!gl.getProgramParameter(program, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(program));
+    gl.useProgram(program);
+    const vertices = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, vertices);
+    for (const [name,count,offset] of [['uv',2,0],['weights',4,2],['actor',1,6]]) {
+      const loc = gl.getAttribLocation(program, name);
+      gl.enableVertexAttribArray(loc);
+      gl.vertexAttribPointer(loc, count, gl.FLOAT, false, 28, offset*4);
+    }
+    const indices = [];
+    for (let j=0; j<rows; j++) for (let i=0; i<columns; i++) {
+      const a = j*(columns+1)+i, b = a+columns+1;
+      indices.push(a,b,a+1,a+1,b,b+1);
+    }
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(indices), gl.STATIC_DRAW);
+    gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+    for (const p of [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER]) gl.texParameteri(gl.TEXTURE_2D,p,gl.LINEAR);
+    for (const p of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE);
+    const crop = gl.getUniformLocation(program, 'crop'), beats = gl.getUniformLocation(program, 'beats[0]');
+    const values = new Float32Array(15);
+    let seed = 0, persons = 0;
+    return {
+      load(key, image) {
+        gl.bufferData(gl.ARRAY_BUFFER, meshFor(key), gl.STATIC_DRAW);
+        gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,image);
+        seed = Object.keys(rigs).indexOf(key)*1.37;
+        persons = rigs[key].length;
+      },
+      fit(art, image) {
+        const {width:w,height:h} = art.getBoundingClientRect();
+        if (!w || !h) return;
+        const density = Math.min(devicePixelRatio || 1, 1.5, Math.sqrt(420000/(w*h)));
+        const cw = Math.max(1,Math.round(w*density)), ch = Math.max(1,Math.round(h*density));
+        if (canvas.width !== cw || canvas.height !== ch) { canvas.width = cw; canvas.height = ch; }
+        gl.viewport(0,0,cw,ch);
+        const s = Math.max(w/image.naturalWidth,h/image.naturalHeight);
+        const sx = image.naturalWidth*s/w, sy = image.naturalHeight*s/h;
+        const [x,y] = getComputedStyle(image).objectPosition.split(' ').map(parseFloat);
+        gl.uniform4f(crop,sx,sy,(1-sx)*x/100,(1-sy)*y/100);
+      },
+      draw(time, look) {
+        for (let i=0; i<persons; i++) {
+          const p = seed+i*2.41, t = time*(1+.045*Math.sin(p+.5));
+          values[i*3] = .83*Math.sin(t*1.31+p) + .17*Math.sin(t*2.62+p*2-.38);
+          values[i*3+1] = .74*Math.sin(t*.91+p+.6) + .17*Math.sin(t*1.74+p) + .4*look;
+          values[i*3+2] = .66*Math.sin(t*.91+p-.22) + .34*Math.sin(t*2.17+p+1.2);
+        }
+        gl.uniform3fv(beats,values);
+        gl.drawElements(gl.TRIANGLES,indices.length,gl.UNSIGNED_SHORT,0);
+      },
+    };
+  }
+
+  // file: pages cannot upload file-origin images as GL textures in some browsers.
+  // Only the local edition loads the same image bytes from a classic script.
+  let offlinePack;
+  async function sourceFor(image, key) {
+    await image.decode();
+    if (location.protocol !== 'file:') return image;
+    offlinePack ??= new Promise((resolve,reject) => {
+      const script = document.createElement('script');
+      script.src = new URL('assets/portrait-offline.js',fromScript).href;
+      script.onload = () => resolve(window.arxivPortraitTextures);
+      script.onerror = reject;
+      document.head.append(script);
+    });
+    const sources = await offlinePack;
+    const local = new Image();
+    local.src = sources[key];
+    await local.decode();
+    return local;
+  }
+
+  window.createPortraitMotion = () => {
+    if (!window.IntersectionObserver || !window.ResizeObserver) return null;
+    const canvas = document.createElement('canvas');
+    canvas.className = 'portrait-mesh';
+    canvas.setAttribute('aria-hidden','true');
+    const visible = new Set(), failed = new Set();
+    let active = null, ready = false, gpu, enabled = false, paused = false, unavailable = false;
+    let raf = 0, timer = 0, clock = 0, last = 0, look = 0, targetLook = 0;
+    function stop() {
+      cancelAnimationFrame(raf);
+      clearTimeout(timer);
+      raf = timer = last = 0;
+    }
+    function frame(now) {
+      raf = 0;
+      if (!ready || !enabled || paused) return;
+      const dt = last ? Math.min(.12,(now-last)/1000) : 0;
+      last = now;
+      clock += dt;
+      look += (targetLook-look)*(1-Math.exp(-dt*6));
+      gpu.draw(clock,look);
+      if (!active.hasAttribute('data-mesh-ready')) active.setAttribute('data-mesh-ready','');
+      timer = setTimeout(() => { timer = 0; raf = requestAnimationFrame(frame); }, 1000/24-5);
+    }
+    function resume() {
+      if (ready && enabled && !paused && !raf && !timer) raf = requestAnimationFrame(frame);
+    }
+    const resize = new ResizeObserver(() => {
+      if (ready && active) gpu.fit(active,active.querySelector('img'));
+    });
+    let revision = 0;
+    function detach() {
+      revision++;
+      stop();
+      if (active) active.removeAttribute('data-mesh-ready');
+      canvas.remove();
+      resize.disconnect();
+      active = null;
+      ready = false;
+      clock = look = targetLook = 0;
+    }
+    async function attach(art) {
+      detach();
+      if (!art) return;
+      active = art;
+      const ticket = revision, key = art.dataset.character, image = art.querySelector('img');
+      try {
+        if (!gpu) {
+          try { gpu = renderer(canvas); }
+          catch (error) { unavailable = true; throw error; }
+        }
+        const source = await sourceFor(image,key);
+        if (ticket !== revision) return;
+        gpu.load(key,source);
+        art.append(canvas);
+        gpu.fit(art,image);
+        resize.observe(art);
+        ready = true;
+        resume();
+      } catch {
+        if (ticket !== revision) return;
+        failed.add(art);
+        detach();
+        choose();
+      }
+    }
+    function choose() {
+      if (!enabled || unavailable) { if (active) detach(); return; }
+      if (paused) return;
+      let best = null, score = -1;
+      for (const art of visible) {
+        if (failed.has(art)) continue;
+        const card = art.classList.contains('topic-art');
+        if (card && !art.parentElement.matches(':hover, :focus-visible')) continue;
+        const box = art.getBoundingClientRect();
+        const height = Math.max(0,Math.min(innerHeight,box.bottom)-Math.max(0,box.top));
+        if (height < 12) continue;
+        const rank = (card ? 2 : 0) + height/box.height;
+        if (rank > score) { score = rank; best = art; }
+      }
+      if (best !== active) attach(best);
+      else resume();
+    }
+    canvas.addEventListener('webglcontextlost', event => {
+      event.preventDefault();
+      unavailable = true;
+      detach();
+    });
+    canvas.addEventListener('webglcontextrestored', () => { gpu = null; unavailable = false; choose(); });
+    const observer = new IntersectionObserver(entries => {
+      for (const e of entries) {
+        if (e.isIntersecting) visible.add(e.target);
+        else visible.delete(e.target);
+      }
+      choose();
+    },{threshold:[0,.2,.6,1]});
+    for (const art of document.querySelectorAll('[data-character]')) {
+      if (!Object.hasOwn(rigs,art.dataset.character)) continue;
+      observer.observe(art);
+      if (art.classList.contains('topic-art')) {
+        for (const event of ['pointerenter','pointerleave','focus','blur']) art.parentElement.addEventListener(event,choose);
+      }
+      art.addEventListener('pointermove', event => {
+        if (art !== active || paused || event.pointerType !== 'mouse') return;
+        const box = art.getBoundingClientRect();
+        targetLook = Math.max(-1, Math.min(1, 2*(event.clientX-box.left)/box.width-1));
+      }, {passive:true});
+      art.addEventListener('pointerleave', () => { if (art === active) targetLook = 0; });
+    }
+    return { sync(on,scrolling) { enabled = on; paused = scrolling; if (paused) stop(); choose(); } };
+  };
+})();

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-08 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=86d30349ea06">
+  <link rel="stylesheet" href="../styles.css?v=c293ebd5ca21">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -16,9 +16,12 @@
       <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
       <div class="masthead-actions">
         <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
-        <button type="button" class="like-button" aria-label="为 arXiv 日报点赞" aria-pressed="false" hidden>
-          <span class="like-heart" aria-hidden="true">♡</span><span class="like-label" aria-hidden="true">点赞</span>
-        </button>
+        <div class="like-widget">
+          <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
+            <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
+          </button>
+          <span class="like-status" role="status"></span>
+        </div>
       </div>
     </div>
   </header>
@@ -645,7 +648,9 @@
     <span>arXiv 日报 · 日期按北京时间记录</span>
     <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
   </footer>
-  <script src="../effects.js?v=1976b1e57541" defer></script>
+  <script src="../applause.js?v=3c4f3ecb93db" defer></script>
+  <script src="../portrait.js?v=86ab57338590" defer></script>
+  <script src="../effects.js?v=4a5671c78e9d" defer></script>
   <dialog class="figure-modal" aria-label="论文原图">
     <form method="dialog"><button value="close" aria-label="关闭原图" autofocus>×</button></form>
     <figure><img alt=""><figcaption></figcaption></figure>
