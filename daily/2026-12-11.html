@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf5fa">
+  <title>2026-12-11 · arXiv 日报</title>
+  <link rel="stylesheet" href="../styles.css?v=e5691b95ee57">
+</head>
+<body>
+  <canvas class="particle-background" aria-hidden="true" hidden></canvas>
+  <canvas class="particle-sparkles" aria-hidden="true" hidden></canvas>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
+      <div class="masthead-actions">
+        <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
+        <div class="like-widget">
+          <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
+            <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
+          </button>
+          <span class="like-status" role="status"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="issue-heading">
+      <div class="issue-heading-copy">
+        <p class="eyebrow">本期日报</p>
+        <h1><time datetime="2026-12-11">2026-12-11</time></h1>
+        <p class="meta issue-meta">星期五<span aria-hidden="true"> · </span>12 篇阅读条目</p>
+      </div>
+      <div class="issue-cover art-motion" data-character="cover" aria-hidden="true">
+        <img src="../assets/previews/cover-960-27d2c6e73673.webp" srcset="../assets/previews/cover-480-27d2c6e73673.webp 480w, ../assets/previews/cover-960-27d2c6e73673.webp 960w, ../assets/previews/cover-1536-27d2c6e73673.webp 1536w" sizes="(max-width: 640px) calc(100vw - 1.5rem), (max-width: 155rem) 56vw, 86.25rem" width="1536" height="1024" fetchpriority="high" decoding="async" alt="">
+      </div>
+    </div>
+    <div class="issue-layout">
+      <nav class="issue-nav" aria-label="本期目录">
+        <span class="eyebrow">本期目录</span>
+        <ul><li><a href="#reconstruction"><span aria-hidden="true">✦</span>超分重建</a></li>
+<li><a href="#detection-tracking"><span aria-hidden="true">◎</span>目标检测和追踪</a></li>
+<li><a href="#agents"><span aria-hidden="true">◇</span>智能体</a></li>
+<li><a href="#food-ai"><span aria-hidden="true">◉</span>食品 + AI</a></li>
+<li><a href="#highlights"><span aria-hidden="true">✿</span>主流文章</a></li>
+<li><a href="#classics"><span aria-hidden="true">☾</span>经典文章</a></li>
+<li><a href="#conference"><span aria-hidden="true">☆</span>顶会 Oral / Best Paper</a></li>
+<li><a href="#sources"><span aria-hidden="true">↗</span>来源</a></li></ul>
+      </nav>
+      <div class="issue-content">
+        <div class="brief"><p><strong>优先读</strong> 做遥感超分，可以从高光谱 ADMM 论文的图 1 入手，在同一组参数下同时看空间质量和光谱角误差。关心智能体记忆，可以把 SeaMem 和 CATCH 连起来读：前一篇问能否找回关键记录，后一篇追问读到记录以后能否据此执行正确动作。食品方向推荐 Uni-Nutri，图 3 展示同一盘菜在估计不同营养属性时受到关注的区域。</p>
+<p><strong>本期范围</strong> 北京时间 2026-12-11 归档，收录 12 篇当批新作、0 篇回读。超分重建 2 篇，检测与追踪 4 篇，智能体 3 篇，食品 + AI 1 篇，主流文章 2 篇。候选来自 arXiv 官方列表标为 2026-12-10 的公开批次。卡片所列日期为 v1 的 UTC 提交日，例如 SeaMem 于 10 月 25 日提交。</p></div>
+
+    <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
+      <div class="section-banner">
+        <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
+        <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
+      <img src="../assets/previews/topics/reconstruction-360-1399aa3e1b86.webp" srcset="../assets/previews/topics/reconstruction-360-1399aa3e1b86.webp 360w, ../assets/previews/topics/reconstruction-720-1399aa3e1b86.webp 720w, ../assets/previews/topics/reconstruction-960-1399aa3e1b86.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper">
+    <h3>高光谱图像复原中的求解器状态得分校正</h3>
+    <p class="paper-title-en" lang="en">Learning Solver-State Score Corrections for Hyperspectral Image Restoration</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yukun Cui<sup>[1]</sup></span> · <span class="credit-item">Jiangshe Zhang<sup>[1]</sup></span> · <span class="credit-item">Shuang Xu<sup>[2]</sup></span> · <span class="credit-item">Lilun Deng<sup>[1]</sup></span> · <span class="credit-item">Haowen Bai<sup>[3]</sup></span> · <span class="credit-item">Tao Feng<sup>[4]</sup></span> · <span class="credit-item">Haotong Qin<sup>[5]</sup></span> · <span class="credit-item">Konrad Schindler<sup>[6]</sup></span> · <span class="credit-item">Zixiang Zhao<sup>[6]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 西安交通大学</span> · <span class="credit-item"><sup>[2]</sup> 西北工业大学</span> · <span class="credit-item"><sup>[3]</sup> 南洋理工大学</span> · <span class="credit-item"><sup>[4]</sup> 清华大学</span> · <span class="credit-item"><sup>[5]</sup> 香港理工大学</span> · <span class="credit-item"><sup>[6]</sup> 苏黎世联邦理工学院</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.14936v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">同一幅高光谱图像在 ADMM 各轮迭代中留下的中间估计，可用来学习适合这个场景的校正。图 1 将同参数下的重建结果并列，光谱角与空间质量可以一起看。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Intermediate estimates from ADMM provide scene-specific training signals for hyperspectral restoration. Figure 1 compares reconstructions with matched parameters and reports both spectral-angle and spatial-quality measures.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Hyperspectral image restoration aims to suppress noise or enhance spatial resolution while preserving spectral information. Model-based methods formulate restoration as an optimization problem that combines data fidelity with priors such as low rank and local smoothness. Specifically, these priors encode common structures across scenes, leaving scene-specific prior modeling a challenge. However, solving these optimization problems iteratively produces intermediate estimates that reflect the observed scene, offering an opportunity to learn scene-specific statistical corrections that complement the generic priors. To this end, we propose a self-supervised score-correction framework within the alternating direction method of multipliers (ADMM). Starting from the optimal state-regression predictor, we derive an additive score correction to the proximal input while retaining the original structural regularization. Two correction branches learn this update at test time without clean training targets. The Coarse Correction Branch approximates the score correction from uncorrected ADMM states. However, applying this correction can shift the distribution of subsequent proximal inputs away from the training distribution. Therefore, the Residual Correction Branch learns the remaining correction from states generated with the coarse branch. During reconstruction, both branches process the same proximal input, and their corrections are added before the proximal update. Our theoretical analysis further establishes sufficient conditions for bounded ADMM trajectory deviations under changes in correction outputs. Experiments on unguided hyperspectral denoising and panchromatic-guided joint denoising and super-resolution demonstrate competitive performance.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.14936v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">高光谱图像复原旨在抑制噪声或提高空间分辨率，同时保留光谱信息。基于模型的方法把复原表述为结合数据保真项与低秩、局部平滑等先验的优化问题。这些先验编码了不同场景的共性结构，如何建模特定场景的先验仍有挑战。然而，迭代求解这些优化问题会产生反映观测场景的中间估计，因此有机会学习针对该场景的统计校正，补充通用先验。为此，我们在交替方向乘子法（ADMM）中提出自监督得分校正框架。从最优状态回归预测器出发，我们推导出施加于近端算子输入的加性得分校正，同时保留原有结构正则项。两个校正分支在测试时学习这一更新，无需干净的训练目标。粗校正分支从未校正的 ADMM 状态近似得分校正。然而，施加校正可能使后续近端输入的分布偏离训练分布。因此，残差校正分支从启用粗分支后产生的状态中学习余下的校正量。重建时两个分支处理同一个近端输入，在近端更新前将校正量相加。理论分析进一步给出校正输出发生变化时 ADMM 轨迹偏差有界的充分条件。在无引导高光谱去噪以及全色图引导的联合去噪与超分辨率实验中，该方法取得了有竞争力的性能。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14936v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：同参数 ADMM 与校正求解器的更新和指标对照。">
+        <img src="../assets/previews/figures/2612.14936v1/fig-1-560-112f7dcdf54f.webp" alt="同参数 ADMM 与校正求解器的更新和指标对照。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 同参数 ADMM 与校正求解器的更新和指标对照。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14936v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：粗校正、残差拟合与反馈适应的训练过程及推理位置。">
+        <img src="../assets/previews/figures/2612.14936v1/fig-2-560-8347e8ade6b9.webp" alt="粗校正、残差拟合与反馈适应的训练过程及推理位置。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 粗校正、残差拟合与反馈适应的训练过程及推理位置。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14936v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：有全色图引导的联合复原和无引导高光谱去噪的局部对比。">
+        <img src="../assets/previews/figures/2612.14936v1/fig-3-560-7e358954a01d.webp" alt="有全色图引导的联合复原和无引导高光谱去噪的局部对比。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 有全色图引导的联合复原和无引导高光谱去噪的局部对比。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>在低秩、平滑等结构约束继续生效的情况下，利用测试图像本身拟合进入近端更新前的修正量。</dd></div>
+      <div><dt>改进点</dt><dd>第一次校正会改变以后各轮看到的输入。图 2 展示了如何用校正后的迭代状态训练第二个分支，专门学习剩余偏差。</dd></div>
+      <div><dt>局限</dt><dd>测试时需要针对观测拟合分支。部署到连续遥感场景前，值得分别测量单景拟合时间，以及换传感器后光谱角误差如何变化。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.14936v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.14936v1#page=1">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.14936v1#page=4">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.14936v1#page=8">Fig. 3 原页</a></p>
+  </article>
+<article class="paper">
+    <h3>StreamST 用扩散模型实时提升流式视频的分辨率与帧率</h3>
+    <p class="paper-title-en" lang="en">StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Peilin Sun<sup>[1,2,3]</sup></span> · <span class="credit-item">Guo-Hua Wang<sup>[3]</sup></span> · <span class="credit-item">Xiaohao Chen<sup>[3]</sup></span> · <span class="credit-item">Qing-Guo Chen<sup>[3]</sup></span> · <span class="credit-item">Zhao Xu<sup>[3]</sup></span> · <span class="credit-item">Weihua Luo<sup>[3]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 南京大学人工智能学院</span> · <span class="credit-item"><sup>[2]</sup> 南京大学计算机软件新技术全国重点实验室</span> · <span class="credit-item"><sup>[3]</sup> 阿里巴巴集团</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.14373v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">把 270p、24 帧/秒的视频变成 1080p、48 帧/秒，需要同时补空间纹理和中间帧。StreamST 让一张增强过的参考帧跨越多个视频块，供后续恢复细节。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">StreamST turns a 270p, 24 FPS stream into 1080p at 48 FPS. An enhanced reference frame stays available across chunks to guide detail recovery before interpolation.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Space-time video super-resolution (STVSR) aims to increase both the spatial resolution and frame rate of videos. Existing diffusion-based methods achieve strong restoration quality, but their high inference cost limits real-time processing of continuous video streams. To address this limitation, we propose StreamST, to the best of our knowledge, the first diffusion-based framework for real-time streaming STVSR. StreamST aggregates temporal context through block-causal modeling, restores the input frames at high resolution in a single step, and uses them to guide intermediate frame generation. To exploit spatial priors from image super-resolution models, we introduce rolling reference memory (RRM) and image prior distillation (IPD). RRM enhances selected input frames with an image super-resolution model and keeps the latest reference available to subsequent chunks even after it leaves the history window. IPD transfers spatial priors from an image super-resolution teacher to the video model, improving detail restoration and perceptual quality. Experiments on both synthetic and real-world benchmarks show that StreamST achieves competitive perceptual quality while delivering 1080p video at 48 FPS in real time, $40.3\times$ faster than existing diffusion-based STVSR methods such as OSDEnhancer.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.14373v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">时空视频超分辨率（STVSR）旨在同时提高视频的空间分辨率和帧率。现有扩散方法具有较好的复原质量，但其高昂的推理成本限制了连续视频流的实时处理。为解决这一问题，我们提出 StreamST。据我们所知，这是首个基于扩散模型的实时流式 STVSR 框架。StreamST 通过分块因果建模聚合时间上下文，单步将输入帧恢复为高分辨率，再用它们引导中间帧的生成。为利用图像超分模型的空间先验，我们引入滚动参考记忆（RRM）和图像先验蒸馏（IPD）。RRM 使用图像超分模型增强选定输入帧，即使最新参考帧已离开历史窗口，后续视频块也仍可使用。IPD 将图像超分教师模型的空间先验迁移到视频模型，改善细节复原与感知质量。合成及真实世界基准上的实验表明，StreamST 在保持有竞争力的感知质量的同时，可以实时输出 1080p、48 帧/秒的视频，速度达到 OSDEnhancer 等现有扩散式 STVSR 方法的 40.3 倍。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14373v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：空间四倍放大、时间两倍插帧时的速度、感知质量及画面示例。">
+        <img src="../assets/previews/figures/2612.14373v1/fig-1-560-e404fc64fd25.webp" alt="空间四倍放大、时间两倍插帧时的速度、感知质量及画面示例。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 空间四倍放大、时间两倍插帧时的速度、感知质量及画面示例。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14373v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：流式时间线以及利用历史缓存与滚动参考恢复当前块的过程。">
+        <img src="../assets/previews/figures/2612.14373v1/fig-2-560-9e6924b1a2fc.webp" alt="流式时间线以及利用历史缓存与滚动参考恢复当前块的过程。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 流式时间线以及利用历史缓存与滚动参考恢复当前块的过程。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14373v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：从潜空间重建、像素微调到联合训练插帧器的三个阶段。">
+        <img src="../assets/previews/figures/2612.14373v1/fig-3-560-2335a4b15ee1.webp" alt="从潜空间重建、像素微调到联合训练插帧器的三个阶段。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 从潜空间重建、像素微调到联合训练插帧器的三个阶段。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>先把每个视频块的原始时刻恢复到高分辨率，再以相邻的高清帧为端点插帧。</dd></div>
+      <div><dt>改进点</dt><dd>短期缓存负责相邻视频块，滚动记忆保留较早的高清参考。图 2 可同时看出各块何时处理、观众何时看到输出。</dd></div>
+      <div><dt>局限</dt><dd>吞吐量和首帧等待时间是两种体验。读图 2 时可留意分块带来的等待，并在目标设备上单独实测延迟。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.14373v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.14373v1#page=1">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.14373v1#page=3">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.14373v1#page=5">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </article>
+    </section>
+
+    <section class="issue-section" id="detection-tracking" aria-labelledby="detection-tracking-title">
+      <div class="section-banner">
+        <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
+        <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
+      <img src="../assets/previews/topics/detection-tracking-360-76d0dd743532.webp" srcset="../assets/previews/topics/detection-tracking-360-76d0dd743532.webp 360w, ../assets/previews/topics/detection-tracking-720-76d0dd743532.webp 720w, ../assets/previews/topics/detection-tracking-960-76d0dd743532.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper">
+    <h3>Ultralytics Tracker 利用检测器的外观特征与运动不确定性进行在线多目标跟踪</h3>
+    <p class="paper-title-en" lang="en">Ultralytics Tracker: Online Multi-Object Tracking with Detector-Native Appearance and Motion Uncertainty</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Glenn Jocher</span> · <span class="credit-item">Jing Qiu</span> · <span class="credit-item">Fatih Cagatay Akyon</span> · <span class="credit-item">Muhammet Esat Kalfaoglu</span> · <span class="credit-item">Mengyu Liu</span> · <span class="credit-item">Bowei Hou</span> · <span class="credit-item">Onuralp Sezer</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">Ultralytics</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.14102v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">每个检测框只从检测器特征图采四个点，目标暂时消失后，跟踪器结合外观分布和运动不确定性判断身份。论文把身份保持、检测关联质量和单帧延迟分开比较。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">The tracker samples four detector features per box and uses appearance distributions and motion uncertainty to reconnect identities after gaps. The paper reports identity preservation, association quality and per-frame latency separately.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Ultralytics develops YOLO, its inference runtime, and Ultralytics Tracker as one system. The tracker samples four points per box from detector features, so re-identification needs no separate encoder or training. It estimates diagonal appearance covariance online, grows it during gaps, and compares returns with track and scene distributions. Finer per-point descriptors rank known candidates. A damped motion filter propagates box uncertainty. We compare seven presets on five datasets with YOLO26n and YOLO26x and all five sizes on MOT17. Ultralytics Tracker leads IDF1 and HOTA in all six development groups with YOLO26x and in four with YOLO26n. Its YOLO26x MOT17 lead depends on extra low-confidence candidates. On MOT20, it has the lowest median latency at every size. Code is at https://github.com/ultralytics/ultralytics</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.14102v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">Ultralytics 将 YOLO、其推理运行时和 Ultralytics Tracker 作为一套系统开发。跟踪器从检测器特征中为每个框采样四个点，因此重识别无需独立编码器或额外训练。它在线估计外观的对角协方差，在观测中断期间增大协方差，并将重新出现的目标与轨迹及场景的分布比较。更细的逐点描述符为已知候选排序。带阻尼的运动滤波器传播边界框的不确定性。我们使用 YOLO26n 和 YOLO26x 在五个数据集上比较七套预设，并在 MOT17 上比较全部五种模型尺寸。使用 YOLO26x 时，Ultralytics Tracker 在全部六个开发评测组的 IDF1 和 HOTA 上领先，使用 YOLO26n 时在其中四组领先。其搭配 YOLO26x 在 MOT17 的领先依赖额外的低置信度候选。在 MOT20 上，它在每种模型尺寸下均取得最低的中位延迟。代码见作者的 Ultralytics 仓库（https://github.com/ultralytics/ultralytics）。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14102v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：六组开发集上 HOTA 与中位单帧延迟的关系。">
+        <img src="../assets/previews/figures/2612.14102v1/fig-1-560-8712b8c85624.webp" alt="六组开发集上 HOTA 与中位单帧延迟的关系。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 六组开发集上 HOTA 与中位单帧延迟的关系。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14102v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：三段遮挡或交叉序列中，目标身份随帧变化的实例。">
+        <img src="../assets/previews/figures/2612.14102v1/fig-2-560-765fa10e5631.webp" alt="三段遮挡或交叉序列中，目标身份随帧变化的实例。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 三段遮挡或交叉序列中，目标身份随帧变化的实例。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14102v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：相同预设和计时条件下，身份保持指标 IDF1 与延迟的关系。">
+        <img src="../assets/previews/figures/2612.14102v1/fig-3-560-b87d1d626153.webp" alt="相同预设和计时条件下，身份保持指标 IDF1 与延迟的关系。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 相同预设和计时条件下，身份保持指标 IDF1 与延迟的关系。</figcaption>
+    </figure></div></div>
+    <p class="figure-note">图号依 v1 PDF。图 2 的 MOTChallenge、KITTI 标注裁图采用 <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>，DanceTrack 裁图按作者图注用于非商业研究。</p>
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>将框内特征采样、外观与运动不确定性估计放进同一条跟踪流程，在目标回来时重新关联身份。</dd></div>
+      <div><dt>改进点</dt><dd>四点采样省去了重识别编码器。图 1 和图 3 对同一组预设分别画出 HOTA、IDF1 与延迟，便于按部署预算选型。</dd></div>
+      <div><dt>局限</dt><dd>作者指出 MOT17 上 YOLO26x 的领先依赖额外的低置信度候选。复现实验时需要核对候选框的保留条件。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.14102v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-08 · <a href="https://arxiv.org/pdf/2612.14102v1#page=1">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.14102v1#page=2">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.14102v1#page=7">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </article>
+<article class="paper">
+    <h3>CoMem 通过竞争记忆跟踪第一视角视频中的三维物体</h3>
+    <p class="paper-title-en" lang="en">Learning from Competing Memories for Egocentric 3D Object Tracking</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Zhipeng Du<sup>[1]</sup></span> · <span class="credit-item">Jan Eric Lenssen<sup>[2,3]</sup></span> · <span class="credit-item">Hakan Bilen<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 爱丁堡大学</span> · <span class="credit-item"><sup>[2]</sup> 马克斯·普朗克信息学研究所（Saarland Informatics Campus）</span> · <span class="credit-item"><sup>[3]</sup> 萨尔大学（Saarland Informatics Campus）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.14935v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">两个相似物体先后离开视野再出现时，过早选定身份会污染后续记忆。CoMem 给不同关联解释各留一份记忆，让后续观测帮助纠正较早的选择。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">When similar objects leave and re-enter an egocentric view, an early identity decision can corrupt later memory. CoMem maintains separate memories for competing associations so later observations can revise their ranking.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Persistent egocentric 3D object tracking requires maintaining object identities and locations despite prolonged observation gaps and changes in appearance and position. Existing methods commit to a single association hypothesis, allowing incorrect assignments to propagate through track memories. We propose CoMem, which maintains multiple competing association histories with independently evolving object memories. CoMem trains an association model across alternative memory states, exposing it to errors from previous tracking decisions. It further learns to rank competing hypotheses by comparing historical association evidence both within and across alternative memories. Together, these components improve tracking robustness by preserving plausible interpretations until further observations help resolve ambiguity. Experiments on EPIC-KITCHENS, IT3DEgo, and HD-EPIC demonstrate state-of-the-art performance across all three datasets.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.14935v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">持续的第一视角三维物体跟踪需要在长时间观测中断、外观和位置变化的情况下维持物体的身份与位置。现有方法仅采用一个关联假设，错误指派因而可以通过轨迹记忆传播。我们提出 CoMem，维护多个相互竞争的关联历史，各自的物体记忆独立演化。CoMem 在不同的记忆状态上训练关联模型，使它接触到先前跟踪决策留下的错误。模型还学习比较每份候选记忆内部以及不同记忆之间的历史关联证据，从而给竞争假设排序。这些组件共同保留合理的解释，直到后续观测有助于消解歧义，从而提高跟踪鲁棒性。在 EPIC-KITCHENS、IT3DEgo 和 HD-EPIC 上的实验表明，该方法在三个数据集上均达到当时最优的性能。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14935v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：两个相似物体离开再出现时，单一历史与竞争记忆如何分配身份。">
+        <img src="../assets/previews/figures/2612.14935v1/fig-1-560-24cf6c11f75b.webp" alt="两个相似物体离开再出现时，单一历史与竞争记忆如何分配身份。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 两个相似物体离开再出现时，单一历史与竞争记忆如何分配身份。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14935v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：候选分支生成、独立更新、证据打分和剪枝的流程。">
+        <img src="../assets/previews/figures/2612.14935v1/fig-2-560-846d1765ed66.webp" alt="候选分支生成、独立更新、证据打分和剪枝的流程。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 候选分支生成、独立更新、证据打分和剪枝的流程。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14935v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：按序列长度比较多个方法的 PCL 跟踪表现。">
+        <img src="../assets/previews/figures/2612.14935v1/fig-3-560-395c663ece73.webp" alt="按序列长度比较多个方法的 PCL 跟踪表现。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 按序列长度比较多个方法的 PCL 跟踪表现。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>为出现歧义的目标建立候选关联历史，每条分支各自更新记忆，再根据历史证据打分和剪枝。</dd></div>
+      <div><dt>改进点</dt><dd>图 1 中起初落后的绿色分支，在新证据出现后恢复了正确身份。让正确解释有机会保留下来，是多分支记忆最直观的收益。</dd></div>
+      <div><dt>局限</dt><dd>正确假设若在早期被剪掉，后续证据就无法挽回这条分支。读者可关注保留分支数与长时跟踪开销的关系。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.14935v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.14935v1#page=1">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.14935v1#page=4">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.14935v1#page=6">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </article>
+<article class="paper">
+    <h3>通过噪声引导的层选择提高跨域目标检测的参数效率</h3>
+    <p class="paper-title-en" lang="en">Parameter Efficient Domain Adaptive Object Detection via Noise-Guided Layer Selection</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Tzuhsuan Huang</span> · <span class="credit-item">I-Sheng Fang</span> · <span class="credit-item">Pin-Yen Chiu</span> · <span class="credit-item">Jun-Cheng Chen</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">中央研究院资讯科技创新研究中心</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.14474v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">对同一输入分别做干净前向与噪声扰动前向，NGLS 用特征稳定度挑出需要微调的骨干层。在 Cityscapes 到 Foggy Cityscapes 的一组无源域适应实验中，可训练参数减少 98%。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">NGLS compares clean and noise-perturbed forward passes to select stable backbone layers for adaptation. In one source-free experiment from Cityscapes to Foggy Cityscapes it reduces trainable parameters by 98%.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Domain Adaptive Object Detection (DAOD) aims to adapt a detector trained on a labeled source domain so that it generalizes well to an unlabeled target domain with a different data distribution. Existing DAOD methods typically fine-tune the entire source model on the target domain, resulting in unnecessary parameter updates and increased GPU memory consumption. In contrast, we show that fine-tuning only a subset of backbone layers can achieve comparable or even superior performance. In this paper, we propose Noise-Guided Layer Selection, NGLS, to efficiently identify these layers. Specifically, we measure the stability of each backbone layer by assessing the similarity of its outputs on clean inputs and noise-injected inputs, and we select stable layers for fine-tuning. To demonstrate the effectiveness of NGLS, we integrate it into both Source-Free Object Detection (SFOD) and Unsupervised Domain Adaptive Object Detection (UDAOD) methods, which use different detectors such as Faster R-CNN (FRCNN) and Deformable DETR (DeDETR) as the base model. The experimental results demonstrate that our method significantly reduces the number of trainable parameters and GPU memory usage while maintaining comparable or even surpassing performance compared to baseline methods. For example, on the Cityscapes to Foggy Cityscapes adaptation, our method reduces 98% of trainable parameters and 20% of peak memory usage when adapting a DeDETR-based SFOD model, and improves the detection performance by 0.9% mAP.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.14474v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">域适应目标检测（DAOD）旨在将有标签源域上训练的检测器适配到数据分布不同的无标签目标域。现有 DAOD 方法通常在目标域上微调整个源模型，造成不必要的参数更新并增加 GPU 显存消耗。我们发现，仅微调部分骨干层便可取得相当甚至更好的性能。本文提出噪声引导层选择（NGLS）以高效识别这些层。具体来说，我们比较各骨干层在干净输入与注入噪声的输入上的输出相似度，衡量其稳定性，并选择稳定的层进行微调。为验证 NGLS 的效果，我们将其整合到无源目标检测（SFOD）和无监督域适应目标检测（UDAOD）方法中，覆盖 Faster R-CNN（FRCNN）和 Deformable DETR（DeDETR）等不同基础检测器。实验显示，与基线相比，该方法显著减少了可训练参数和 GPU 显存占用，同时保持相当或更好的性能。例如，在从 Cityscapes 适应至 Foggy Cityscapes 的实验中，适配基于 DeDETR 的 SFOD 模型时，可训练参数减少 98%，峰值显存下降 20%，检测 mAP 提高 0.9 个百分点。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14474v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：稳定度不同的两个骨干层在投影和特征激活上的差异。">
+        <img src="../assets/previews/figures/2612.14474v1/fig-1-560-05d05910acd7.webp" alt="稳定度不同的两个骨干层在投影和特征激活上的差异。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 稳定度不同的两个骨干层在投影和特征激活上的差异。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14474v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：多个域适应基线使用 NGLS 后的参数量与性能比较。">
+        <img src="../assets/figures/2612.14474v1/fig-2.webp" alt="多个域适应基线使用 NGLS 后的参数量与性能比较。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 多个域适应基线使用 NGLS 后的参数量与性能比较。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14474v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：用辅助样本和两次前向计算相似度，按阈值选择骨干层。">
+        <img src="../assets/previews/figures/2612.14474v1/fig-3-560-5906f93a38a7.webp" alt="用辅助样本和两次前向计算相似度，按阈值选择骨干层。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 用辅助样本和两次前向计算相似度，按阈值选择骨干层。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>比较噪声注入前后的层输出，按稳定度决定微调范围，将层选择嵌入已有的域适应训练。</dd></div>
+      <div><dt>改进点</dt><dd>作者同时报告参数量和峰值显存。只更新少量参数后，两者的降幅不同，可据此估计实际训练资源。</dd></div>
+      <div><dt>局限</dt><dd>稳定度取决于选层时使用的输入和扰动。若迁移到遥感或光谱域，需要重新验证选中层能否保留小目标特征。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.14474v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.14474v1#page=1">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.14474v1#page=2">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.14474v1#page=3">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </article>
+<article class="paper">
+    <h3>H2-DETR 用分层混合视觉 Transformer 做实时目标检测</h3>
+    <p class="paper-title-en" lang="en">H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Longfei Liu<sup>[1]</sup></span> · <span class="credit-item">Yuting Li<sup>[2,3]</sup></span> · <span class="credit-item">Zhe Feng<sup>[1]</sup></span> · <span class="credit-item">Ke Ye<sup>[3]</sup></span> · <span class="credit-item">Shixiong Kai<sup>[3]</sup></span> · <span class="credit-item">Dexiong Chen<sup>[4]</sup></span> · <span class="credit-item">Weiran Huang<sup>[2]</sup></span> · <span class="credit-item">Xuanlong Yu<sup>[1]</sup></span> · <span class="credit-item">Xi Shen<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> Intellindust AI Lab</span> · <span class="credit-item"><sup>[2]</sup> 上海交通大学</span> · <span class="credit-item"><sup>[3]</sup> 华为诺亚方舟实验室</span> · <span class="credit-item"><sup>[4]</sup> 香港科技大学（广州）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.14489v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">H2-DETR 在高分辨率层用卷积保留小目标细节，在较粗网格上做全局注意力。小型和中型模型在以小目标为主的 VisDrone 上分别比 ECDet 高 3.0 和 3.6 个 AP 点。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">H2-DETR uses convolutions on fine grids and global attention on coarser grids. Its small and medium models improve AP over ECDet by 3.0 and 3.6 points on small-object-heavy VisDrone.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Distillation from large pretrained vision transformers (ViTs) has made compact ViT backbones competitive for real-time object detection. Yet among the real-time DETRs we compare, ViT-based models tend to lag behind their CNN-based counterparts on small objects at comparable overall accuracy. This gap motivates us to rethink the feature hierarchy of compact ViTs, given the importance of multi-scale representations, particularly high-resolution features, for small-object detection. We introduce H2-DETR, a real-time detector built upon a hierarchical hybrid ViT backbone, which learns fine-scale features directly through high-resolution convolutions and uses global self-attention at coarser resolutions to capture context efficiently. To distill this multi-scale backbone from a plain ViT teacher operating on a single spatial grid, we interpolate features from multiple backbone stages to a common spatial resolution and jointly align them with those of the teacher. On VisDrone, where small objects predominate, the small and medium variants improve AP over ECDet by 3.0 and 3.6 points, respectively. H2-DETR establishes a new state of the art in real-time object detection on COCO. With Objects365 pretraining, H2-DETR improves COCO small-object AP (AP$_S$) over ECDet by 2.1--3.0 points across four model sizes. Notably, H2-DETR-X achieves 61.0 box AP on COCO, surpassing RF-DETR-2X by 0.9 points with only 41% as many parameters and 1.68$\times$ faster inference speed. It also achieves 51.1 mask AP on COCO instance segmentation, surpassing all existing real-time methods.Code and pretrained models are available at https://intellindust-ai-lab.github.io/projects/H2-DETR/.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.14489v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">从大型预训练视觉 Transformer（ViT）蒸馏，使紧凑 ViT 骨干在实时目标检测中具备竞争力。然而，在我们比较的实时 DETR 中，当总体精度相当时，采用 ViT 的模型在小目标上往往落后于采用 CNN 的模型。鉴于多尺度表征尤其是高分辨率特征对小目标检测的重要性，这一差距促使我们重新审视紧凑 ViT 的特征层级。我们提出实时检测器 H2-DETR，基于分层混合 ViT 骨干，直接用高分辨率卷积学习细尺度特征，在较粗分辨率上利用全局自注意力高效捕捉上下文。为从仅在单一空间网格上运行的普通 ViT 教师蒸馏这一多尺度骨干，我们将多个骨干阶段的特征插值至共同的空间分辨率，并与教师特征联合对齐。在以小目标为主的 VisDrone 上，小型和中型变体的 AP 分别比 ECDet 高 3.0 和 3.6 个点。H2-DETR 在 COCO 实时目标检测上达到当时最优水平。经 Objects365 预训练，相较 ECDet，四种尺寸的 H2-DETR 将 COCO 小目标 AP 提高了 2.1 至 3.0 个点。其中 H2-DETR-X 在 COCO 上取得 61.0 框 AP，超过 RF-DETR-2X 0.9 个点，参数量仅为其 41%，推理速度为其 1.68 倍。它在 COCO 实例分割上还取得 51.1 掩码 AP，超过论文比较的所有实时方法。代码和预训练模型已在项目页公布（https://intellindust-ai-lab.github.io/projects/H2-DETR/）。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14489v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：不同模型的精度、参数量、延迟与小目标指标。">
+        <img src="../assets/previews/figures/2612.14489v1/fig-1-560-c658b5c44c36.webp" alt="不同模型的精度、参数量、延迟与小目标指标。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 不同模型的精度、参数量、延迟与小目标指标。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14489v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：在整体精度相近时比较 COCO 小目标 AP。">
+        <img src="../assets/previews/figures/2612.14489v1/fig-2-560-05d7b2890e71.webp" alt="在整体精度相近时比较 COCO 小目标 AP。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 在整体精度相近时比较 COCO 小目标 AP。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14489v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：混合骨干提取多尺度特征，经过编码器、解码器生成目标预测。">
+        <img src="../assets/previews/figures/2612.14489v1/fig-3-560-9c8fec5dc065.webp" alt="混合骨干提取多尺度特征，经过编码器、解码器生成目标预测。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 混合骨干提取多尺度特征，经过编码器、解码器生成目标预测。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>将高分辨率卷积、多尺度特征和粗分辨率注意力结合，再将各尺度映射到教师模型的网格进行蒸馏。</dd></div>
+      <div><dt>改进点</dt><dd>图 2 同时看整体 AP 和小目标 AP，可检验整体精度相近的模型在小目标上是否仍有差距。</dd></div>
+      <div><dt>局限</dt><dd>论文的延迟比较绑定具体硬件、推理工具和精度。迁移到机载设备时，需重新测量高分辨率特征图的开销。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.14489v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.14489v1#page=1">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.14489v1#page=2">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.14489v1#page=4">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </article>
+    </section>
+
+    <section class="issue-section" id="agents" aria-labelledby="agents-title">
+      <div class="section-banner">
+        <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
+        <div class="section-art art-motion" data-character="agents" aria-hidden="true">
+      <img src="../assets/previews/topics/agents-360-01c6047d9ae7.webp" srcset="../assets/previews/topics/agents-360-01c6047d9ae7.webp 360w, ../assets/previews/topics/agents-720-01c6047d9ae7.webp 720w, ../assets/previews/topics/agents-960-01c6047d9ae7.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper">
+    <h3>SeaMem 用结构化证据检索支持智能体的长期记忆</h3>
+    <p class="paper-title-en" lang="en">SeaMem: Structured Evidence Access for Long-Term Agent Memory</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Zian Zhao<sup>[1]</sup></span> · <span class="credit-item">Mingxing Mu<sup>[2]</sup></span> · <span class="credit-item">Lu Mi<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 清华大学人工智能学院</span> · <span class="credit-item"><sup>[2]</sup> 清华大学航天航空学院</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.13756v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">历史记录里已经写着答案，模型仍可能漏读。SeaMem 让规划器沿线索找原始记录，也为没有显式线索的记录组保留阅读预算。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">A model can miss an answer already present in the history. SeaMem follows cues to original records while reserving some of the reading budget for groups without explicit cues.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts. Yet every memory system we reproduce scores below long-context reading, the backbone LLM reading the raw history in its native context window with no memory system. Long-context reading errs on a quarter of single-hop fact consolidation questions whose answer is in context. What determines the answer is which original records reach the model. We therefore define memory&#39;s task as evidence access: delivering the few original records a question requires. Reading by cue leaves two gaps: a visible gap, where a record already read points to missing evidence, and an invisible gap, where no cue exists and evidence is silently missed. We present SeaMem, which organizes an intact history into scopes, Owners: reads inside an Owner deliver few, precise original records; a Planner follows cues across Owners; and a structured read gives every Owner a share of the reading budget. On MemoryAgentBench, SeaMem scores 63.3 $\pm$ 0.6 against 59.2 for long-context reading at about half its tokens, leading where a cue exists and within two points where none does. On BEAM it attains the highest average from 100K to 1M tokens.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.13756v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">长程智能体的记忆系统通过更丰富的存储或更长的上下文向模型展示更多历史。然而，我们复现的每一种记忆系统，得分都低于长上下文直接阅读，即由骨干大语言模型在其原生上下文窗口中读取原始历史，不使用外部记忆系统。即使答案就在上下文中，长上下文阅读在单跳事实整合问题上也会答错约四分之一。决定回答的是哪些原始记录实际到达模型。因此，我们将记忆的任务定义为证据访问，即送达问题所需的少量原始记录。沿线索阅读会留下两种缺口。可见缺口是已读记录指向尚未取得的证据。不可见缺口则没有线索，证据会在不被察觉的情况下遗漏。我们提出 SeaMem，把完整历史划分为称为 Owner 的范围。在单个 Owner 内读取会返回少量精确的原始记录，规划器沿线索跨 Owner 阅读，结构化读取还让每个 Owner 都能分到一部分阅读预算。在 MemoryAgentBench 上，SeaMem 仅用约一半的 token 取得 63.3 ± 0.6 分，长上下文直接阅读为 59.2 分。有线索时 SeaMem 领先，无线索时双方相差在两分以内。在 BEAM 上，它在 100K 到 1M token 的范围内取得最高平均分。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.13756v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：不同系统在各骨干模型下的总 token 消耗与整体得分。">
+        <img src="../assets/previews/figures/2612.13756v1/fig-1-560-7b0804927460.webp" alt="不同系统在各骨干模型下的总 token 消耗与整体得分。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 不同系统在各骨干模型下的总 token 消耗与整体得分。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.13756v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：同一排期问题中，分组方式和阅读路径如何改变最终取得的证据。">
+        <img src="../assets/previews/figures/2612.13756v1/fig-2-560-03579794abf1.webp" alt="同一排期问题中，分组方式和阅读路径如何改变最终取得的证据。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 同一排期问题中，分组方式和阅读路径如何改变最终取得的证据。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.13756v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：从保留原始历史到分组、规划和汇总证据的访问流程。">
+        <img src="../assets/previews/figures/2612.13756v1/fig-3-560-04200b89bd96.webp" alt="从保留原始历史到分组、规划和汇总证据的访问流程。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 从保留原始历史到分组、规划和汇总证据的访问流程。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>保留完整历史，给记录分组。一次问题驱动的阅读可沿线索跨组，也可以主动检查尚未出现线索的组。</dd></div>
+      <div><dt>改进点</dt><dd>图 2 把同一问题能否看到关键错误记录画出来，便于区分“记在库里”和“实际读到了”两种情况。</dd></div>
+      <div><dt>局限</dt><dd>无线索时如何分配有限预算仍是难点。作者报告此类问题与长上下文直接阅读的成绩接近。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.13756v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-10-25 · <a href="https://arxiv.org/pdf/2612.13756v1#page=2">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.13756v1#page=3">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.13756v1#page=5">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p>
+  </article>
+<article class="paper">
+    <h3>CATCH 用反事实轨迹评测长程智能体如何保留可用于行动的上下文</h3>
+    <p class="paper-title-en" lang="en">CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Jinhao Chen<sup>[1]</sup></span> · <span class="credit-item">Xinyu Li<sup>[2]</sup></span> · <span class="credit-item">Qinyi Jiang<sup>[3]</sup></span> · <span class="credit-item">Tianyu Wo<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 北京航空航天大学</span> · <span class="credit-item"><sup>[2]</sup> 上海交通大学</span> · <span class="credit-item"><sup>[3]</sup> 中国人民大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.15367v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">先让系统决定留下哪些信息，再揭示问题。CATCH 将只差一个必要事件的两条轨迹配成一对，只有两边都能恢复状态并执行正确动作才得分。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">CATCH reveals the question after the system commits to what it will retain. Paired trajectories differ in one necessary event, and credit requires the correct state and action in both variants.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Long-horizon agents must decide what to retain before they know which parts of an evolving trajectory will matter. Existing long-context and memory evaluations often reveal the query during evidence selection or score only the final outcome, making it difficult to distinguish state unavailability, failed readout, and incorrect state-to-action execution. We introduce CATCH (Counterfactual Assessment of Trajectory Context Handling), an access-aware benchmark that tests whether a context-management route preserves the multi-event state needed for a later action. In its core suite, CATCH-Compose, each route commits what will remain accessible before a late-bound probe is revealed; every item is a length-matched counterfactual pair whose variants differ in one necessary event and therefore require different states and actions, and paired compositional success (PCS) credits a route only when both variants recover both. Evaluating fourteen routes across three access envelopes, eight relation families, and 32K-128K-token trajectories, CATCH exposes three bottlenecks. Availability: pre-probe active-context routes reach 0-26.3% PCS on the source-native split, whereas post-probe raw-history retrieval reaches 81.3-98.8%. Readout: on Fresh Semantic-Hard, lexical and dense retrieval falls to 13.8-21.3% while a single generated-query route reaches 86.3%; raw access alone does not guarantee semantic readout. Actionability: structured-memory routes recover far more state-correct pairs than state-and-action-correct pairs; actionable memory must also preserve the decision rule that maps state to action. CATCH reframes context management as preserving actionable, decision-relevant state under late-bound requests rather than reducing tokens or recalling isolated facts.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.15367v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">长程智能体必须在知道演变中的轨迹有哪些部分会有用之前决定保留什么。现有长上下文和记忆评测往往在选择证据时就揭示查询，或只评估最终结果，因此难以区分状态不可访问、读取失败以及从状态到动作的执行错误。我们提出 CATCH（轨迹上下文处理的反事实评估），这是一项考虑访问条件的基准，检验上下文管理流程是否保留了后续动作所需的多事件状态。在核心套件 CATCH-Compose 中，各流程需在获知后置问题前确定哪些内容仍可访问。每个样本是一对等长的反事实轨迹，仅有一个必要事件不同，因而要求不同的状态和动作。只有在两个变体中都恢复了正确状态并给出正确动作，才计为一次配对组合成功（PCS）。我们在三种访问条件、八类关系、32K 至 128K token 的轨迹上评估十四种流程，揭示了三个瓶颈。在可用性方面，原始表述划分上，问题揭示前仅保留活动上下文的流程取得 0 至 26.3% 的 PCS，问题揭示后可以检索原始历史的流程则为 81.3% 至 98.8%。在读取方面，Fresh Semantic-Hard 上的词项与稠密检索降至 13.8% 至 21.3%，使用单条生成查询的流程达到 86.3%，说明即使能访问原始记录也未必能按语义读出所需信息。在可行动性方面，结构化记忆正确恢复两边状态的样本对，远多于状态与动作均正确的样本对。可用于行动的记忆还需保存把状态映射到动作的决策规则。CATCH 将上下文管理的评估目标转向在后置请求下保留可行动、与决策相关的状态，超越单纯减少 token 或回忆孤立事实。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.15367v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：只改变一项授权事件，构造两条需要不同决策的轨迹。">
+        <img src="../assets/previews/figures/2612.15367v1/fig-1-560-3a2c1e528d46.webp" alt="只改变一项授权事件，构造两条需要不同决策的轨迹。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 只改变一项授权事件，构造两条需要不同决策的轨迹。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.15367v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：不同访问条件下系统在原始表述与困难语义改写划分上的配对成功率。">
+        <img src="../assets/previews/figures/2612.15367v1/fig-2-560-9ba29f4130cc.webp" alt="不同访问条件下系统在原始表述与困难语义改写划分上的配对成功率。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 不同访问条件下系统在原始表述与困难语义改写划分上的配对成功率。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.15367v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：将失败拆为状态未恢复与状态正确但动作错误等情况。">
+        <img src="../assets/previews/figures/2612.15367v1/fig-3-560-a2e726a4a5ef.webp" alt="将失败拆为状态未恢复与状态正确但动作错误等情况。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 将失败拆为状态未恢复与状态正确但动作错误等情况。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>控制问题何时出现、系统还可读取什么，以及轨迹中究竟哪个事件发生了变化。</dd></div>
+      <div><dt>改进点</dt><dd>图 3 将“状态已恢复，动作仍错”单列。搭配 SeaMem 阅读时，可进一步追问取回的证据是否足以决定行动。</dd></div>
+      <div><dt>局限</dt><dd>这些反事实对由受控规则构造。迁移到真实业务前，需要检验真实轨迹里的缺失事件、歧义或多个可接受动作会怎样影响评分。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.15367v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.15367v1#page=3">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.15367v1#page=7">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.15367v1#page=13">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </article>
+<article class="paper">
+    <h3>DuplexWorld-Omni 在日常任务中实时评测全双工视听智能体</h3>
+    <p class="paper-title-en" lang="en">DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Aryan Vijay Bhosale<sup>[1,2]</sup></span> · <span class="credit-item">Kaousheik Jayakumar<sup>[1,2]</sup></span> · <span class="credit-item">Harshit Rajgarhia<sup>[2]</sup></span> · <span class="credit-item">Akhil Pothanapalli<sup>[2]</sup></span> · <span class="credit-item">Ramani Duraiswami<sup>[1]</sup></span> · <span class="credit-item">Abhishek Mukherji<sup>[2]</sup></span> · <span class="credit-item">Dinesh Manocha<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 马里兰大学帕克分校</span> · <span class="credit-item"><sup>[2]</sup> Centific Global Solutions, Inc.</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.14354v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">用户说话、环境变化和工具操作可以同时发生。DuplexWorld-Omni 在五类环境中设置三阶段任务，论文中最强的级联系统也仅在 31.7% 的任务中完成全部阶段。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Conversation, changing surroundings and tool actions can overlap in DuplexWorld-Omni. Across five environments, the strongest cascade in the paper completes all three stages in only 31.7% of tasks.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Personal AI assistants must perceive and understand changes in their surroundings while interacting with them and simultaneously maintaining a conversation with the user. Existing benchmarks do not evaluate full-duplex audio-visual interaction in evolving environments where an assistant&#39;s actions shape subsequent events and task outcomes. We introduce DuplexWorld-Omni, a benchmark for real-time audio-visual full-duplex interaction comprising 360 three-stage tasks across five simulated environments: computer use, smart homes, Minecraft, pedestrian navigation and in-car assistance. Each task evaluates tool use across three stages and audio-visual perception through three cues that require agents to distinguish relevant events from distractors. We extend the $\tau^2$-bench framework with streaming video and interactive simulated environments to evaluate audio-visual perception and tool use during ongoing conversations. The strongest audio-visual speech system, a closed cascaded baseline, completes all three task stages in only 31.7% of tasks, handles 49.0% of user audio cues and only 32.6% of positive visual cues. Through extensive evaluation across 9 systems over 1,133 hours of live audio-visual evaluation, we show that models struggle to perceive audio-visual cues and complete tasks while maintaining full-duplex interaction.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.14354v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">个人 AI 助手需要在与周围环境交互的同时感知并理解环境变化，还要持续与用户对话。现有基准并未评测这一类不断演变的环境中的全双工视听交互，而助手的行动会影响后续事件及任务结果。我们提出 DuplexWorld-Omni，一个实时全双工视听交互基准，包含覆盖计算机使用、智能家居、Minecraft、步行导航和车内辅助五种模拟环境的 360 个三阶段任务。每项任务评估三个阶段的工具使用能力，还通过三个线索评估视听感知，要求智能体区分相关事件与干扰项。我们扩展了 τ²-bench 框架，加入流式视频和可交互的模拟环境，以评估持续对话中的视听感知与工具使用。最强的视听语音系统是一个闭源级联基线，它仅在 31.7% 的任务中完成全部三个阶段，处理了 49.0% 的用户语音线索和 32.6% 的正向视觉线索。通过对九套系统开展总计 1,133 小时的实时视听评估，我们发现模型在维持全双工交互的同时感知视听线索并完成任务仍有困难。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14354v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：实时环境随工具操作变化的回路和一个完整任务时间线。">
+        <img src="../assets/previews/figures/2612.14354v1/fig-1-560-1e82c5214069.webp" alt="实时环境随工具操作变化的回路和一个完整任务时间线。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 实时环境随工具操作变化的回路和一个完整任务时间线。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14354v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：五类模拟环境的初始状态、任务结果及视听提示示例。">
+        <img src="../assets/previews/figures/2612.14354v1/fig-2-560-07028c76fc57.webp" alt="五类模拟环境的初始状态、任务结果及视听提示示例。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 五类模拟环境的初始状态、任务结果及视听提示示例。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14354v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：评测时长、各阶段智能体技能和交互线索构成。">
+        <img src="../assets/previews/figures/2612.14354v1/fig-3-560-5b644a1d8f6a.webp" alt="评测时长、各阶段智能体技能和交互线索构成。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 评测时长、各阶段智能体技能和交互线索构成。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>让工具调用改变环境，随后从实时视频、语音和环境声音判断助手是否察觉变化，并能继续完成对话任务。</dd></div>
+      <div><dt>改进点</dt><dd>同一次任务可分别检查语音提示、视觉事件和最终工具执行。读者能定位助手在哪一步漏掉了线索。</dd></div>
+      <div><dt>局限</dt><dd>五种环境均为仿真。真实设备上的采集延迟、回声以及用户打断方式会影响结果，需要单独检验。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.14354v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.14354v1#page=2">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.14354v1#page=4">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.14354v1#page=5">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </article>
+    </section>
+
+    <section class="issue-section" id="food-ai" aria-labelledby="food-ai-title">
+      <div class="section-banner">
+        <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
+        <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
+      <img src="../assets/previews/topics/food-ai-360-71f39f20768c.webp" srcset="../assets/previews/topics/food-ai-360-71f39f20768c.webp 360w, ../assets/previews/topics/food-ai-720-71f39f20768c.webp 720w, ../assets/previews/topics/food-ai-960-71f39f20768c.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper">
+    <h3>Uni-Nutri 在以 RGB 为基础的任意模态组合下统一估计食物营养</h3>
+    <p class="paper-title-en" lang="en">Uni-Nutri: A Unified Framework for Food Nutrition Estimation with Arbitrary RGB-Anchored Modality Combinations</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Dongjian Yu<sup>[1]</sup></span> · <span class="credit-item">Weiqing Min<sup>[2,3]</sup></span> · <span class="credit-item">Xin Jin<sup>[4]</sup></span> · <span class="credit-item">Qian Jiang<sup>[4]</sup></span> · <span class="credit-item">Shuqiang Jiang<sup>[2,3]</sup></span> · <span class="credit-item">Yan Wang<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 四川大学计算机学院</span> · <span class="credit-item"><sup>[2]</sup> 中国科学院计算技术研究所人工智能安全全国重点实验室</span> · <span class="credit-item"><sup>[3]</sup> 中国科学院大学</span> · <span class="credit-item"><sup>[4]</sup> 云南大学软件学院</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.14380v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">同一道菜有时只有照片，有时还附深度图或食材清单。Uni-Nutri 用一套模型处理这些输入，并限制从照片推断的食材信息，使补全尽量有可见证据。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Uni-Nutri estimates meal nutrition from a photo with optional depth or ingredient information. It uses one model across input combinations and restricts ingredient completion to visually supported evidence.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Food nutrition estimation plays an important role in health management, dietary monitoring, and intelligent healthcare. Existing methods are typically designed for fixed input configurations, such as RGB, RGB-D, or RGB-D with ingredient information. However, not all modalities are available in real-world applications, and supporting different input configurations often requires separate models, leading to increased training and storage costs. To address this limitation, we propose Uni-Nutri, a unified framework for food nutrition estimation that handles arbitrary RGB-anchored modality combinations within a single model. Specifically, we introduce a complementarity-aware multimodal fusion that flexibly integrates available modalities while accounting for heterogeneous modality absence. We further propose Optimal Transport (OT)-guided depth proxy learning to recover missing geometric cues, while recoverability-aware ingredient semantic completion selectively recovers ingredient semantics supported by visual evidence. To better exploit the interaction between visual content and available ingredient information, we design visual-guided ingredient reasoning that identifies and emphasizes visually consistent ingredient semantics. Finally, we introduce progressive full-to-partial modality learning, transferring knowledge from complete observations to partial modality settings and improving robustness to missing modalities while preserving full-modality performance. Extensive experiments on multiple food nutrition estimation datasets demonstrate the effectiveness and robustness of Uni-Nutri under varying modality availability. Our code is available at https://github.com/yudongjian/Uni-Nutri</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.14380v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">食物营养估计在健康管理、膳食监测和智能医疗中起着重要作用。现有方法通常针对固定输入配置设计，例如 RGB、RGB-D 或带食材信息的 RGB-D。然而，实际应用中并非所有模态都可用，支持不同输入配置往往需要不同的模型，增加训练与存储成本。为解决这一局限，我们提出 Uni-Nutri，用单一模型处理任意以 RGB 为基础的模态组合。具体而言，我们引入感知互补性的多模态融合，灵活整合现有模态，同时考虑不同形式的模态缺失。我们进一步提出最优传输（OT）引导的深度代理学习以恢复缺失的几何线索，同时以感知可恢复性的食材语义补全，选择性地恢复有视觉证据支持的食材语义。为更好利用图像内容与现有食材信息之间的关联，我们设计了由视觉引导的食材推理，识别并突出与图像一致的食材语义。最后，我们引入从完整模态到部分模态的渐进学习，将完整观测中的知识迁移至部分模态设置，增强模态缺失时的鲁棒性，同时保持完整模态下的性能。在多个食物营养估计数据集上进行的广泛实验表明，Uni-Nutri 在不同模态可用条件下均有效且稳健。代码已在项目仓库公布（https://github.com/yudongjian/Uni-Nutri）。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14380v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：同一模型覆盖 RGB、深度和食材信息的不同可用组合。">
+        <img src="../assets/previews/figures/2612.14380v1/fig-1-560-70a73cf8e704.webp" alt="同一模型覆盖 RGB、深度和食材信息的不同可用组合。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 同一模型覆盖 RGB、深度和食材信息的不同可用组合。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14380v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：不同输入组合下的融合路径、深度代理与食材推理分支。">
+        <img src="../assets/previews/figures/2612.14380v1/fig-2-560-e82b3c0ffbcf.webp" alt="不同输入组合下的融合路径、深度代理与食材推理分支。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 不同输入组合下的融合路径、深度代理与食材推理分支。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14380v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：热量、质量和宏量营养素预测的 Grad-CAM 关注区域。">
+        <img src="../assets/previews/figures/2612.14380v1/fig-3-560-794f815e5202.webp" alt="热量、质量和宏量营养素预测的 Grad-CAM 关注区域。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 热量、质量和宏量营养素预测的 Grad-CAM 关注区域。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>以食物照片为必需输入，把可用的深度和食材信息融合进同一模型，估计能量、质量和宏量营养素。</dd></div>
+      <div><dt>改进点</dt><dd>缺深度时学习几何代理，缺食材标签时只补有视觉依据的内容。图 3 能用来检查不同营养属性是否关注了不同的食物区域。</dd></div>
+      <div><dt>局限</dt><dd>只从照片难以判断藏在菜中的油量或调料分量。用于实际膳食记录时，值得按这类不可见成分单独报告误差。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.14380v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.14380v1#page=1">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.14380v1#page=3">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.14380v1#page=7">Fig. 3 原页</a></p>
+  </article>
+    </section>
+
+    <section class="issue-section" id="highlights" aria-labelledby="highlights-title">
+      <div class="section-banner">
+        <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
+        <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
+      <img src="../assets/previews/topics/highlights-360-97257b5d3a2e.webp" srcset="../assets/previews/topics/highlights-360-97257b5d3a2e.webp 360w, ../assets/previews/topics/highlights-720-97257b5d3a2e.webp 720w, ../assets/previews/topics/highlights-960-97257b5d3a2e.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper">
+    <h3>CropCode 从稀疏多模态田间观测反推受遮挡作物的三维几何</h3>
+    <p class="paper-title-en" lang="en">CropCode: Inverse Procedural Modeling of Occluded Row Crop Geometry from Sparse Multimodal Field Observations</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Alloy Das<sup>[1]</sup></span> · <span class="credit-item">Yongyun Song<sup>[1]</sup></span> · <span class="credit-item">Jorge Vazquez<sup>[2]</sup></span> · <span class="credit-item">Talukder Zaki Jubery<sup>[1]</sup></span> · <span class="credit-item">Antriksh Srivastava<sup>[1]</sup></span> · <span class="credit-item">Muhammad Arbab Arshad<sup>[1]</sup></span> · <span class="credit-item">Adarsh Krishnamurthy<sup>[1]</sup></span> · <span class="credit-item">Soumik Sarkar<sup>[1]</sup></span> · <span class="credit-item">Bedrich Benes<sup>[2]</sup></span> · <span class="credit-item">Baskar Ganapathysubramanian<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 艾奥瓦州立大学</span> · <span class="credit-item"><sup>[2]</sup> 普渡大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.13988v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">从一张照片估计被遮住的叶片数量，需要学到整株作物的形态规律。CropCode 直接预测可编辑的植株参数，并在玉米和高粱上比较了先重建点云再估计参数的路线。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">CropCode predicts editable plant parameters directly from sparse observations, including a single photograph. On maize and sorghum it compares this approach with first reconstructing a point cloud and then fitting parameters.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Recovering thin, heavily occluded structures from sparse sensing remains an open problem in 3D vision, and row crops are an extreme case: leaves are millimeters thick and up to a meter long, neighboring plants occlude one another, and field campaigns capture only a single photograph, a noisy depth map, or a partial point cloud per plant. We introduce CropCode, which recovers the complete, interpretable procedural model of a plant (leaf count, insertion heights, leaf angles, and surface geometry) from any subset of RGB, depth, and point-cloud observations in a single forward pass. A realistic plant procedural generator serves as both the training data and the output space. We pretrain a masked autoencoder on all modalities of 15,000 generated plants per species (maize and sorghum), distill it into single-sensor students, and fine-tune it on simulated crop rows in which neighboring leaves deform on contact. Row fine-tuning removes 85% (sorghum) and 92% (maize) of the error introduced by occluding neighbors. On rows assembled from real plants, fine-tuning on real plants reduces the median height error on held-out maize to 1.6%, at milliseconds per plant. From a single image, CropCode predicts leaf count within one leaf on 91% (sorghum) and 97% (maize) of plants, versus 30% and 7% for a two-stage image-to-point-cloud-to-parameters variant. Training on all modalities improves single-sensor predictions, and distillation reduces cross-modal generation loss by 30% (sorghum) and 44% (maize). We also release FieldScan, a 30,000-plant, two-species benchmark pairing RGB, depth, and point-cloud captures under simulated row occlusion with exact procedural ground truth. CropCode is a step toward generating plant-level 3D digital assets at field scale for agriculture. Code and project page: https://alloydas.github.io/CropCode/</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.13988v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">从稀疏观测恢复纤薄、严重遮挡的结构，仍是三维视觉的开放问题。行栽作物是个极端例子。叶片仅数毫米厚，长度却可达一米，相邻植株相互遮挡，田间采集往往只能为每株留下单张照片、一张有噪深度图或局部点云。我们提出 CropCode，一次前向传播即可从 RGB、深度和点云观测的任意子集中恢复完整、可解释的植株程序化模型，包括叶片数、着生高度、叶片角度和表面几何。逼真的植株程序化生成器同时提供训练数据和输出空间。我们用每个物种（玉米和高粱）各 15,000 株生成植株的全部模态预训练掩码自编码器，再将其蒸馏到单传感器学生模型，并在相邻叶片接触时会发生形变的模拟作物行上微调。行场景微调消除了相邻植株遮挡所引入误差的 85%（高粱）和 92%（玉米）。在用真实植株组装的作物行上，经真实植株微调后，留出的玉米样本高度中位误差降至 1.6%，每株耗时为毫秒量级。仅凭一张图像，CropCode 的叶片数预测在 91% 的高粱和 97% 的玉米样本上误差不超过一片。先由图像生成点云再求参数的两阶段变体，对应比例仅为 30% 和 7%。使用全部模态训练可改善单传感器预测，蒸馏使高粱和玉米的跨模态生成损失分别降低 30% 和 44%。我们还发布了 FieldScan，覆盖两种作物、共 30,000 株，将模拟行间遮挡下的 RGB、深度、点云采集与精确的程序化真值配对。CropCode 朝着为农业在田块尺度生成植株级三维数字资产迈出了一步。代码与项目页已公开（https://alloydas.github.io/CropCode/）。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.13988v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：从受遮挡的单模态或多模态输入推断株高、叶数及几何。">
+        <img src="../assets/previews/figures/2612.13988v1/fig-1-560-05d386d4c5d4.webp" alt="从受遮挡的单模态或多模态输入推断株高、叶数及几何。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 从受遮挡的单模态或多模态输入推断株高、叶数及几何。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.13988v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：多模态预训练、单传感器蒸馏和行间遮挡微调。">
+        <img src="../assets/previews/figures/2612.13988v1/fig-2-560-1297caa5cacc.webp" alt="多模态预训练、单传感器蒸馏和行间遮挡微调。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 多模态预训练、单传感器蒸馏和行间遮挡微调。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.13988v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：FieldScan 的两种作物、对齐模态、多视角及行间遮挡标注。">
+        <img src="../assets/previews/figures/2612.13988v1/fig-3-560-8c9bc38d0b09.webp" alt="FieldScan 的两种作物、对齐模态、多视角及行间遮挡标注。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> FieldScan 的两种作物、对齐模态、多视角及行间遮挡标注。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>把重建结果表示成可生成三维表面的植株参数。RGB、深度、点云齐全或只有其中一种时，都可尝试反推这些参数。</dd></div>
+      <div><dt>改进点</dt><dd>程序化生成器给遮挡区域也提供训练真值。图 3 展示了在同一视角下如何对齐图像、深度、点云与参数。</dd></div>
+      <div><dt>局限</dt><dd>训练与评测集中在玉米和高粱。扩展到叶序、分枝方式差别大的物种时，还需要检验输出参数能否描述这些结构。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.13988v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-08 · <a href="https://arxiv.org/pdf/2612.13988v1#page=1">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.13988v1#page=4">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.13988v1#page=5">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </article>
+<article class="paper">
+    <h3>AgentReconArena 从五个方面评测视觉语言智能体的三维重建</h3>
+    <p class="paper-title-en" lang="en">AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Haoxuan Li<sup>[1]</sup></span> · <span class="credit-item">Ziya Erkoç<sup>[1]</sup></span> · <span class="credit-item">Sebastian Schwarz<sup>[2]</sup></span> · <span class="credit-item">Lei Li<sup>[3]</sup></span> · <span class="credit-item">Angela Dai<sup>[1]</sup></span> · <span class="credit-item">Matthias Nießner<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 慕尼黑工业大学</span> · <span class="credit-item"><sup>[2]</sup> 奥迪股份公司</span> · <span class="credit-item"><sup>[3]</sup> 弗吉尼亚大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.15179v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">两个房间的渲染图可能很像，物体的位置和物理稳定性却不同。AgentReconArena 在真实扫描上分别测量这几项，并比较基础模型与搭配工具各自带来的收益。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Similar room renderings can conceal errors in object placement or physical stability. AgentReconArena measures these properties on real scans and separates the effects of the base model and its supporting tools.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Vision-language model (VLM) agents have recently been applied to 3D reconstruction. Instead of a point cloud or a radiance field, they produce structured scenes of separate, editable objects, enabling applications in content creation, digital twins, simulation, and robotics. Existing evaluations use synthetic environments or isolated objects and assess only one or two aspects, typically the rendered appearance or the geometry error, whereas a usable reconstruction must also be correct in other aspects, such as objects and their arrangement. We introduce AgentReconArena, a comprehensive benchmark for agentic structured 3D reconstruction on real ScanNet++ captures. It scores five complementary aspects, covering geometry, object matching, layout, visual fidelity and physical stability, and complements the perceptual aspects with human and VLM studies. Using AgentReconArena, we study the two factors that shape reconstruction quality: the base VLM and the harness. We compare base models within the same default harness and decompose existing agentic 3D systems into reusable harness components that we evaluate individually and in combination. AgentReconArena clearly separates the base models and shows the strengths and weaknesses of each one across the five aspects. It also attributes harness gains to individual components, identifies the components that effectively improve the aspects they target, and finds that their combination improves every aspect over the default harness. By making five complementary aspects of structured reconstruction measurable and attributing progress to the base model or to individual harness components, AgentReconArena provides a foundation for understanding and advancing agentic 3D reconstruction.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.15179v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">视觉语言模型（VLM）智能体近来被用于三维重建。它们生成由彼此分离、可编辑物体组成的结构化场景，而非点云或辐射场，因而可应用于内容创作、数字孪生、模拟和机器人。现有评测采用合成环境或孤立物体，只评估一至两个方面，通常是渲染外观或几何误差，但可用的重建还必须在物体及其排列等其他方面正确。我们提出 AgentReconArena，这是一个基于真实 ScanNet++ 采集场景的综合基准，用于评测智能体的结构化三维重建。它对几何、物体匹配、布局、视觉保真度和物理稳定性五个互补方面评分，并用人类与 VLM 评测补充感知相关指标。借助 AgentReconArena，我们研究影响重建质量的两个因素，即基础 VLM 及其外围工具和执行框架。我们在相同的默认框架内比较基础模型，并把现有智能体三维系统拆为可复用组件，单独和组合评估它们。AgentReconArena 明确区分了不同基础模型，揭示各模型在五个方面的优缺点。它还将框架带来的收益归因到具体组件，辨明哪些组件能有效改善其针对的维度，并发现将它们组合后，五个方面均优于默认框架。通过量化结构化重建的五个互补方面，并将进展归因于基础模型或单个框架组件，AgentReconArena 为理解和推进智能体三维重建提供了基础。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.15179v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：重建示例、单次运行成本和五维分数揭示不同系统的取舍。">
+        <img src="../assets/previews/figures/2612.15179v1/fig-1-560-910bf7361ab2.webp" alt="重建示例、单次运行成本和五维分数揭示不同系统的取舍。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 重建示例、单次运行成本和五维分数揭示不同系统的取舍。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.15179v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：从场景选择、智能体构建到几何与物理评测的流程。">
+        <img src="../assets/previews/figures/2612.15179v1/fig-2-560-0ab1621e2282.webp" alt="从场景选择、智能体构建到几何与物理评测的流程。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 从场景选择、智能体构建到几何与物理评测的流程。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.15179v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：两处真实场景的重建结果、留出视角与渲染细节比较。">
+        <img src="../assets/previews/figures/2612.15179v1/fig-3-560-697acaacf4e3.webp" alt="两处真实场景的重建结果、留出视角与渲染细节比较。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 两处真实场景的重建结果、留出视角与渲染细节比较。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>智能体依据有相机位姿的稀疏照片搭建可编辑房间，用留出的照片、激光扫描和物理模拟分别核验结果。</dd></div>
+      <div><dt>改进点</dt><dd>在同一执行框架中更换基础模型，再固定模型增减工具组件。图 1 的五维图可以看出一次改动改善了哪项指标。</dd></div>
+      <div><dt>局限</dt><dd>数据来自 ScanNet++ 的室内采集。对室外场景、动态物体或不同材质条件下的性能，需要另设实验。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.15179v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.15179v1#page=1">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.15179v1#page=4">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.15179v1#page=5">Fig. 3 原页</a></p>
+  </article>
+    </section>
+
+    <section class="issue-section" id="classics" aria-labelledby="classics-title">
+      <div class="section-banner">
+        <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
+        <div class="section-art art-motion" data-character="classics" aria-hidden="true">
+      <img src="../assets/previews/topics/classics-360-ccf454c7e13c.webp" srcset="../assets/previews/topics/classics-360-ccf454c7e13c.webp 360w, ../assets/previews/topics/classics-720-ccf454c7e13c.webp 720w, ../assets/previews/topics/classics-960-ccf454c7e13c.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>本期未选。</p>
+
+    </section>
+
+    <section class="issue-section" id="conference" aria-labelledby="conference-title">
+      <div class="section-banner">
+        <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
+        <div class="section-art art-motion" data-character="conference" aria-hidden="true">
+      <img src="../assets/previews/topics/conference-360-c42c2376ade1.webp" srcset="../assets/previews/topics/conference-360-c42c2376ade1.webp 360w, ../assets/previews/topics/conference-720-c42c2376ade1.webp 720w, ../assets/previews/topics/conference-960-c42c2376ade1.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>本期未选。</p>
+
+    </section>
+
+    <section class="issue-section" id="sources" aria-labelledby="sources-title">
+      <div class="section-plain">
+        <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
+
+      </div>
+      <p><a href="https://info.arxiv.org/help/availability.html">arXiv 公告日程</a> · <a href="https://arxiv.org/list/cs.CV/2026-12?show=2000">cs.CV 12 月分类归档</a> · <a href="https://arxiv.org/list/eess.IV/2026-12?show=2000">eess.IV 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.AI/2026-12?show=2000">cs.AI 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.LG/2026-12?show=2000">cs.LG 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.RO/2026-12?show=2000">cs.RO 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.CL/2026-12?show=2000">cs.CL 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.IR/2026-12?show=2000">cs.IR 12 月分类归档</a></p>
+
+    </section>
+        <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-10.html">← 上一期 2026-12-10</a></nav>
+      </div>
+    </div></main>
+  <footer class="wrap footer">
+    <span>arXiv 日报 · 日期按北京时间记录</span>
+    <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
+  </footer>
+  <script src="../applause.js?v=3c4f3ecb93db" defer></script>
+  <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=407c1594044a" defer></script>
+  <dialog class="figure-modal" aria-label="论文原图">
+    <form method="dialog"><button value="close" aria-label="关闭原图" autofocus>×</button></form>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <a class="figure-open" target="_blank" rel="noopener">在新标签页打开原图 ↗</a>
+  </dialog><script src="../gallery.js?v=80b50a1fa16d" defer></script>
+</body>
+</html>
