@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-10 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=c56be3f4531e">
+  <link rel="stylesheet" href="../styles.css?v=07567ebd54de">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -45,7 +45,7 @@
       <div class="issue-content">
         <details class="brief"><summary>本期导读与收录范围</summary><p><strong>优先读</strong> ReViseSR 的图 1 将标志上的文字与旁边的砖纹放在一起，展示哪些局部需要修，哪些应该保留。可以搭配 SRCNN 的图 2，对照一次端到端重建与对已有结果再次修订的区别。对智能体记忆感兴趣的读者，可以对照上下文书签如何找回旧观测，以及 StreamMT-Bench 如何检验跨轮回答。</p>
 <p><strong>本期范围</strong> 北京时间 2026-12-10 归档。本期共 13 篇，其中 10 篇新作、3 篇回读。超分、检测、智能体和主流文章四栏选自 arXiv 官方列表标为 2026-12-09 的新投稿批次。食品栏回读从菜品照片推断食谱的研究，经典和顶会栏分别回读 SRCNN 与 Mask R-CNN。卡片中的日期为所选论文 v1 的提交日期。</p></details>
-        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button></div>
+        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button><a class="saved-nav" href="../library.html?saved=1">我的待读 ↗</a></div>
 
     <section class="issue-section" data-topic="reconstruction" id="reconstruction" tabindex="-1" aria-labelledby="reconstruction-title">
       <div class="section-banner">
@@ -61,9 +61,9 @@
     <h3>ReViseSR：只修正生成式真实图像超分中的局部错误</h3>
     <p class="paper-title-en" lang="en">ReViseSR: Revising Generative Real-World Super-Resolution Where It Fails</p>
     <p class="paper-takeaway">将初始超分结果投回观测域以估计局部风险，再判断每个候选修正对观测一致性的影响。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-48f14c40643b" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12336v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：相同输入经过重新生成、迭代修复和选择性修订后的标志与砖墙纹理。">
+      <a class="figure-preview" href="../assets/figures/2612.12336v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：相同输入经过重新生成、迭代修复和选择性修订后的标志与砖墙纹理。">
         <img src="../assets/previews/figures/2612.12336v1/fig-1-560-6ea35b51fad5.webp" alt="相同输入经过重新生成、迭代修复和选择性修订后的标志与砖墙纹理。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -88,14 +88,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12336v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：从初始超分轨迹、风险估计到双分支局部修订的流程。">
+      <a class="figure-preview" href="../assets/figures/2612.12336v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：从初始超分轨迹、风险估计到双分支局部修订的流程。">
         <img src="../assets/previews/figures/2612.12336v1/fig-2-560-9d8be3adc516.webp" alt="从初始超分轨迹、风险估计到双分支局部修订的流程。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 从初始超分轨迹、风险估计到双分支局部修订的流程。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12336v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：相同风险下三个候选修正各自对应的合适强度。">
+      <a class="figure-preview" href="../assets/figures/2612.12336v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：相同风险下三个候选修正各自对应的合适强度。">
         <img src="../assets/previews/figures/2612.12336v1/fig-3-560-5e5e6102bafd.webp" alt="相同风险下三个候选修正各自对应的合适强度。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -116,9 +116,9 @@
     <h3>AGPOSR：为不同图像区域选择生成先验与增强强度</h3>
     <p class="paper-title-en" lang="en">AGPOSR: Adaptive Generative Prior Orchestration for Image Super-Resolution</p>
     <p class="paper-takeaway">从低质量图像检测文字和人脸，用区域信息决定由哪个专家处理，再选择相应增强幅度。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-d5d24ce1487f" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12319v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：比较同一张图中植被与文字区域的复原效果。">
+      <a class="figure-preview" href="../assets/figures/2612.12319v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：比较同一张图中植被与文字区域的复原效果。">
         <img src="../assets/previews/figures/2612.12319v1/fig-1-560-5be68034146b.webp" alt="比较同一张图中植被与文字区域的复原效果。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -143,14 +143,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12319v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：从输入掩码、内容专家分配到逐区域增强强度选择。">
+      <a class="figure-preview" href="../assets/figures/2612.12319v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：从输入掩码、内容专家分配到逐区域增强强度选择。">
         <img src="../assets/previews/figures/2612.12319v1/fig-2-560-81a0f791acb5.webp" alt="从输入掩码、内容专家分配到逐区域增强强度选择。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 从输入掩码、内容专家分配到逐区域增强强度选择。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12319v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：在实拍图像中对比字符、篮筐斜纹与树叶的局部细节。">
+      <a class="figure-preview" href="../assets/figures/2612.12319v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：在实拍图像中对比字符、篮筐斜纹与树叶的局部细节。">
         <img src="../assets/previews/figures/2612.12319v1/fig-3-560-0b0074ace972.webp" alt="在实拍图像中对比字符、篮筐斜纹与树叶的局部细节。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -171,9 +171,9 @@
     <h3>NAGDiff：用零空间引导与自适应 token 粒度进行像素空间扩散超分</h3>
     <p class="paper-title-en" lang="en">NAGDiff: Pixel-Space Diffusion with Null-Space Guidance and Adaptive Token Granularity for Image Super-Resolution</p>
     <p class="paper-takeaway">先确定低频结构，再限制细化时的扰动方向，并按预测收益分配空间计算。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-8af9915ef6b4" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12848v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：两步像素扩散、零空间重新加噪与粗细 token 分配的关系。">
+      <a class="figure-preview" href="../assets/figures/2612.12848v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：两步像素扩散、零空间重新加噪与粗细 token 分配的关系。">
         <img src="../assets/previews/figures/2612.12848v1/fig-1-560-358e51f2d9d9.webp" alt="两步像素扩散、零空间重新加噪与粗细 token 分配的关系。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -198,14 +198,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12848v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：ScreenSR 和 MobileSR-278 上文字与规则结构的复原对照。">
+      <a class="figure-preview" href="../assets/figures/2612.12848v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：ScreenSR 和 MobileSR-278 上文字与规则结构的复原对照。">
         <img src="../assets/previews/figures/2612.12848v1/fig-2-560-73954b746029.webp" alt="ScreenSR 和 MobileSR-278 上文字与规则结构的复原对照。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> ScreenSR 和 MobileSR-278 上文字与规则结构的复原对照。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12848v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：比较不同 token 粒度策略对字符边界和局部扭曲的影响。">
+      <a class="figure-preview" href="../assets/figures/2612.12848v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：比较不同 token 粒度策略对字符边界和局部扭曲的影响。">
         <img src="../assets/previews/figures/2612.12848v1/fig-3-560-8aec636f78fc.webp" alt="比较不同 token 粒度策略对字符边界和局部扭曲的影响。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -236,9 +236,9 @@
     <h3>在杂乱场景里找东西：多模态目标检测被忽略的能力差距</h3>
     <p class="paper-title-en" lang="en">Lost in the Sauce of Clutter: An Overlooked Gap in Multi-Modal Object Detection</p>
     <p class="paper-takeaway">同时测量“看见并定位”和“确认缺席”，并通过移除杂物观察同一目标的特征变化。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-f1278cab2baa" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12120v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：杂乱工作台上的目标存在性与定位问答，以及人工标注和模型答案。">
+      <a class="figure-preview" href="../assets/figures/2612.12120v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：杂乱工作台上的目标存在性与定位问答，以及人工标注和模型答案。">
         <img src="../assets/previews/figures/2612.12120v1/fig-1-560-180476e1ea1e.webp" alt="杂乱工作台上的目标存在性与定位问答，以及人工标注和模型答案。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -263,14 +263,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12120v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：与 COCO、POPE、AutoHallusion 图像样例的杂乱程度对照。">
+      <a class="figure-preview" href="../assets/figures/2612.12120v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：与 COCO、POPE、AutoHallusion 图像样例的杂乱程度对照。">
         <img src="../assets/previews/figures/2612.12120v1/fig-2-560-cf0c44275034.webp" alt="与 COCO、POPE、AutoHallusion 图像样例的杂乱程度对照。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 与 COCO、POPE、AutoHallusion 图像样例的杂乱程度对照。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12120v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：按真实框面积将目标分组，比较不同尺寸下的定位准确率。">
+      <a class="figure-preview" href="../assets/figures/2612.12120v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：按真实框面积将目标分组，比较不同尺寸下的定位准确率。">
         <img src="../assets/previews/figures/2612.12120v1/fig-3-560-631fc143fcd9.webp" alt="按真实框面积将目标分组，比较不同尺寸下的定位准确率。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -291,9 +291,9 @@
     <h3>异步车载雷达的多目标追踪与点云分割：共享轨迹假设的方法</h3>
     <p class="paper-title-en" lang="en">Unified Hypothesis-Driven Multi-Object Tracking and Point Cloud Segmentation for Asynchronous Automotive Radars</p>
     <p class="paper-takeaway">复用同一组轨迹假设融合各传感器观测、关联点云回波，并决定哪些物体应进入报告。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-3ca08a4fdbcf" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12224v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：交错扫描、共享假设融合、点标签与实例轨迹输出。">
+      <a class="figure-preview" href="../assets/figures/2612.12224v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：交错扫描、共享假设融合、点标签与实例轨迹输出。">
         <img src="../assets/previews/figures/2612.12224v1/fig-1-560-0e91e6d4a2e4.webp" alt="交错扫描、共享假设融合、点标签与实例轨迹输出。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -318,14 +318,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12224v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：一次异步融合过程中的视场、回波和交错观测。">
+      <a class="figure-preview" href="../assets/figures/2612.12224v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：一次异步融合过程中的视场、回波和交错观测。">
         <img src="../assets/previews/figures/2612.12224v1/fig-2-560-92e828bdb9ec.webp" alt="一次异步融合过程中的视场、回波和交错观测。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 一次异步融合过程中的视场、回波和交错观测。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12224v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：用目标范围与多普勒信息将回波分配到已有身份。">
+      <a class="figure-preview" href="../assets/figures/2612.12224v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：用目标范围与多普勒信息将回波分配到已有身份。">
         <img src="../assets/previews/figures/2612.12224v1/fig-3-560-bed7bdee7411.webp" alt="用目标范围与多普勒信息将回波分配到已有身份。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -346,9 +346,9 @@
     <h3>CAVE：无需微调的开放世界目标检测</h3>
     <p class="paper-title-en" lang="en">Training-Free Open World Object Detection</p>
     <p class="paper-takeaway">将和标注框匹配的候选区域聚为类别原型，在原有检测器输出上增加属性证据。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-844bb8154420" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12499v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：本地新增类别标签的使用场景与增量检测表现。">
+      <a class="figure-preview" href="../assets/figures/2612.12499v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：本地新增类别标签的使用场景与增量检测表现。">
         <img src="../assets/previews/figures/2612.12499v1/fig-1-560-e30c659a9618.webp" alt="本地新增类别标签的使用场景与增量检测表现。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -373,14 +373,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12499v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：收集类别原型和属性共现统计量，以及推理时的两种得分。">
+      <a class="figure-preview" href="../assets/figures/2612.12499v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：收集类别原型和属性共现统计量，以及推理时的两种得分。">
         <img src="../assets/previews/figures/2612.12499v1/fig-2-560-0a647fb6c8ab.webp" alt="收集类别原型和属性共现统计量，以及推理时的两种得分。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 收集类别原型和属性共现统计量，以及推理时的两种得分。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12499v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：对比基线与 CAVE 在羊群中定位黑羊的结果。">
+      <a class="figure-preview" href="../assets/figures/2612.12499v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：对比基线与 CAVE 在羊群中定位黑羊的结果。">
         <img src="../assets/previews/figures/2612.12499v1/fig-3-560-f4d158b57ebb.webp" alt="对比基线与 CAVE 在羊群中定位黑羊的结果。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -411,9 +411,9 @@
     <h3>让长时程大语言模型智能体找回已压缩的上下文</h3>
     <p class="paper-title-en" lang="en">Recoverable Context Compression for Long-Horizon LLM Agents</p>
     <p class="paper-takeaway">优先压缩已经结束的工作分支，将工具输出替换成书签，需要时再加载原始内容。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-ef7289f3d757" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12493v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：上下文缩短后，智能体保留原始观测的指针并可重新读取。">
+      <a class="figure-preview" href="../assets/figures/2612.12493v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：上下文缩短后，智能体保留原始观测的指针并可重新读取。">
         <img src="../assets/previews/figures/2612.12493v1/fig-1-560-5c0652c60cbc.webp" alt="上下文缩短后，智能体保留原始观测的指针并可重新读取。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -438,14 +438,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12493v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：从工具输出到工作分支和主上下文的逐级压缩规则。">
+      <a class="figure-preview" href="../assets/figures/2612.12493v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：从工具输出到工作分支和主上下文的逐级压缩规则。">
         <img src="../assets/previews/figures/2612.12493v1/fig-2-560-0289858cda7a.webp" alt="从工具输出到工作分支和主上下文的逐级压缩规则。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 从工具输出到工作分支和主上下文的逐级压缩规则。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12493v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：一条 BrowseComp-Plus 轨迹上压缩与回读操作对上下文长度的影响。">
+      <a class="figure-preview" href="../assets/figures/2612.12493v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：一条 BrowseComp-Plus 轨迹上压缩与回读操作对上下文长度的影响。">
         <img src="../assets/previews/figures/2612.12493v1/fig-3-560-e0d867a90f23.webp" alt="一条 BrowseComp-Plus 轨迹上压缩与回读操作对上下文长度的影响。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -466,9 +466,9 @@
     <h3>TWMI-Bench：评测主动视觉智能体的跨图像操作能力</h3>
     <p class="paper-title-en" lang="en">TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images</p>
     <p class="paper-takeaway">让模型处理依赖多幅图的任务，并核对选择工具的动机、每次操作以及最后的答案。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-467420315955" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.13699v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：任务样例、图像间依赖强度与可用工具概览。">
+      <a class="figure-preview" href="../assets/figures/2612.13699v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：任务样例、图像间依赖强度与可用工具概览。">
         <img src="../assets/previews/figures/2612.13699v1/fig-1-560-c456515cd137.webp" alt="任务样例、图像间依赖强度与可用工具概览。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -493,14 +493,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.13699v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：对照模型和人工参考轨迹的逐工具调用次数。">
+      <a class="figure-preview" href="../assets/figures/2612.13699v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：对照模型和人工参考轨迹的逐工具调用次数。">
         <img src="../assets/previews/figures/2612.13699v1/fig-2-560-72c06c4b9a88.webp" alt="对照模型和人工参考轨迹的逐工具调用次数。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 对照模型和人工参考轨迹的逐工具调用次数。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.13699v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：过程轨迹质量与最终答案准确率之间的关系。">
+      <a class="figure-preview" href="../assets/figures/2612.13699v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：过程轨迹质量与最终答案准确率之间的关系。">
         <img src="../assets/previews/figures/2612.13699v1/fig-3-560-53b5d17f54f0.webp" alt="过程轨迹质量与最终答案准确率之间的关系。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -521,9 +521,9 @@
     <h3>Cekura Bench：在相同对话位置施加扰动，评测实时语音智能体</h3>
     <p class="paper-title-en" lang="en">Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations</p>
     <p class="paper-takeaway">把触发打断、沉默和噪声的时机绑定到具体台词，比较相同对话进度上各系统的工具写入结果。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-8f545c795647" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12131v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：同一配置在预约与 Medicare 信息采集场景中连续三次通过的比例。">
+      <a class="figure-preview" href="../assets/figures/2612.12131v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：同一配置在预约与 Medicare 信息采集场景中连续三次通过的比例。">
         <img src="../assets/previews/figures/2612.12131v1/fig-1-560-851ead41e558.webp" alt="同一配置在预约与 Medicare 信息采集场景中连续三次通过的比例。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -548,14 +548,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12131v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：从条件脚本、实时来电到对话结果与工具参数评分的过程。">
+      <a class="figure-preview" href="../assets/figures/2612.12131v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：从条件脚本、实时来电到对话结果与工具参数评分的过程。">
         <img src="../assets/previews/figures/2612.12131v1/fig-2-560-714364a11adc.webp" alt="从条件脚本、实时来电到对话结果与工具参数评分的过程。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 从条件脚本、实时来电到对话结果与工具参数评分的过程。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12131v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：区分对话通过而工具校验失败，以及工具正确但对话未通过的情形。">
+      <a class="figure-preview" href="../assets/figures/2612.12131v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：区分对话通过而工具校验失败，以及工具正确但对话未通过的情形。">
         <img src="../assets/previews/figures/2612.12131v1/fig-3-560-0d5598d2123c.webp" alt="区分对话通过而工具校验失败，以及工具正确但对话未通过的情形。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -586,9 +586,9 @@
     <h3>逆向烹饪：从成菜照片生成食谱（食品专题回读）</h3>
     <p class="paper-title-en" lang="en">Inverse Cooking: Recipe Generation from Food Images</p>
     <p class="paper-takeaway">把食材预测作为中间结果呈现，使读者能够检查哪一种成分可能引起后续步骤的错误。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-661bbad909ba" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1812.06164v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：成菜照片及模型生成的标题、食材和步骤样例。">
+      <a class="figure-preview" href="../assets/figures/1812.06164v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：成菜照片及模型生成的标题、食材和步骤样例。">
         <img src="../assets/previews/figures/1812.06164v1/fig-1-560-eca95e26c767.webp" alt="成菜照片及模型生成的标题、食材和步骤样例。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -613,14 +613,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1812.06164v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：图像编码器、食材集合预测器和步骤生成器的连接方式。">
+      <a class="figure-preview" href="../assets/figures/1812.06164v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：图像编码器、食材集合预测器和步骤生成器的连接方式。">
         <img src="../assets/previews/figures/1812.06164v1/fig-2-560-8b7527270062.webp" alt="图像编码器、食材集合预测器和步骤生成器的连接方式。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 图像编码器、食材集合预测器和步骤生成器的连接方式。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1812.06164v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：步骤解码时融合图像和食材信息的四种注意力策略。">
+      <a class="figure-preview" href="../assets/figures/1812.06164v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：步骤解码时融合图像和食材信息的四种注意力策略。">
         <img src="../assets/previews/figures/1812.06164v1/fig-3-560-d3872a14fb53.webp" alt="步骤解码时融合图像和食材信息的四种注意力策略。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -651,9 +651,9 @@
     <h3>StreamMT-Bench：长视频流中的多轮多模态对话评测</h3>
     <p class="paper-title-en" lang="en">StreamMT-Bench: Benchmarking Multi-Turn Multimodal Dialogue over Long-Horizon Video Streams</p>
     <p class="paper-takeaway">用带时间戳的问题逐步播放视频，既测量每个答案覆盖多少事实，也记录请求发出后等多久才能获得回答。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-7be2aa8109fe" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12526v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：数据集的视频类型、时长和来源分布。">
+      <a class="figure-preview" href="../assets/figures/2612.12526v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：数据集的视频类型、时长和来源分布。">
         <img src="../assets/previews/figures/2612.12526v1/fig-1-560-4a50081f320b.webp" alt="数据集的视频类型、时长和来源分布。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -678,14 +678,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12526v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：从视频事件图生成有时间标记的多轮对话。">
+      <a class="figure-preview" href="../assets/figures/2612.12526v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：从视频事件图生成有时间标记的多轮对话。">
         <img src="../assets/previews/figures/2612.12526v1/fig-2-560-e67b9f5b1037.webp" alt="从视频事件图生成有时间标记的多轮对话。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 从视频事件图生成有时间标记的多轮对话。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.12526v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：示例视频的事件子图，以及生成一段对话时在图上经过的路径。">
+      <a class="figure-preview" href="../assets/figures/2612.12526v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：示例视频的事件子图，以及生成一段对话时在图上经过的路径。">
         <img src="../assets/previews/figures/2612.12526v1/fig-3-560-95c03c964216.webp" alt="示例视频的事件子图，以及生成一段对话时在图上经过的路径。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -716,9 +716,9 @@
     <h3>用深度卷积网络实现单幅图像超分辨率（SRCNN）</h3>
     <p class="paper-title-en" lang="en">Image Super-Resolution Using Deep Convolutional Networks</p>
     <p class="paper-takeaway">将插值到目标尺寸的低分辨率图像送入卷积网络，学习从局部图块到高分辨率像素的映射。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-11b05caf72de" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1501.00092v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：在 Set5 上比较训练进程中 SRCNN、双三次插值和稀疏编码的重建表现。">
+      <a class="figure-preview" href="../assets/figures/1501.00092v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：在 Set5 上比较训练进程中 SRCNN、双三次插值和稀疏编码的重建表现。">
         <img src="../assets/previews/figures/1501.00092v1/fig-1-560-1305fb836694.webp" alt="在 Set5 上比较训练进程中 SRCNN、双三次插值和稀疏编码的重建表现。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -743,14 +743,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1501.00092v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：从图块特征提取到非线性映射再到重建的网络结构。">
+      <a class="figure-preview" href="../assets/figures/1501.00092v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：从图块特征提取到非线性映射再到重建的网络结构。">
         <img src="../assets/previews/figures/1501.00092v1/fig-2-560-67b10b557f8d.webp" alt="从图块特征提取到非线性映射再到重建的网络结构。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 从图块特征提取到非线性映射再到重建的网络结构。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1501.00092v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：从卷积网络的角度理解传统稀疏编码超分管线。">
+      <a class="figure-preview" href="../assets/figures/1501.00092v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：从卷积网络的角度理解传统稀疏编码超分管线。">
         <img src="../assets/previews/figures/1501.00092v1/fig-3-560-865562a6c374.webp" alt="从卷积网络的角度理解传统稀疏编码超分管线。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -781,9 +781,9 @@
     <h3>Mask R-CNN 实例分割框架（ICCV 2017 最佳论文，Marr Prize）</h3>
     <p class="paper-title-en" lang="en">Mask R-CNN</p>
     <p class="paper-takeaway">在每个候选区域提取空间对齐的特征，让独立的掩码分支逐像素预测实例形状。</p>
-    </div>
+    <button type="button" class="save-button" data-save="2026-12-10.html#paper-931b4ce337eb" aria-pressed="false" hidden>＋ 加入待读</button></div>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1703.06870v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：从对齐的区域特征并行预测边框与实例掩码。">
+      <a class="figure-preview" href="../assets/figures/1703.06870v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：从对齐的区域特征并行预测边框与实例掩码。">
         <img src="../assets/previews/figures/1703.06870v1/fig-1-560-803610644cd8.webp" alt="从对齐的区域特征并行预测边框与实例掩码。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -808,14 +808,14 @@
   </details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1703.06870v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：COCO 测试图像上的实例掩码、边框、类别和置信度。">
+      <a class="figure-preview" href="../assets/figures/1703.06870v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：COCO 测试图像上的实例掩码、边框、类别和置信度。">
         <img src="../assets/previews/figures/1703.06870v1/fig-2-560-9a777afbcd80.webp" alt="COCO 测试图像上的实例掩码、边框、类别和置信度。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> COCO 测试图像上的实例掩码、边框、类别和置信度。</figcaption>
     </figure>
     <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1703.06870v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：在 ResNet C4 与 FPN 两类检测头上加入掩码分支。">
+      <a class="figure-preview" href="../assets/figures/1703.06870v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：在 ResNet C4 与 FPN 两类检测头上加入掩码分支。">
         <img src="../assets/previews/figures/1703.06870v1/fig-3-560-52af8074f16b.webp" alt="在 ResNet C4 与 FPN 两类检测头上加入掩码分支。" loading="lazy" decoding="async">
         <span class="figure-zoom" aria-hidden="true">↗</span>
       </a>
@@ -843,7 +843,7 @@
         <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-09.html">← 上一期 2026-12-09</a>
 <a href="2026-12-11.html">下一期 2026-12-11 →</a></nav>
       </div>
-    </div><script src="../reading.js?v=8ed7a2238955" defer></script></main>
+    </div><p class="save-notice" role="status"></p><nav class="end-tools"><a href="../library.html?saved=1">我的待读</a><a href="../library.html">跨期检索</a></nav><script src="../library.js?v=b5a0721915f8" defer></script><script src="../reading.js?v=8ed7a2238955" defer></script></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
     <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
@@ -852,8 +852,9 @@
   <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=6c51c5b6065f" defer></script>
   <dialog class="figure-modal" aria-label="论文原图">
     <form method="dialog"><button value="close" aria-label="关闭原图" autofocus>×</button></form>
-    <figure><img alt=""><figcaption></figcaption></figure>
+    <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+    <div class="gallery-controls"><button type="button" data-prev aria-label="上一张">←</button><span class="figure-position" aria-live="polite"></span><button type="button" data-next aria-label="下一张">→</button></div>
     <a class="figure-open" target="_blank" rel="noopener">在新标签页打开原图 ↗</a>
-  </dialog><script src="../gallery.js?v=80b50a1fa16d" defer></script>
+  </dialog><script src="../gallery.js?v=5c3702077051" defer></script>
 </body>
 </html>

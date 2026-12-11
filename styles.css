@@ -353,3 +353,58 @@ p, dd, h3 { overflow-wrap: anywhere; }
   .paper-overview.illustrated { grid-template-columns: 1fr; gap: .55rem; }
   .paper { margin-top: .65rem; }
 }
+
+.home-tools, .library-panel, .weekly-routes > section { background: var(--white); border: 1px solid var(--line); border-radius: 1rem; box-shadow: var(--shadow); }
+.home-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 1.3rem; padding: .85rem 1.1rem; margin: -1rem 0 1.5rem; }
+.home-tools form, .home-tools nav, .end-tools, .gallery-controls, .week-days, .result-meta { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; }
+.home-tools form { flex: 1 1 24rem; }
+.home-tools nav, .end-tools { gap: 1rem; }
+.home-tools label, .library-filters label { font-weight: 700; font-size: .89rem; }
+.home-tools input, .library-filters input[type=search], .library-filters select { min-height: 2.6rem; padding: .45rem .75rem; border: 1px solid #bfadc8; border-radius: .55rem; color: var(--ink); background: var(--white); font: inherit; min-width: 0; }
+.home-tools input { flex: 1; max-width: 32rem; width: 8rem; }
+.home-tools button, .library-panel button, .save-button { min-height: 2.45rem; padding: .35rem .8rem; border-radius: .55rem; border: 1px solid var(--line); color: var(--accent); background: var(--white); font: 650 .88rem/1.4 var(--sans); cursor: pointer; }
+.home-tools button, .save-button[aria-pressed=true] { background: var(--accent); color: white; }
+.paper-copy .save-button, .library-results .save-button { margin-top: .65rem; }
+.library-panel { margin: 1.4rem auto 2.2rem; max-width: 86rem; padding: clamp(1rem,3vw,2.4rem); }
+.library-panel h1, .weekly-cover h1 { margin: .2rem 0 .4rem; font: 750 clamp(1.75rem,4vw,3.2rem)/1.2 var(--display); }
+.library-filters { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; margin: 1.1rem 0 .65rem; }
+.library-filters label { display: grid; gap: .2rem; }
+.library-filters label:first-child { flex: 1 1 17rem; }
+.library-filters .saved-only { display: flex; align-items: center; gap: .25rem; min-height: 2.6rem; }
+.library-status, .save-notice { color: var(--muted); font-size: .88rem; }
+.save-notice:empty { display: none; }
+.library-results { list-style: none; padding: 0; margin: .75rem 0; display: grid; gap: .75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.library-results li { padding: 1rem; border: 1px solid var(--line); border-left: 3px solid var(--topic-ink); border-radius: .7rem; overflow-wrap: anywhere; }
+.library-results h2 { margin: .4rem 0 .25rem; font-size: 1.1rem; }
+.library-results h2 a { color: var(--ink); }
+.result-meta time, .library-results details { color: var(--muted); font-size: .86rem; }
+.library-results summary { cursor: pointer; margin-top: .4rem; }
+.end-tools { margin: 1rem 0; }
+.figure-modal .gallery-controls { justify-content: center; margin: .55rem 0; }
+.gallery-controls button:disabled { opacity: .4; cursor: default; }
+.figure-position { font-variant-numeric: tabular-nums; }
+.figure-modal img { touch-action: pan-y pinch-zoom; }
+.weekly-cover { margin: 1.35rem 0 1rem; display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr); overflow: hidden; border-radius: 1.15rem; background: #27263f; color: #fff6f1; }
+.weekly-copy { align-self: center; padding: clamp(1.2rem,4vw,3.2rem); }
+.weekly-label { font-weight: 700; color: #ffdda7; }
+.weekly-copy a { color: #ffdda7; }
+.weekly-art { width: 100%; height: 100%; min-height: 11rem; max-height: 22rem; object-fit: cover; object-position: center 32%; }
+.weekly-routes { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(25rem,100%),1fr)); gap: 1rem; }
+.weekly-routes > section { padding: clamp(1rem,2vw,1.65rem); }
+.weekly-routes h2 { font-size: 1.3rem; }
+.weekly-routes ol { padding-left: 1.5rem; }
+.weekly-routes li { padding-block: .55rem; }
+.weekly-routes li::marker { color: var(--topic-ink); font-weight: bold; }
+.weekly-routes h3 { font-size: 1.03rem; margin: .12rem 0 .2rem; }
+.week-days { padding: .85rem 0 1.5rem; }
+.week-days a { padding: .25rem .55rem; border-radius: .5rem; background: var(--white); }
+@media (max-width: 40rem) {
+  .home-tools { padding: .75rem; }
+  .library-results, .weekly-cover { grid-template-columns: 1fr; }
+  .weekly-art { grid-row: 1; min-height: 0; height: 9rem; }
+  .library-filters label:first-child { flex-basis: 100%; }
+  .library-filters select { width: 100%; max-width: 10.5rem; }
+}
+
+.home-week-art .weekly-art { display: block; max-height: none; min-height: 0; }
+.saved-nav { margin-left: auto; font-size: .85rem; }
