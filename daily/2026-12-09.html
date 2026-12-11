@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-09 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=0f77c79f4537">
+  <link rel="stylesheet" href="../styles.css?v=c56be3f4531e">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -39,20 +39,15 @@
     <div class="issue-layout">
       <nav class="issue-nav" aria-label="本期目录">
         <span class="eyebrow">本期目录</span>
-        <ul><li><a href="#reconstruction"><span aria-hidden="true">✦</span>超分重建</a></li>
-<li><a href="#detection-tracking"><span aria-hidden="true">◎</span>目标检测和追踪</a></li>
-<li><a href="#agents"><span aria-hidden="true">◇</span>智能体</a></li>
-<li><a href="#food-ai"><span aria-hidden="true">◉</span>食品 + AI</a></li>
-<li><a href="#highlights"><span aria-hidden="true">✿</span>主流文章</a></li>
-<li><a href="#classics"><span aria-hidden="true">☾</span>经典文章</a></li>
-<li><a href="#conference"><span aria-hidden="true">☆</span>顶会 Oral / Best Paper</a></li>
-<li><a href="#sources"><span aria-hidden="true">↗</span>来源</a></li></ul>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="section-menu" hidden><span>本期栏目</span><b></b><span aria-hidden="true">▾</span></button>
+        <ul id="section-menu"><li><a data-topic="reconstruction" href="#reconstruction"><span aria-hidden="true">✦</span><b>超分重建</b><small>1 篇</small></a></li><li><a data-topic="detection-tracking" href="#detection-tracking"><span aria-hidden="true">◎</span><b>目标检测和追踪</b><small>1 篇</small></a></li><li><a data-topic="agents" href="#agents"><span aria-hidden="true">◇</span><b>智能体</b><small>1 篇</small></a></li><li><a data-topic="food-ai" href="#food-ai"><span aria-hidden="true">◉</span><b>食品 + AI</b><small>1 篇</small></a></li><li><a data-topic="highlights" href="#highlights"><span aria-hidden="true">✿</span><b>主流文章</b><small>1 篇</small></a></li><li><a data-topic="classics" href="#classics"><span aria-hidden="true">☾</span><b>经典文章</b><small>1 篇</small></a></li><li><a data-topic="conference" href="#conference"><span aria-hidden="true">☆</span><b>顶会 Oral / Best Paper</b><small>1 篇</small></a></li><li><a data-topic="sources" href="#sources"><span aria-hidden="true">↗</span><b>来源</b></a></li></ul>
       </nav>
       <div class="issue-content">
-        <div class="brief"><p><strong>优先读</strong> 视频超分输出更稳定时，哪些细节真的恢复了？可以把《当错误纹理也变得稳定》的图 1 与经典文章的感知相似度实验对照阅读。关注光谱重建的读者可看 DAH-GS 的实测光谱曲线，关注食品的读者可看 EPIC-VOSTRA 如何追踪已经混进汤里的食材。</p>
-<p><strong>本期范围</strong> 北京时间 2026-12-09 归档。五篇新作来自 arXiv 官方分类列表标为 2026-12-08 的新投稿批次。各卡片列出 v1 的提交日期，另有两篇往年回读。</p></div>
+        <details class="brief"><summary>本期导读与收录范围</summary><p><strong>优先读</strong> 视频超分输出更稳定时，哪些细节真的恢复了？可以把《当错误纹理也变得稳定》的图 1 与经典文章的感知相似度实验对照阅读。关注光谱重建的读者可看 DAH-GS 的实测光谱曲线，关注食品的读者可看 EPIC-VOSTRA 如何追踪已经混进汤里的食材。</p>
+<p><strong>本期范围</strong> 北京时间 2026-12-09 归档。五篇新作来自 arXiv 官方分类列表标为 2026-12-08 的新投稿批次。各卡片列出 v1 的提交日期，另有两篇往年回读。</p></details>
+        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button></div>
 
-    <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
+    <section class="issue-section" data-topic="reconstruction" id="reconstruction" tabindex="-1" aria-labelledby="reconstruction-title">
       <div class="section-banner">
         <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
         <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
@@ -60,9 +55,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-65299f74fded" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✦</span> 超分重建</span>
     <h3>当错误纹理也变得稳定：时域滤波对生成式视频超分辨率的影响</h3>
     <p class="paper-title-en" lang="en">Stably Wrong: Temporal Filtering Stabilises Hallucination in Generative Video Super-Resolution</p>
+    <p class="paper-takeaway">对同一段视频分别测量高频纹理与真值的相符程度，以及这些纹理在相邻帧中的持续性。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.08166v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：人物局部出现岩石纹理，递归滤波使它在连续帧中保持稳定。">
+        <img src="../assets/previews/figures/2612.08166v1/fig-1-560-4813855d605d.webp" alt="人物局部出现岩石纹理，递归滤波使它在连续帧中保持稳定。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 人物局部出现岩石纹理，递归滤波使它在连续帧中保持稳定。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Guofu Tang</span> · <span class="credit-item">Jiaxing Lai</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">香港科技大学（广州）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.08166v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">逐帧超分会产生闪烁。作者发现，用光流对齐并混合前后帧可以消除闪烁，也能把凭空生成的纹理稳定下来。图 1 的人物衣着在多帧中持续呈现岩石纹理。</p></section>
@@ -79,15 +86,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">生成式超分辨率能合成逼真的精细纹理，逐帧用于视频时却会出现闪烁。一种常见且无需训练的补救方法是光流引导的递归滤波：它对上一帧输出做几何变换，再与新帧混合。人们通常用帧差指标判断效果，这隐含地把时域稳定等同于忠实复原。我们检验了这一假设，发现滤波后的视频经常会稳定地保留错误。在超过输入分辨率极限的频段，生成纹理与真实纹理大多无关，滤波器平均掉闪烁的部分，却保留持续出现的部分。既有工作通常设计对齐模块，或将稳定化视为纯粹的收益。针对这一设定，我们提供一套诊断框架，包括按频段衡量生成纹理有多少是真实的、其余部分能持续多久，利用运动补偿傅里叶模型分离插值耗散与相关信号平均，用更锐利的传输算子作受控探针，以及给出一个下界，用以定位仅观察视频的滤波器无法区分真实纹理与稳定幻觉的区域。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.08166v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：人物局部出现岩石纹理，递归滤波使它在连续帧中保持稳定。">
-        <img src="../assets/previews/figures/2612.08166v1/fig-1-560-4813855d605d.webp" alt="人物局部出现岩石纹理，递归滤波使它在连续帧中保持稳定。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 人物局部出现岩石纹理，递归滤波使它在连续帧中保持稳定。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.08166v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：冻结的逐帧生成器、递归滤波器及两种评价视角。">
         <img src="../assets/previews/figures/2612.08166v1/fig-2-560-2672a246e188.webp" alt="冻结的逐帧生成器、递归滤波器及两种评价视角。" loading="lazy" decoding="async">
@@ -95,7 +94,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 冻结的逐帧生成器、递归滤波器及两种评价视角。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.08166v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：在 400 帧 Real-ESRGAN 输出上对照理论预测与测量值。">
         <img src="../assets/previews/figures/2612.08166v1/fig-3-560-5520f15d30a6.webp" alt="在 400 帧 Real-ESRGAN 输出上对照理论预测与测量值。" loading="lazy" decoding="async">
@@ -105,16 +103,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>对同一段视频分别测量高频纹理与真值的相符程度，以及这些纹理在相邻帧中的持续性。</dd></div>
       <div><dt>改进点</dt><dd>把两个容易混在一起的量拆开后，可以指出哪些频段的帧差下降了，哪些频段的真实细节得到恢复。</dd></div>
       <div><dt>局限</dt><dd>诊断聚焦逐帧生成器接光流递归滤波的设定。对端到端时空超分模型，需要另做相同的频带实验。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.08166v1">arXiv 论文与版本</a> · <a href="https://arxiv.org/html/2612.08166v1">原图与图注</a> · v1 提交日期（UTC）2026-12-03</p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="detection-tracking" aria-labelledby="detection-tracking-title">
+    <section class="issue-section" data-topic="detection-tracking" id="detection-tracking" tabindex="-1" aria-labelledby="detection-tracking-title">
       <div class="section-banner">
         <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
         <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
@@ -122,9 +120,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-935719c759a6" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◎</span> 目标检测和追踪</span>
     <h3>Crescent Moon：让小型视觉语言模型一次前向完成目标检测</h3>
     <p class="paper-title-en" lang="en">Crescent Moon: One-Pass Object Detection from a Small Vision-Language Model</p>
+    <p class="paper-takeaway">用 48 个并行槽位表示候选目标，省去为每个类别反复提问、逐词输出坐标的过程。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.09967v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：在 COCO 与 Pascal VOC 上对照精确率、召回率和延迟。">
+        <img src="../assets/previews/figures/2612.09967v1/fig-1-560-42adc16ef57e.webp" alt="在 COCO 与 Pascal VOC 上对照精确率、召回率和延迟。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 在 COCO 与 Pascal VOC 上对照精确率、召回率和延迟。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Jakob Frick</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">TBD Company</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.09967v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">在冻结的 Moondream 2 后加入候选槽位，一次前向即可为整图输出检测结果。在作者的 COCO val2017 划分上，单张 L40S 耗时 90 毫秒，IoU 0.5 下 F1 为 0.696。</p></section>
@@ -141,15 +151,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">小型视觉语言模型在预训练中习得对视觉世界的理解，但因逐步生成回答，做目标检测时往往太慢。受语言模型扩散式草拟的启发，我们把视觉语言模型目标检测改写为一次前向任务。在冻结的 Moondream 2（19 亿参数）中加入可学习的槽位，在一次前向传播中填充，再用模型现有表征解码。我们用 4.6 万张 COCO 图像及 1.77 万张由教师模型标注的图像，训练一组低秩适配器和一个预测槽位中是否含有目标的线性检测头。在我们使用的 COCO val2017 评测划分上，Crescent Moon 在 IoU 0.5 下达到 0.696 F1，单张 L40S GPU 每图耗时 90 毫秒，在固定的 80 类词表上预测，无需逐图给出类别提示。Moondream 3.1（93 亿参数）在收到每张图中实际出现类别的提示后，F1 为 0.684，用时 204 毫秒。在未见过的 Pascal VOC 2007 上，Crescent Moon 和 Moondream 3.1 的得分分别为 0.857 和 0.862，耗时分别为 50 与 96 毫秒。与 YOLO11x 等专用模型相比，这个检测器对域偏移更稳健。由于延迟不会随类别数增长（在单张 L40S 上，COCO 为 90 毫秒/图，测试的两段 MOT17 街景为 104 毫秒/帧），它可用于视频流连续检测。我们发现它的小目标召回率低于两个 Moondream 模型，但可通过分块检测弥补差距，在速度与召回率间取舍。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.09967v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：在 COCO 与 Pascal VOC 上对照精确率、召回率和延迟。">
-        <img src="../assets/previews/figures/2612.09967v1/fig-1-560-42adc16ef57e.webp" alt="在 COCO 与 Pascal VOC 上对照精确率、召回率和延迟。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 在 COCO 与 Pascal VOC 上对照精确率、召回率和延迟。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.09967v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：48 个槽位如何附加在图像 token 后并一次解码。">
         <img src="../assets/previews/figures/2612.09967v1/fig-2-560-ca8d806ebfe4.webp" alt="48 个槽位如何附加在图像 token 后并一次解码。" loading="lazy" decoding="async">
@@ -157,7 +159,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 48 个槽位如何附加在图像 token 后并一次解码。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.09967v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：用不同训练配置比较两套测试样本上的精确率–召回率曲线。">
         <img src="../assets/previews/figures/2612.09967v1/fig-3-560-7fb323add409.webp" alt="用不同训练配置比较两套测试样本上的精确率–召回率曲线。" loading="lazy" decoding="async">
@@ -167,16 +168,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>用 48 个并行槽位表示候选目标，省去为每个类别反复提问、逐词输出坐标的过程。</dd></div>
       <div><dt>改进点</dt><dd>报告延迟时给出了显卡、词表范围和类别提示条件，读者可以区分模型本身的速度与提示提供的额外信息。</dd></div>
       <div><dt>局限</dt><dd>论文已观察到小目标漏检。分块可以增加召回，也会增加推理耗时。固定 80 类设置之外的类别覆盖仍需检验。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.09967v1">arXiv 论文与版本</a> · <a href="https://arxiv.org/html/2612.09967v1">原图与图注</a> · v1 提交日期（UTC）2026-12-06</p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="agents" aria-labelledby="agents-title">
+    <section class="issue-section" data-topic="agents" id="agents" tabindex="-1" aria-labelledby="agents-title">
       <div class="section-banner">
         <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
         <div class="section-art art-motion" data-character="agents" aria-hidden="true">
@@ -184,9 +185,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-1ef1f3072943" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◇</span> 智能体</span>
     <h3>EffiMem：同时优化历史图像保真度与缓存的多模态智能体记忆</h3>
     <p class="paper-title-en" lang="en">EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization</p>
+    <p class="paper-takeaway">为历史截图选择细节级别，并将必须改写的一段缓存合并重建。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.08451v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：48 步 GUI 任务及历史 token 节省与完成表现的关系。">
+        <img src="../assets/previews/figures/2612.08451v1/fig-1-560-35b4844f3cb2.webp" alt="48 步 GUI 任务及历史 token 节省与完成表现的关系。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 48 步 GUI 任务及历史 token 节省与完成表现的关系。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Hongjun Liu<sup>[1]</sup></span> · <span class="credit-item">Shuyu Chen<sup>[2]</sup></span> · <span class="credit-item">Kaiser Sun<sup>[3]</sup></span> · <span class="credit-item">Ruohao Li<sup>[4]</sup></span> · <span class="credit-item">Chen Zhao<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 纽约大学</span> · <span class="credit-item"><sup>[2]</sup> 伊利诺伊大学厄巴纳–香槟分校</span> · <span class="credit-item"><sup>[3]</sup> 约翰斯·霍普金斯大学</span> · <span class="credit-item"><sup>[4]</sup> 香港科技大学（广州）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.08451v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">智能体既要决定旧截图留多清楚，也要决定何时值得重算缓存。作者在 GUI 和文档任务中报告，固定批次控制器较完整历史缩短执行时间 61%–87%，同时维持或提高任务表现。</p></section>
@@ -203,15 +216,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">多模态智能体依靠历史视觉观测来支持长时程决策，但保留这些证据会持续增加上下文、键值缓存和执行开销。有效的记忆管理必须以适当保真度保留与决策有关的信息，同时考虑更新已缓存历史的成本。我们提出 EffiMem，将以压缩程度为条件的视觉适配、损失引导的记忆分配及考虑缓存的执行机制整合在一起。EffiMem 支持多种历史表征层级，依据预测的决策损失与服务成本，联合优化记忆保真度和重写边界，并通过共享后缀重建合并多次记忆更新。在 AndroTMem-Bench 和 MMLongBench-Doc 上，我们的固定批次记忆控制器达到或超过完整历史的性能，将执行时间减少 61%–87%，进一步节省常驻键值缓存和未缓存部分的计算。与固定批次控制相比，联合规划又将历史记忆 token 数减少 50.2%，将未缓存计算量减少 57.1%，GUI 任务完成表现相近。结果表明，同时优化记忆保真度与考虑缓存的执行方式，可以在维持任务表现的同时降低长时程多模态智能体成本。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.08451v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：48 步 GUI 任务及历史 token 节省与完成表现的关系。">
-        <img src="../assets/previews/figures/2612.08451v1/fig-1-560-35b4844f3cb2.webp" alt="48 步 GUI 任务及历史 token 节省与完成表现的关系。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 48 步 GUI 任务及历史 token 节省与完成表现的关系。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.08451v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：从多预算训练、损失预测到记忆与缓存联合选择的流程。">
         <img src="../assets/previews/figures/2612.08451v1/fig-2-560-3b224259d0a4.webp" alt="从多预算训练、损失预测到记忆与缓存联合选择的流程。" loading="lazy" decoding="async">
@@ -219,7 +224,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 从多预算训练、损失预测到记忆与缓存联合选择的流程。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.08451v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：历史预算和视觉记忆表示对任务质量及资源消耗的影响。">
         <img src="../assets/previews/figures/2612.08451v1/fig-3-560-4ca47cf15e7f.webp" alt="历史预算和视觉记忆表示对任务质量及资源消耗的影响。" loading="lazy" decoding="async">
@@ -229,16 +233,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>为历史截图选择细节级别，并将必须改写的一段缓存合并重建。</dd></div>
       <div><dt>改进点</dt><dd>把决定动作所需的信息、常驻缓存及重算开销纳入同一个取舍，一起报告任务完成率和执行成本。</dd></div>
       <div><dt>局限</dt><dd>两个百分比组使用不同的对照组。跨模型或设备使用前，应重新测量缓存重写成本和任务完成率。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.08451v1">arXiv 论文与版本</a> · <a href="https://arxiv.org/html/2612.08451v1">原图与图注</a> · v1 提交日期（UTC）2026-12-05</p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="food-ai" aria-labelledby="food-ai-title">
+    <section class="issue-section" data-topic="food-ai" id="food-ai" tabindex="-1" aria-labelledby="food-ai-title">
       <div class="section-banner">
         <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
         <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
@@ -246,9 +250,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-c6b35d50dcea" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◉</span> 食品 + AI</span>
     <h3>从胡萝卜到汤：在长烹饪视频中追踪食材去向</h3>
     <p class="paper-title-en" lang="en">From Carrot to Soup: Tracing Ingredients Across Long Procedural Videos</p>
+    <p class="paper-takeaway">把同一食材从出现、切碎、离开画面到混入菜品的过程连接成一条可以逐帧评价的轨迹。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.08147v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：从完整胡萝卜到混合物，展示跨状态的逐帧掩码。">
+        <img src="../assets/previews/figures/2612.08147v1/fig-1-560-5d21cb8bd6ff.webp" alt="从完整胡萝卜到混合物，展示跨状态的逐帧掩码。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 从完整胡萝卜到混合物，展示跨状态的逐帧掩码。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Qiuyu Kong<sup>[1]</sup></span> · <span class="credit-item">Zanxi Ruan<sup>[2]</sup></span> · <span class="credit-item">Marco Cristani<sup>[2,3]</sup></span> · <span class="credit-item">Yiming Wang<sup>[4]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 罗马第一大学（Sapienza）</span> · <span class="credit-item"><sup>[2]</sup> 维罗纳大学</span> · <span class="credit-item"><sup>[3]</sup> 雷克雅未克大学</span> · <span class="credit-item"><sup>[4]</sup> 布鲁诺·凯斯勒基金会（FBK）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.08147v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">EPIC-VOSTRA 将 158 段完整烹饪视频标成逐帧食材轨迹，要求找出含有目标食材的区域，并区分整块、碎片和混合物等状态。MemTrace 利用先前状态的可靠区域定位已经变样的食材。</p></section>
@@ -265,15 +281,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">烹饪是一个逐步改变食材的长过程。在任意时刻知道某种食材位于何处、处于什么状态，对理解操作过程和食品安全至关重要，例如判断某种过敏原是否进入一道菜。这要求依据视觉证据追踪食材的存在和状态，即使它已成为混合物的一部分或失去可辨认的外观。我们将这一问题形式化为视频目标分割与追溯（VOSTRA）。给定未经剪辑的长视频和目标食材（如胡萝卜），模型必须逐帧分割所有含有该食材的区域，并识别完整、切块、混合物或汤等状态。VOSTRA 带来两项视觉挑战：食材可能在许多帧中都缺席，因而可见性稀疏；搅拌或溶解后，它可能无法辨认，因而视觉线索不足。为研究这一任务，我们引入首个相关基准 EPIC-VOSTRA，把既有短片段分割数据重新标注为横跨 158 个完整视频、带有状态标注的食材轨迹。我们还提出面向长视频、能感知状态的食材分割基线 MemTrace，包含分别应对两项挑战的组件。状态感知采样兼顾目标出现与缺席的帧，并覆盖所有食材状态。状态引导的记忆保留早期状态中的可靠区域，以便在外观改变后定位食材。EPIC-VOSTRA 上的实验表明，现有方法难以处理 VOSTRA，MemTrace 在目标出现帧和状态级分割上取得更好的结果。不过，其绝对性能表明，这个问题仍远未解决。项目页见 https://intelligolabs.github.io/epic-vostra 。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.08147v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：从完整胡萝卜到混合物，展示跨状态的逐帧掩码。">
-        <img src="../assets/previews/figures/2612.08147v1/fig-1-560-5d21cb8bd6ff.webp" alt="从完整胡萝卜到混合物，展示跨状态的逐帧掩码。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 从完整胡萝卜到混合物，展示跨状态的逐帧掩码。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.08147v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：将既有短视频掩码扩展成完整时间轴上的食材轨迹。">
         <img src="../assets/previews/figures/2612.08147v1/fig-2-560-a506094145a0.webp" alt="将既有短视频掩码扩展成完整时间轴上的食材轨迹。" loading="lazy" decoding="async">
@@ -281,7 +289,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 将既有短视频掩码扩展成完整时间轴上的食材轨迹。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.08147v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：MemTrace 的状态感知采样和状态引导记忆如何配合。">
         <img src="../assets/previews/figures/2612.08147v1/fig-3-560-61422115c428.webp" alt="MemTrace 的状态感知采样和状态引导记忆如何配合。" loading="lazy" decoding="async">
@@ -291,16 +298,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>把同一食材从出现、切碎、离开画面到混入菜品的过程连接成一条可以逐帧评价的轨迹。</dd></div>
       <div><dt>改进点</dt><dd>将目标缺席的时间段纳入测评，并区分各个加工状态，避免只在容易辨认的短片段上评价。</dd></div>
       <div><dt>局限</dt><dd>作者指出绝对分割性能仍有限。视觉追踪在食材混合后缺乏直接线索，涉及过敏原的判断还需要独立证据。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.08147v1">arXiv 论文与版本</a> · <a href="https://arxiv.org/html/2612.08147v1">原图与图注</a> · v1 提交日期（UTC）2026-12-01</p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="highlights" aria-labelledby="highlights-title">
+    <section class="issue-section" data-topic="highlights" id="highlights" tabindex="-1" aria-labelledby="highlights-title">
       <div class="section-banner">
         <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
         <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
@@ -308,9 +315,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-5495ec7cee65" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✿</span> 主流文章</span>
     <h3>DAH-GS：直接从压缩光谱观测重建高光谱三维场景</h3>
     <p class="paper-title-en" lang="en">DAH-GS: Degradation-Aware Hyperspectral Gaussian Splatting from Compressive Spectral Measurements</p>
+    <p class="paper-takeaway">从给定视角渲染场景，经相机前向模型压缩后与实际观测对照，用误差更新三维表示与成像参数。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.08164v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：多视角压缩观测、伪彩色及单波段新视角渲染，以及光谱仪参考曲线。">
+        <img src="../assets/previews/figures/2612.08164v1/fig-1-560-91543640464d.webp" alt="多视角压缩观测、伪彩色及单波段新视角渲染，以及光谱仪参考曲线。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 多视角压缩观测、伪彩色及单波段新视角渲染，以及光谱仪参考曲线。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yuqiao He</span> · <span class="credit-item">Xiaoyan Liu</span> · <span class="credit-item">Jianxu Mao</span> · <span class="credit-item">Wenbin He</span> · <span class="credit-item">Ating Yin</span> · <span class="credit-item">Caiping Liu</span> · <span class="credit-item">Yaonan Wang</span> · <span class="credit-item">Hui Zhang</span> · <span class="credit-item">Yurong Chen</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">湖南大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.08164v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">多角度快照相机把多个波段压缩在一次测量中。DAH-GS 将同一个三维场景投影回各视角的测量平面，联合估计场景光谱、全局成像参数和逐帧几何偏移。</p></section>
@@ -327,15 +346,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">高光谱新视角合成从多视角高光谱图像学习随波长变化的三维场景外观，而采集这些图像往往很耗时。编码孔径快照光谱成像（CASSI）可通过压缩测量快速采集高光谱信息。然而，独立重建每个视角的高光谱图像本身是病态问题，对成像模型的失配也很敏感。对于多视角 CASSI，共享三维表示可以利用跨视角一致性，同时约束场景重建与退化估计。基于这一思路，我们提出退化感知高光谱高斯泼溅（DAH-GS），直接从多视角 CASSI 测量学习高光谱三维高斯表示。具体而言，DAH-GS 纳入 CASSI 的前向成像模型以优化共享三维表示，无需先逐视角重建高光谱图像。它还联合估计全局成像参数和逐帧几何校正量，以处理标定误差和采集期间的扰动。我们搭建了真实 CASSI 系统，并在合成和真实数据上评价 DAH-GS。实验表明，即使存在随时间变化的几何扰动，该方法也能产生高质量的高光谱新视角图像。估计的成像参数也可用于现有 CASSI 重建方法以提高重建质量。代码和数据集将在论文发表时发布。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.08164v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：多视角压缩观测、伪彩色及单波段新视角渲染，以及光谱仪参考曲线。">
-        <img src="../assets/previews/figures/2612.08164v1/fig-1-560-91543640464d.webp" alt="多视角压缩观测、伪彩色及单波段新视角渲染，以及光谱仪参考曲线。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 多视角压缩观测、伪彩色及单波段新视角渲染，以及光谱仪参考曲线。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.08164v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：三维高斯表示、低秩光谱和带退化参数的 CASSI 前向投影。">
         <img src="../assets/previews/figures/2612.08164v1/fig-2-560-db0d35eebe84.webp" alt="三维高斯表示、低秩光谱和带退化参数的 CASSI 前向投影。" loading="lazy" decoding="async">
@@ -343,7 +354,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 三维高斯表示、低秩光谱和带退化参数的 CASSI 前向投影。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.08164v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：作者搭建的真实成像系统及采集样例。">
         <img src="../assets/previews/figures/2612.08164v1/fig-3-560-c25e706918e4.webp" alt="作者搭建的真实成像系统及采集样例。" loading="lazy" decoding="async">
@@ -353,16 +363,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>从给定视角渲染场景，经相机前向模型压缩后与实际观测对照，用误差更新三维表示与成像参数。</dd></div>
       <div><dt>改进点</dt><dd>同一波段在多个视角上的测量共同约束重建。图 1 还给出恢复光谱与光谱仪参考曲线的对照。</dd></div>
       <div><dt>局限</dt><dd>方法依赖多视角观测及具体的 CASSI 成像模型。用在单景遥感或其他传感器前，需要单独验证相机模型与观测条件。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.08164v1">arXiv 论文与版本</a> · <a href="https://arxiv.org/html/2612.08164v1">原图与图注</a> · v1 提交日期（UTC）2026-12-03</p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="classics" aria-labelledby="classics-title">
+    <section class="issue-section" data-topic="classics" id="classics" tabindex="-1" aria-labelledby="classics-title">
       <div class="section-banner">
         <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
         <div class="section-art art-motion" data-character="classics" aria-hidden="true">
@@ -370,9 +380,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-1f584649cd48" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">☾</span> 经典文章</span>
     <h3>深度特征作为感知相似性指标为何如此有效？</h3>
     <p class="paper-title-en" lang="en">The Unreasonable Effectiveness of Deep Features as a Perceptual Metric</p>
+    <p class="paper-takeaway">把不同网络层的特征距离组合起来，检验其能否预测人对一对失真图块的选择。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/1801.03924v2/fig-1.webp" data-figure aria-label="放大 Fig. 1：同一参考图块下，人类、传统指标与不同网络如何选择更相近的图块。">
+        <img src="../assets/previews/figures/1801.03924v2/fig-1-560-7481890cdb02.webp" alt="同一参考图块下，人类、传统指标与不同网络如何选择更相近的图块。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 同一参考图块下，人类、传统指标与不同网络如何选择更相近的图块。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Richard Zhang<sup>[1]</sup></span> · <span class="credit-item">Phillip Isola<sup>[1,2]</sup></span> · <span class="credit-item">Alexei A. Efros<sup>[1]</sup></span> · <span class="credit-item">Eli Shechtman<sup>[3]</sup></span> · <span class="credit-item">Oliver Wang<sup>[3]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 加州大学伯克利分校</span> · <span class="credit-item"><sup>[2]</sup> OpenAI</span> · <span class="credit-item"><sup>[3]</sup> Adobe Research</span></dd></div></dl><p><a href="https://arxiv.org/pdf/1801.03924v2#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">给人看一张参考图和两张失真图，请其选择更接近原图的一张。作者把不同网络的特征距离与人类选择对照，发现优势不限于一种架构或监督方式。</p></section>
@@ -389,15 +411,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">人类几乎不费力就能快速评估两幅图像在感知上是否相似，但其背后的过程被认为相当复杂。尽管如此，当时最常用的感知度量，如 PSNR 和 SSIM，都是简单的浅层函数，难以反映人类感知的许多细微差别。近期，深度学习研究者发现，用 ImageNet 分类任务训练的 VGG 网络特征作为图像合成的训练损失非常有效。但这些所谓的感知损失究竟在多大程度上反映人类感知？哪些因素决定其成功？为回答这些问题，我们建立了一个记录人类感知相似度判断的新数据集。我们系统评估了不同架构和任务所学到的深度特征，并与经典指标比较。结果表明，在我们的数据集上，深度特征大幅优于此前比较的所有指标。更出人意料的是，这一结果不限于用 ImageNet 训练的 VGG 特征，在不同的深度架构和监督程度下都成立，包括有监督、自监督甚至无监督学习。结果表明，感知相似性可能是多种深度视觉表示共有的一种涌现性质。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1801.03924v2/fig-1.webp" data-figure aria-label="放大 Fig. 1：同一参考图块下，人类、传统指标与不同网络如何选择更相近的图块。">
-        <img src="../assets/previews/figures/1801.03924v2/fig-1-560-7481890cdb02.webp" alt="同一参考图块下，人类、传统指标与不同网络如何选择更相近的图块。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 同一参考图块下，人类、传统指标与不同网络如何选择更相近的图块。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/1801.03924v2/fig-2.webp" data-figure aria-label="放大 Fig. 2：用传统变换与卷积网络生成的两组失真样例。">
         <img src="../assets/previews/figures/1801.03924v2/fig-2-560-3aaa3c5ddb34.webp" alt="用传统变换与卷积网络生成的两组失真样例。" loading="lazy" decoding="async">
@@ -405,7 +419,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 用传统变换与卷积网络生成的两组失真样例。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/1801.03924v2/fig-3.webp" data-figure aria-label="放大 Fig. 3：从归一化网络特征计算感知距离，并用人类判断进行校准。">
         <img src="../assets/previews/figures/1801.03924v2/fig-3-560-cdea0779a321.webp" alt="从归一化网络特征计算感知距离，并用人类判断进行校准。" loading="lazy" decoding="async">
@@ -415,16 +428,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>把不同网络层的特征距离组合起来，检验其能否预测人对一对失真图块的选择。</dd></div>
       <div><dt>改进点</dt><dd>用统一的人类判断数据，分别评价架构、训练任务和监督强度对感知距离的影响。</dd></div>
       <div><dt>局限</dt><dd>实验目标是图像的感知相似度。对本期的视频超分问题，还需额外测量跨帧持续性和高频保真度。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/1801.03924v2">arXiv 论文与版本</a> · <a href="https://arxiv.org/html/1801.03924v2">原图与图注</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="conference" aria-labelledby="conference-title">
+    <section class="issue-section" data-topic="conference" id="conference" tabindex="-1" aria-labelledby="conference-title">
       <div class="section-banner">
         <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
         <div class="section-art art-motion" data-character="conference" aria-hidden="true">
@@ -432,9 +445,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-52d6accc6865" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">☆</span> 顶会 Oral / Best Paper</span>
     <h3>用于图像识别的深度残差学习（CVPR 2016 最佳论文）</h3>
     <p class="paper-title-en" lang="en">Deep Residual Learning for Image Recognition</p>
+    <p class="paper-takeaway">在残差分支旁加入捷径，让一个块输出输入和所学修正量之和。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/1512.03385v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：CIFAR-10 上 20 层与 56 层普通网络的训练及测试误差。">
+        <img src="../assets/previews/figures/1512.03385v1/fig-1-560-5cc1cafc447d.webp" alt="CIFAR-10 上 20 层与 56 层普通网络的训练及测试误差。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> CIFAR-10 上 20 层与 56 层普通网络的训练及测试误差。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Kaiming He</span> · <span class="credit-item">Xiangyu Zhang</span> · <span class="credit-item">Shaoqing Ren</span> · <span class="credit-item">Jian Sun</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">微软研究院（Microsoft Research）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/1512.03385v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">作者比较普通网络与带捷径连接的网络，发现深层普通网络连训练误差都会上升。将每一组层改为学习相对输入的残差后，152 层模型能够在 ImageNet 上有效训练。</p></section>
@@ -451,15 +476,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">更深的神经网络更难训练。我们提出残差学习框架，让训练比以往深得多的网络变得更容易。我们显式地重新表述网络层，让它们学习相对于层输入的残差函数，取代学习没有这一参照的函数。我们给出广泛的实验证据，表明这些残差网络更易优化，并能从深度的大幅增加中获得准确率提升。我们在 ImageNet 上评估了深达 152 层的残差网络，其深度为 VGG 网络的八倍，计算复杂度却更低。这些残差网络的集成在 ImageNet 测试集上达到 3.57% 的错误率，凭此获得 ILSVRC 2015 分类任务第一名。我们还在 CIFAR-10 上分析了 100 层和 1000 层的网络。表示深度对许多视觉识别任务至关重要。仅依靠极深的表示，我们在 COCO 目标检测数据集上获得 28% 的相对提升。深度残差网络构成了我们参加 ILSVRC 和 COCO 2015 竞赛的基础。在这些比赛中，我们还取得了 ImageNet 检测、ImageNet 定位、COCO 检测和 COCO 分割任务的第一名。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1512.03385v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：CIFAR-10 上 20 层与 56 层普通网络的训练及测试误差。">
-        <img src="../assets/previews/figures/1512.03385v1/fig-1-560-5cc1cafc447d.webp" alt="CIFAR-10 上 20 层与 56 层普通网络的训练及测试误差。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> CIFAR-10 上 20 层与 56 层普通网络的训练及测试误差。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/1512.03385v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：带捷径连接的残差学习基本块。">
         <img src="../assets/figures/1512.03385v1/fig-2.webp" alt="带捷径连接的残差学习基本块。" loading="lazy" decoding="async">
@@ -467,7 +484,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 带捷径连接的残差学习基本块。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/1512.03385v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：对照 VGG-19、34 层普通网络和 34 层残差网络的结构。">
         <img src="../assets/previews/figures/1512.03385v1/fig-3-560-4f55fbad9a27.webp" alt="对照 VGG-19、34 层普通网络和 34 层残差网络的结构。" loading="lazy" decoding="async">
@@ -477,16 +493,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>在残差分支旁加入捷径，让一个块输出输入和所学修正量之和。</dd></div>
       <div><dt>改进点</dt><dd>通过普通网络与残差网络的对照实验，把训练退化问题与深度对表示能力的影响分开考察。</dd></div>
       <div><dt>局限</dt><dd>3.57% 是多个网络集成的分类错误率。将这些收益换算为单模型检测部署效果时，还需核对主干、检测头和计算预算。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/1512.03385v1">arXiv 论文与版本</a> · <a href="https://arxiv.org/html/1512.03385v1">原图与图注</a> · <a href="https://cvpr2016.thecvf.com/">CVPR 2016 大会最佳论文记录</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="sources" aria-labelledby="sources-title">
+    <section class="issue-section" data-topic="sources" id="sources" tabindex="-1" aria-labelledby="sources-title">
       <div class="section-plain">
         <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
 
@@ -497,7 +513,7 @@
         <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-08.html">← 上一期 2026-12-08</a>
 <a href="2026-12-10.html">下一期 2026-12-10 →</a></nav>
       </div>
-    </div></main>
+    </div><script src="../reading.js?v=8ed7a2238955" defer></script></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
     <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>

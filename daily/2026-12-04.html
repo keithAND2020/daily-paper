@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-04 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=0f77c79f4537">
+  <link rel="stylesheet" href="../styles.css?v=c56be3f4531e">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -39,20 +39,15 @@
     <div class="issue-layout">
       <nav class="issue-nav" aria-label="本期目录">
         <span class="eyebrow">本期目录</span>
-        <ul><li><a href="#reconstruction"><span aria-hidden="true">✦</span>超分重建</a></li>
-<li><a href="#detection-tracking"><span aria-hidden="true">◎</span>目标检测和追踪</a></li>
-<li><a href="#agents"><span aria-hidden="true">◇</span>智能体</a></li>
-<li><a href="#food-ai"><span aria-hidden="true">◉</span>食品 + AI</a></li>
-<li><a href="#highlights"><span aria-hidden="true">✿</span>主流文章</a></li>
-<li><a href="#classics"><span aria-hidden="true">☾</span>经典文章</a></li>
-<li><a href="#conference"><span aria-hidden="true">☆</span>顶会 Oral / Best Paper</a></li>
-<li><a href="#sources"><span aria-hidden="true">↗</span>来源</a></li></ul>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="section-menu" hidden><span>本期栏目</span><b></b><span aria-hidden="true">▾</span></button>
+        <ul id="section-menu"><li><a data-topic="reconstruction" href="#reconstruction"><span aria-hidden="true">✦</span><b>超分重建</b><small>1 篇</small></a></li><li><a data-topic="detection-tracking" href="#detection-tracking"><span aria-hidden="true">◎</span><b>目标检测和追踪</b><small>1 篇</small></a></li><li><a data-topic="agents" href="#agents"><span aria-hidden="true">◇</span><b>智能体</b><small>0 篇</small></a></li><li><a data-topic="food-ai" href="#food-ai"><span aria-hidden="true">◉</span><b>食品 + AI</b><small>0 篇</small></a></li><li><a data-topic="highlights" href="#highlights"><span aria-hidden="true">✿</span><b>主流文章</b><small>0 篇</small></a></li><li><a data-topic="classics" href="#classics"><span aria-hidden="true">☾</span><b>经典文章</b><small>0 篇</small></a></li><li><a data-topic="conference" href="#conference"><span aria-hidden="true">☆</span><b>顶会 Oral / Best Paper</b><small>0 篇</small></a></li><li><a data-topic="sources" href="#sources"><span aria-hidden="true">↗</span><b>来源</b></a></li></ul>
       </nav>
       <div class="issue-content">
-        <div class="brief"><p><strong>优先读</strong> AgriTATSR 用作物缺水分类检验热像超分的价值。HieraJEPA 研究同样缺少目标域标签时，在哪些特征层施加监督最有效。</p>
-<p><strong>本期范围</strong> 北京时间 2026-12-04 可读的 arXiv 公告精选。日期按公开批次归档，论文编号沿用 arXiv 的月份和版本。</p></div>
+        <details class="brief"><summary>本期导读与收录范围</summary><p><strong>优先读</strong> AgriTATSR 用作物缺水分类检验热像超分的价值。HieraJEPA 研究同样缺少目标域标签时，在哪些特征层施加监督最有效。</p>
+<p><strong>本期范围</strong> 北京时间 2026-12-04 可读的 arXiv 公告精选。日期按公开批次归档，论文编号沿用 arXiv 的月份和版本。</p></details>
+        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button></div>
 
-    <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
+    <section class="issue-section" data-topic="reconstruction" id="reconstruction" tabindex="-1" aria-labelledby="reconstruction-title">
       <div class="section-banner">
         <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
         <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
@@ -60,9 +55,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-c5084675ed4f" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✦</span> 超分重建</span>
     <h3>AgriTATSR：以作物水分胁迫识别为目标的热图像超分辨率</h3>
     <p class="paper-title-en" lang="en">AgriTATSR: Agricultural Task-Aware Thermal Super-Resolution for Crop Water Stress Assessment</p>
+    <p class="paper-takeaway">用作物缺水等级辨识监督热像重建，让温度结构参与优化。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.04969v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：RTX 4080 上的性能与效率比较。">
+        <img src="../assets/previews/figures/2612.04969v1/fig-1-560-715eda73585e.webp" alt="RTX 4080 上的性能与效率比较。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> RTX 4080 上的性能与效率比较。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Phan Nguyen Phu<sup>[1]</sup></span> · <span class="credit-item">Minh Tran Quang<sup>[1]</sup></span> · <span class="credit-item">Sang Nguyen Quang<sup>[2]</sup></span> · <span class="credit-item">Dang Bui Dinh<sup>[3]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> Hanoi–Amsterdam High School for the Gifted</span> · <span class="credit-item"><sup>[2]</sup> National Yang Ming Chiao Tung University</span> · <span class="credit-item"><sup>[3]</sup> VNU University of Engineering and Technology</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.04969v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">模型用高分辨率 RGB 引导低分辨率热像重建，同时优化作物缺水分级。作者在多物种温室数据上报告 F1 为 84.03%，并在 Jetson Nano 4GB 上测试部署效率。</p></section>
@@ -79,15 +86,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">可靠的作物水分胁迫评估需要保留生理意义的热图像，但低成本机载传感器通常只能得到低分辨率热观测，限制了作物水分胁迫指数 CWSI 的估计精度。作者提出 AgriTATSR，一种面向农业缺水监测、以 RGB 引导的任务感知热图超分框架。注意力结构引导分支 ASGS 从高分辨率 RGB 影像中提取分层高频结构先验。选择性生理门控分支 SPGS 通过高效空间处理组 ESPG 渐进整合这些先验。ESPG 结合多尺度特征提取、空间门控和高效通道注意力，选择性增强具有生理意义的热结构，同时维持计算效率。在多目标监督下，模型共同优化重建保真度和下游基于 CWSI 的干旱分类表现。多物种温室数据集上的实验得到 84.03% 的 F1 分数，同时维持了有竞争力的重建质量和在 NVIDIA Jetson Nano 4GB 上的边缘部署效率。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.04969v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：RTX 4080 上的性能与效率比较。">
-        <img src="../assets/previews/figures/2612.04969v1/fig-1-560-715eda73585e.webp" alt="RTX 4080 上的性能与效率比较。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> RTX 4080 上的性能与效率比较。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.04969v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：RGB 结构引导和热像门控分支的架构。">
         <img src="../assets/previews/figures/2612.04969v1/fig-2-560-3866e21ea339.webp" alt="RGB 结构引导和热像门控分支的架构。" loading="lazy" decoding="async">
@@ -95,7 +94,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> RGB 结构引导和热像门控分支的架构。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.04969v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：数据集中温度的分布及累积分布。">
         <img src="../assets/previews/figures/2612.04969v1/fig-3-560-67715842d5fb.webp" alt="数据集中温度的分布及累积分布。" loading="lazy" decoding="async">
@@ -105,16 +103,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>用作物缺水等级辨识监督热像重建，让温度结构参与优化。</dd></div>
       <div><dt>改进点</dt><dd>增加任务指标以外，还报告算力受限设备的表现，便于衡量部署代价。</dd></div>
       <div><dt>局限</dt><dd>温室覆盖的物种、光照与田间环境有差异，开放田块中的温度误差值得复测。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.04969v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2612.04969v1">论文 PDF</a> · <a href="https://arxiv.org/html/2612.04969v1">论文图注</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="detection-tracking" aria-labelledby="detection-tracking-title">
+    <section class="issue-section" data-topic="detection-tracking" id="detection-tracking" tabindex="-1" aria-labelledby="detection-tracking-title">
       <div class="section-banner">
         <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
         <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
@@ -122,9 +120,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-c284df21854d" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◎</span> 目标检测和追踪</span>
     <h3>HieraJEPA：面向跨域目标检测的分层掩码隐特征预测</h3>
     <p class="paper-title-en" lang="en">HieraJEPA: Hierarchical Joint-Embedding Predictive Architecture for Domain-Adaptive Object Detection</p>
+    <p class="paper-takeaway">在雾天、夜间等缺少人工框的目标域，利用教师的多尺度表示训练检测器。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.05262v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：末层预测与多阶段预测的差别及相应增益。">
+        <img src="../assets/previews/figures/2612.05262v1/fig-1-560-5091ce94435e.webp" alt="末层预测与多阶段预测的差别及相应增益。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 末层预测与多阶段预测的差别及相应增益。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Shuchen Du<sup>[1]</sup></span> · <span class="credit-item">Vlad Hosu<sup>[2]</sup></span> · <span class="credit-item">Jiacheng Li<sup>[1]</sup></span> · <span class="credit-item">Beril Besbinar<sup>[2]</sup></span> · <span class="credit-item">Feiran Li<sup>[1]</sup></span> · <span class="credit-item">Daisuke Iso<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> Sony Group Corporation</span> · <span class="credit-item"><sup>[2]</sup> Sony Europe B.V.</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.05262v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">HieraJEPA 从被遮挡的目标域图像预测四层教师特征。保持检测监督相同时，多层预测比只预测末层高 0.5–1.2 个 mAP 点。</p></section>
@@ -141,15 +151,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">域自适应目标检测将有标签源域图像的知识迁移到无标签目标域。伪标签和掩码任务一致性约束检测器输出，却未显式要求检测器在完整的特征层级中预测隐表示。作者提出 HieraJEPA，用分层掩码隐预测补充这两种约束。相互独立的预测器根据遮挡后的目标域视图，估计指数移动平均教师在未遮挡视图上的表示，覆盖主干四个空间分辨率不同的阶段。在固定标注器监督之外，还加入教师引导的稀疏检测一致性项，在物体和特征层面共同监督上下文表征。三个基准的六种适配设置中，Cityscapes 到 Foggy Cityscapes 的 mAP 为 59.8%，BDD100K 白天到夜间为 52.4%。六种设置中有五种达到或超过所比方法的最高结果，其中包含四种 ACDC 条件中的三种。在有无稀疏一致性时进行的消融实验均显示 JEPA 带来收益。在检测监督相同的条件下，分层预测比仅预测末层在各设置下高 0.5–1.2 个 mAP 点。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.05262v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：末层预测与多阶段预测的差别及相应增益。">
-        <img src="../assets/previews/figures/2612.05262v1/fig-1-560-5091ce94435e.webp" alt="末层预测与多阶段预测的差别及相应增益。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 末层预测与多阶段预测的差别及相应增益。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.05262v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：源域预训练和目标域适配流程。">
         <img src="../assets/previews/figures/2612.05262v1/fig-2-560-78b0731ed583.webp" alt="源域预训练和目标域适配流程。" loading="lazy" decoding="async">
@@ -157,7 +159,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 源域预训练和目标域适配流程。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.05262v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：四个阶段的稀疏特征如何补齐并预测教师表征。">
         <img src="../assets/figures/2612.05262v1/fig-3.webp" alt="四个阶段的稀疏特征如何补齐并预测教师表征。" loading="lazy" decoding="async">
@@ -167,16 +168,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>在雾天、夜间等缺少人工框的目标域，利用教师的多尺度表示训练检测器。</dd></div>
       <div><dt>改进点</dt><dd>把特征层目标和检测输出目标分别消融，从而量化层级预测本身的贡献。</dd></div>
       <div><dt>局限</dt><dd>当前比较集中在道路场景的域偏移，其他目标类型和传感器组合需要单独验证。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.05262v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2612.05262v1">论文 PDF</a> · <a href="https://arxiv.org/html/2612.05262v1">论文图注</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="agents" aria-labelledby="agents-title">
+    <section class="issue-section" data-topic="agents" id="agents" tabindex="-1" aria-labelledby="agents-title">
       <div class="section-banner">
         <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
         <div class="section-art art-motion" data-character="agents" aria-hidden="true">
@@ -187,7 +188,7 @@
 
     </section>
 
-    <section class="issue-section" id="food-ai" aria-labelledby="food-ai-title">
+    <section class="issue-section" data-topic="food-ai" id="food-ai" tabindex="-1" aria-labelledby="food-ai-title">
       <div class="section-banner">
         <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
         <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
@@ -198,7 +199,7 @@
 
     </section>
 
-    <section class="issue-section" id="highlights" aria-labelledby="highlights-title">
+    <section class="issue-section" data-topic="highlights" id="highlights" tabindex="-1" aria-labelledby="highlights-title">
       <div class="section-banner">
         <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
         <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
@@ -209,7 +210,7 @@
 
     </section>
 
-    <section class="issue-section" id="classics" aria-labelledby="classics-title">
+    <section class="issue-section" data-topic="classics" id="classics" tabindex="-1" aria-labelledby="classics-title">
       <div class="section-banner">
         <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
         <div class="section-art art-motion" data-character="classics" aria-hidden="true">
@@ -220,7 +221,7 @@
 
     </section>
 
-    <section class="issue-section" id="conference" aria-labelledby="conference-title">
+    <section class="issue-section" data-topic="conference" id="conference" tabindex="-1" aria-labelledby="conference-title">
       <div class="section-banner">
         <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
         <div class="section-art art-motion" data-character="conference" aria-hidden="true">
@@ -231,7 +232,7 @@
 
     </section>
 
-    <section class="issue-section" id="sources" aria-labelledby="sources-title">
+    <section class="issue-section" data-topic="sources" id="sources" tabindex="-1" aria-labelledby="sources-title">
       <div class="section-plain">
         <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
 
@@ -242,7 +243,7 @@
         <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-03.html">← 上一期 2026-12-03</a>
 <a href="2026-12-05.html">下一期 2026-12-05 →</a></nav>
       </div>
-    </div></main>
+    </div><script src="../reading.js?v=8ed7a2238955" defer></script></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
     <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>

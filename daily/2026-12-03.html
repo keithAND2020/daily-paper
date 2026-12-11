@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-03 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=0f77c79f4537">
+  <link rel="stylesheet" href="../styles.css?v=c56be3f4531e">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -39,20 +39,15 @@
     <div class="issue-layout">
       <nav class="issue-nav" aria-label="本期目录">
         <span class="eyebrow">本期目录</span>
-        <ul><li><a href="#reconstruction"><span aria-hidden="true">✦</span>超分重建</a></li>
-<li><a href="#detection-tracking"><span aria-hidden="true">◎</span>目标检测和追踪</a></li>
-<li><a href="#agents"><span aria-hidden="true">◇</span>智能体</a></li>
-<li><a href="#food-ai"><span aria-hidden="true">◉</span>食品 + AI</a></li>
-<li><a href="#highlights"><span aria-hidden="true">✿</span>主流文章</a></li>
-<li><a href="#classics"><span aria-hidden="true">☾</span>经典文章</a></li>
-<li><a href="#conference"><span aria-hidden="true">☆</span>顶会 Oral / Best Paper</a></li>
-<li><a href="#sources"><span aria-hidden="true">↗</span>来源</a></li></ul>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="section-menu" hidden><span>本期栏目</span><b></b><span aria-hidden="true">▾</span></button>
+        <ul id="section-menu"><li><a data-topic="reconstruction" href="#reconstruction"><span aria-hidden="true">✦</span><b>超分重建</b><small>0 篇</small></a></li><li><a data-topic="detection-tracking" href="#detection-tracking"><span aria-hidden="true">◎</span><b>目标检测和追踪</b><small>1 篇</small></a></li><li><a data-topic="agents" href="#agents"><span aria-hidden="true">◇</span><b>智能体</b><small>0 篇</small></a></li><li><a data-topic="food-ai" href="#food-ai"><span aria-hidden="true">◉</span><b>食品 + AI</b><small>0 篇</small></a></li><li><a data-topic="highlights" href="#highlights"><span aria-hidden="true">✿</span><b>主流文章</b><small>1 篇</small></a></li><li><a data-topic="classics" href="#classics"><span aria-hidden="true">☾</span><b>经典文章</b><small>0 篇</small></a></li><li><a data-topic="conference" href="#conference"><span aria-hidden="true">☆</span><b>顶会 Oral / Best Paper</b><small>0 篇</small></a></li><li><a data-topic="sources" href="#sources"><span aria-hidden="true">↗</span><b>来源</b></a></li></ul>
       </nav>
       <div class="issue-content">
-        <div class="brief"><p><strong>优先读</strong> 热红外检测论文把目标大小、局部对比度与训练波动拆开分析。SynthForest 则用可控的合成监督检验少标注条件下的跨域表现。</p>
-<p><strong>本期范围</strong> 北京时间 2026-12-03 可读的 arXiv 公告精选。日期按公开批次归档，论文编号沿用 arXiv 的月份和版本。</p></div>
+        <details class="brief"><summary>本期导读与收录范围</summary><p><strong>优先读</strong> 热红外检测论文把目标大小、局部对比度与训练波动拆开分析。SynthForest 则用可控的合成监督检验少标注条件下的跨域表现。</p>
+<p><strong>本期范围</strong> 北京时间 2026-12-03 可读的 arXiv 公告精选。日期按公开批次归档，论文编号沿用 arXiv 的月份和版本。</p></details>
+        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button></div>
 
-    <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
+    <section class="issue-section" data-topic="reconstruction" id="reconstruction" tabindex="-1" aria-labelledby="reconstruction-title">
       <div class="section-banner">
         <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
         <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
@@ -63,7 +58,7 @@
 
     </section>
 
-    <section class="issue-section" id="detection-tracking" aria-labelledby="detection-tracking-title">
+    <section class="issue-section" data-topic="detection-tracking" id="detection-tracking" tabindex="-1" aria-labelledby="detection-tracking-title">
       <div class="section-banner">
         <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
         <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
@@ -71,9 +66,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-f7115a6b1520" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◎</span> 目标检测和追踪</span>
     <h3>热红外目标检测的瓶颈是什么？五个基准上的受控研究</h3>
     <p class="paper-title-en" lang="en">What Limits Thermal Infrared Object Detection? A Controlled Study across Five Benchmarks</p>
+    <p class="paper-takeaway">把训练波动与按目标属性统计的漏检放进同一套评估。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.03070v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：LLVIP 上训练波动与已发表分数的关系。">
+        <img src="../assets/previews/figures/2612.03070v1/fig-1-560-c13d860a89ca.webp" alt="LLVIP 上训练波动与已发表分数的关系。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> LLVIP 上训练波动与已发表分数的关系。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Guoqing Zhu<sup>[1]</sup></span> · <span class="credit-item">Chao Tian<sup>[1]</sup></span> · <span class="credit-item">Chao Yang<sup>[1]</sup></span> · <span class="credit-item">Honghu Pan<sup>[2]</sup></span> · <span class="credit-item">Qiang Wang<sup>[1]</sup></span> · <span class="credit-item">Zhenyu He<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 哈尔滨工业大学（深圳）</span> · <span class="credit-item"><sup>[2]</sup> 湖南大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.03070v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">作者用三个随机种子训练四类检测器，统一重评 40 个已发表模型。LLVIP 上单个检测器的三次结果覆盖了 21 个已发表结果中的 12 个。</p></section>
@@ -90,15 +97,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">驾驶辅助和路侧监控中的热红外检测方法通常以一次训练的总分比较。这个分数既不能判断方法差距是否超过训练方差，也看不出哪些目标仍被漏检。作者在五个基准上对此进行受控研究，用三个种子训练四个检测器，在统一协议下重评 40 个已发表模型，并按目标尺寸和局部对比度分层统计召回率。在 KAIST 上还使用热、可见光和融合输入分别训练同一个检测器。训练波动可与已发表方法间的差距相当，因此单次差距不能归因于方法本身。在 LLVIP 上，一个检测器三次训练的范围覆盖了 21 个已发表结果中的 12 个。FLIR、CVC-14 和 SCUT-FIR 上召回主要受目标尺寸限制，而 KAIST 上局部对比度更关键，各种尺寸的目标召回都随对比度升高而提高。在 KAIST 上，各模型最常漏掉比背景更暗的行人，其中一部分困难为热输入所特有。实现已有机制的六个模块，各自在三次重复实验中至多两次改善了其目标量。平均精度的变化无法揭示模块是否改善其针对的量。作者建议至少报告三次训练的均值和范围，并按尺寸与局部对比度分层报告召回率。逐目标属性文件和评估工具见 https://github.com/lengmo1996/thermal-limits 。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.03070v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：LLVIP 上训练波动与已发表分数的关系。">
-        <img src="../assets/previews/figures/2612.03070v1/fig-1-560-c13d860a89ca.webp" alt="LLVIP 上训练波动与已发表分数的关系。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> LLVIP 上训练波动与已发表分数的关系。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.03070v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：按尺寸和有符号局部对比度分组的召回率。">
         <img src="../assets/figures/2612.03070v1/fig-2.webp" alt="按尺寸和有符号局部对比度分组的召回率。" loading="lazy" decoding="async">
@@ -106,7 +105,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 按尺寸和有符号局部对比度分组的召回率。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.03070v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：增加 P2 特征层前后不同尺寸目标的召回变化。">
         <img src="../assets/previews/figures/2612.03070v1/fig-3-560-42d58d05b0ed.webp" alt="增加 P2 特征层前后不同尺寸目标的召回变化。" loading="lazy" decoding="async">
@@ -116,16 +114,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>把训练波动与按目标属性统计的漏检放进同一套评估。</dd></div>
       <div><dt>改进点</dt><dd>将模块声称解决的困难与可量化属性对应，可检验总体 AP 掩盖的失败样本。</dd></div>
       <div><dt>局限</dt><dd>三个种子给出的是有限样本的波动范围，跨传感器部署仍需目标域测试。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.03070v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2612.03070v1">论文 PDF</a> · <a href="https://arxiv.org/html/2612.03070v1">论文图注</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="agents" aria-labelledby="agents-title">
+    <section class="issue-section" data-topic="agents" id="agents" tabindex="-1" aria-labelledby="agents-title">
       <div class="section-banner">
         <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
         <div class="section-art art-motion" data-character="agents" aria-hidden="true">
@@ -136,7 +134,7 @@
 
     </section>
 
-    <section class="issue-section" id="food-ai" aria-labelledby="food-ai-title">
+    <section class="issue-section" data-topic="food-ai" id="food-ai" tabindex="-1" aria-labelledby="food-ai-title">
       <div class="section-banner">
         <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
         <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
@@ -147,7 +145,7 @@
 
     </section>
 
-    <section class="issue-section" id="highlights" aria-labelledby="highlights-title">
+    <section class="issue-section" data-topic="highlights" id="highlights" tabindex="-1" aria-labelledby="highlights-title">
       <div class="section-banner">
         <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
         <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
@@ -155,9 +153,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-2edaa198e106" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✿</span> 主流文章</span>
     <h3>SynthForest：为真实森林视觉任务构建多任务合成数据</h3>
     <p class="paper-title-en" lang="en">SynthForest: A Multi-Task Synthetic Dataset for Real-World Forest Vision</p>
+    <p class="paper-takeaway">在统一坐标中生成可同时用于高度估计和树冠检测的标注。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.03462v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：从三维森林场景生成影像及标注的流程。">
+        <img src="../assets/previews/figures/2612.03462v1/fig-1-560-a4f89d58317f.webp" alt="从三维森林场景生成影像及标注的流程。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 从三维森林场景生成影像及标注的流程。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Iaroslava Novoselova<sup>[1,2]</sup></span> · <span class="credit-item">Jian Song<sup>[1,3]</sup></span> · <span class="credit-item">Naoto Yokoya<sup>[1,3]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> RIKEN AIP（日本理化学研究所）</span> · <span class="credit-item"><sup>[2]</sup> 苏黎世联邦理工学院</span> · <span class="credit-item"><sup>[3]</sup> 东京大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.03462v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">SynthForest 从同一三维场景生成影像、冠层高度、实例掩码和检测框。仅使用 15% 的 BAMForests 标签，预训练模型可恢复全量真实标注基线 99.2% 的域内表现。</p></section>
@@ -174,15 +184,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">精细森林制图需要对冠层结构的多个互补方面进行监督，但真实标注分散在不同地区、传感器、分辨率与标注类型中。作者推出 SynthForest，以程序化方式生成俯视森林影像，并从三维场景几何获得空间对齐的 RGB、冠层高度图、单木实例掩码和框。作者在 12 个异质真实基准上评估冠层高度估计与树冠勾绘。合成标注训练的模型广泛迁移到真实影像。在冠层高度任务中，Syn-20 在 12 个数据集与指标的组合中有 10 个优于基于 SynRS3D 的 RS3DAda，并在法国及 Virtual Shizuoka 数据上超过用真实 NEON 数据训练的基线。对齐的不同模态标注还能互补，合成数据训练的高度特征改善了树冠检测。无标签真实影像进一步改善检测迁移，合成预训练则显著降低真实标注需求。仅使用 15% 的 BAMForests 标签，预训练模型可恢复全量真实数据训练基线 99.2% 的域内表现和 98.1% 的跨域表现。SynthForest 因此为可迁移森林视觉和低数据适配提供可扩展的结构化监督。代码和数据见 https://github.com/iaroslavanovoselova/SynthForest 。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.03462v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：从三维森林场景生成影像及标注的流程。">
-        <img src="../assets/previews/figures/2612.03462v1/fig-1-560-a4f89d58317f.webp" alt="从三维森林场景生成影像及标注的流程。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 从三维森林场景生成影像及标注的流程。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.03462v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：合成数据中的不同森林类型。">
         <img src="../assets/previews/figures/2612.03462v1/fig-2-560-d7b23638367b.webp" alt="合成数据中的不同森林类型。" loading="lazy" decoding="async">
@@ -190,7 +192,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 合成数据中的不同森林类型。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.03462v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：树冠任务的迁移方法。">
         <img src="../assets/previews/figures/2612.03462v1/fig-3-560-16a822341df9.webp" alt="树冠任务的迁移方法。" loading="lazy" decoding="async">
@@ -200,16 +201,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>在统一坐标中生成可同时用于高度估计和树冠检测的标注。</dd></div>
       <div><dt>改进点</dt><dd>验证了高度特征对树冠检测的迁移效益，也报告了少标注条件下的结果。</dd></div>
       <div><dt>局限</dt><dd>少样本百分比对应 BAMForests 及其特定评价协议，其他林型的标注需求需重新估计。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.03462v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2612.03462v1">论文 PDF</a> · <a href="https://arxiv.org/html/2612.03462v1">论文图注</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="classics" aria-labelledby="classics-title">
+    <section class="issue-section" data-topic="classics" id="classics" tabindex="-1" aria-labelledby="classics-title">
       <div class="section-banner">
         <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
         <div class="section-art art-motion" data-character="classics" aria-hidden="true">
@@ -220,7 +221,7 @@
 
     </section>
 
-    <section class="issue-section" id="conference" aria-labelledby="conference-title">
+    <section class="issue-section" data-topic="conference" id="conference" tabindex="-1" aria-labelledby="conference-title">
       <div class="section-banner">
         <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
         <div class="section-art art-motion" data-character="conference" aria-hidden="true">
@@ -231,7 +232,7 @@
 
     </section>
 
-    <section class="issue-section" id="sources" aria-labelledby="sources-title">
+    <section class="issue-section" data-topic="sources" id="sources" tabindex="-1" aria-labelledby="sources-title">
       <div class="section-plain">
         <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
 
@@ -242,7 +243,7 @@
         <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-02.html">← 上一期 2026-12-02</a>
 <a href="2026-12-04.html">下一期 2026-12-04 →</a></nav>
       </div>
-    </div></main>
+    </div><script src="../reading.js?v=8ed7a2238955" defer></script></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
     <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-05 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=0f77c79f4537">
+  <link rel="stylesheet" href="../styles.css?v=c56be3f4531e">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -39,20 +39,15 @@
     <div class="issue-layout">
       <nav class="issue-nav" aria-label="本期目录">
         <span class="eyebrow">本期目录</span>
-        <ul><li><a href="#reconstruction"><span aria-hidden="true">✦</span>超分重建</a></li>
-<li><a href="#detection-tracking"><span aria-hidden="true">◎</span>目标检测和追踪</a></li>
-<li><a href="#agents"><span aria-hidden="true">◇</span>智能体</a></li>
-<li><a href="#food-ai"><span aria-hidden="true">◉</span>食品 + AI</a></li>
-<li><a href="#highlights"><span aria-hidden="true">✿</span>主流文章</a></li>
-<li><a href="#classics"><span aria-hidden="true">☾</span>经典文章</a></li>
-<li><a href="#conference"><span aria-hidden="true">☆</span>顶会 Oral / Best Paper</a></li>
-<li><a href="#sources"><span aria-hidden="true">↗</span>来源</a></li></ul>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="section-menu" hidden><span>本期栏目</span><b></b><span aria-hidden="true">▾</span></button>
+        <ul id="section-menu"><li><a data-topic="reconstruction" href="#reconstruction"><span aria-hidden="true">✦</span><b>超分重建</b><small>0 篇</small></a></li><li><a data-topic="detection-tracking" href="#detection-tracking"><span aria-hidden="true">◎</span><b>目标检测和追踪</b><small>0 篇</small></a></li><li><a data-topic="agents" href="#agents"><span aria-hidden="true">◇</span><b>智能体</b><small>0 篇</small></a></li><li><a data-topic="food-ai" href="#food-ai"><span aria-hidden="true">◉</span><b>食品 + AI</b><small>1 篇</small></a></li><li><a data-topic="highlights" href="#highlights"><span aria-hidden="true">✿</span><b>主流文章</b><small>0 篇</small></a></li><li><a data-topic="classics" href="#classics"><span aria-hidden="true">☾</span><b>经典文章</b><small>1 篇</small></a></li><li><a data-topic="conference" href="#conference"><span aria-hidden="true">☆</span><b>顶会 Oral / Best Paper</b><small>0 篇</small></a></li><li><a data-topic="sources" href="#sources"><span aria-hidden="true">↗</span><b>来源</b></a></li></ul>
       </nav>
       <div class="issue-content">
-        <div class="brief"><p><strong>优先读</strong> 周末回读两项基准工作。Nutrition5k 展示怎样为餐盘建立重量和营养真值，SwinIR 展示怎样在多个复原任务上检验同一主干。</p>
-<p><strong>本期范围</strong> 北京时间周末回读。本期选用已发表论文，年份和出处见卡片。</p></div>
+        <details class="brief"><summary>本期导读与收录范围</summary><p><strong>优先读</strong> 周末回读两项基准工作。Nutrition5k 展示怎样为餐盘建立重量和营养真值，SwinIR 展示怎样在多个复原任务上检验同一主干。</p>
+<p><strong>本期范围</strong> 北京时间周末回读。本期选用已发表论文，年份和出处见卡片。</p></details>
+        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button></div>
 
-    <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
+    <section class="issue-section" data-topic="reconstruction" id="reconstruction" tabindex="-1" aria-labelledby="reconstruction-title">
       <div class="section-banner">
         <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
         <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
@@ -63,7 +58,7 @@
 
     </section>
 
-    <section class="issue-section" id="detection-tracking" aria-labelledby="detection-tracking-title">
+    <section class="issue-section" data-topic="detection-tracking" id="detection-tracking" tabindex="-1" aria-labelledby="detection-tracking-title">
       <div class="section-banner">
         <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
         <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
@@ -74,7 +69,7 @@
 
     </section>
 
-    <section class="issue-section" id="agents" aria-labelledby="agents-title">
+    <section class="issue-section" data-topic="agents" id="agents" tabindex="-1" aria-labelledby="agents-title">
       <div class="section-banner">
         <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
         <div class="section-art art-motion" data-character="agents" aria-hidden="true">
@@ -85,7 +80,7 @@
 
     </section>
 
-    <section class="issue-section" id="food-ai" aria-labelledby="food-ai-title">
+    <section class="issue-section" data-topic="food-ai" id="food-ai" tabindex="-1" aria-labelledby="food-ai-title">
       <div class="section-banner">
         <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
         <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
@@ -93,9 +88,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-4966248da2bc" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◉</span> 食品 + AI</span>
     <h3>Nutrition5k：用图像、深度与称重标注估计餐盘营养</h3>
     <p class="paper-title-en" lang="en">Nutrition5k: Towards Automatic Nutritional Understanding of Generic Food</p>
+    <p class="paper-takeaway">把餐盘成像、配料称重和营养标签对应起来，支持整餐营养回归。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2103.03375v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：一个样本包含的图像和营养标注。">
+        <img src="../assets/previews/figures/2103.03375v1/fig-1-560-bb08363c230c.webp" alt="一个样本包含的图像和营养标注。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 一个样本包含的图像和营养标注。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Quin Thames<sup>[1]</sup></span> · <span class="credit-item">Arjun Karpur<sup>[1]</sup></span> · <span class="credit-item">Wade Norris<sup>[2]</sup></span> · <span class="credit-item">Fangting Xia<sup>[1]</sup></span> · <span class="credit-item">Liviu Panait<sup>[1]</sup></span> · <span class="credit-item">Tobias Weyand<sup>[1]</sup></span> · <span class="credit-item">Jack Sim<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> Google Research</span> · <span class="credit-item"><sup>[2]</sup> Perception Labs（Wade Norris 完成本项工作时在 Google）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2103.03375v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">Nutrition5k 将约 5000 份实拍餐食的 RGB、深度和配料重量配对，用于估算餐盘热量及宏量营养素。论文还测试了深度输入的作用。</p></section>
@@ -112,15 +119,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">从视觉数据理解食物的营养含量是一个具有挑战性的计算机视觉问题，可能对公众健康产生广泛积极影响。该领域研究受现有数据集限制，数据多样性或训练具有营养理解能力的模型所需标签不足。作者推出 Nutrition5k 数据集，包含约五千份多样的真实餐食，以及对应的视频流、深度图像、配料重量和高精度营养标注。为展示数据集潜力，作者训练视觉算法预测真实复杂餐盘的热量及宏量营养素，在其评估中的精度超过了参与比较的专业营养师。作者还给出了通过深度传感器数据改善营养预测的基线，并表示将公开 Nutrition5k，以加快营养理解领域的创新。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2103.03375v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：一个样本包含的图像和营养标注。">
-        <img src="../assets/previews/figures/2103.03375v1/fig-1-560-bb08363c230c.webp" alt="一个样本包含的图像和营养标注。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 一个样本包含的图像和营养标注。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2103.03375v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：数据集中的 RGB 餐盘实例。">
         <img src="../assets/previews/figures/2103.03375v1/fig-2-560-1ef5356fb3e0.webp" alt="数据集中的 RGB 餐盘实例。" loading="lazy" decoding="async">
@@ -128,7 +127,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 数据集中的 RGB 餐盘实例。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2103.03375v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：与餐盘图像对应的深度观测。">
         <img src="../assets/previews/figures/2103.03375v1/fig-3-560-16f576518727.webp" alt="与餐盘图像对应的深度观测。" loading="lazy" decoding="async">
@@ -138,16 +136,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>把餐盘成像、配料称重和营养标签对应起来，支持整餐营养回归。</dd></div>
       <div><dt>改进点</dt><dd>与单纯识别菜名相比，可借助配料重量检验份量误差对营养估计的影响。</dd></div>
       <div><dt>局限</dt><dd>对营养师的比较限于论文实验。新菜系、拍摄方式或食谱变化都可能影响估算误差。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2103.03375v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2103.03375v1">论文 PDF</a> · <a href="https://arxiv.org/html/2103.03375v1">论文图注</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="highlights" aria-labelledby="highlights-title">
+    <section class="issue-section" data-topic="highlights" id="highlights" tabindex="-1" aria-labelledby="highlights-title">
       <div class="section-banner">
         <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
         <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
@@ -158,7 +156,7 @@
 
     </section>
 
-    <section class="issue-section" id="classics" aria-labelledby="classics-title">
+    <section class="issue-section" data-topic="classics" id="classics" tabindex="-1" aria-labelledby="classics-title">
       <div class="section-banner">
         <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
         <div class="section-art art-motion" data-character="classics" aria-hidden="true">
@@ -166,9 +164,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-64bc27e8ed0d" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">☾</span> 经典文章</span>
     <h3>SwinIR：以移位窗口 Transformer 恢复图像细节</h3>
     <p class="paper-title-en" lang="en">SwinIR: Image Restoration Using Swin Transformer</p>
+    <p class="paper-takeaway">用同一深层特征主干搭配不同重建头完成多类图像复原。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2108.10257v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：超分结果的 PSNR 与模型参数量。">
+        <img src="../assets/figures/2108.10257v1/fig-1.webp" alt="超分结果的 PSNR 与模型参数量。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 超分结果的 PSNR 与模型参数量。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Jingyun Liang<sup>[1]</sup></span> · <span class="credit-item">Jiezhang Cao<sup>[1]</sup></span> · <span class="credit-item">Guolei Sun<sup>[1]</sup></span> · <span class="credit-item">Kai Zhang<sup>[1]</sup></span> · <span class="credit-item">Luc Van Gool<sup>[1,2]</sup></span> · <span class="credit-item">Radu Timofte<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 苏黎世联邦理工学院计算机视觉实验室</span> · <span class="credit-item"><sup>[2]</sup> KU Leuven（鲁汶大学）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2108.10257v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">SwinIR 将残差 Swin Transformer 块用于超分、去噪和 JPEG 去伪影。作者在不同任务报告最高 0.14–0.45 dB 增益，部分比较中参数最多减少 67%。</p></section>
@@ -185,15 +195,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">图像复原是一个长期研究的底层视觉问题，其目标是从降采样、含噪或压缩的低质量图像恢复高质量图像。当时先进的图像复原方法基于卷积网络，而在高层视觉任务中表现突出的 Transformer 在该领域鲜有尝试。作者提出基于 Swin Transformer 的图像复原基线 SwinIR。它由浅层特征提取、深层特征提取和高质量图像重建三部分组成。深层特征模块包含数个残差 Swin Transformer 块，每块由若干 Swin Transformer 层和残差连接组成。实验覆盖三个典型任务：图像超分辨率（经典、轻量和真实图像超分）、灰度及彩色图像去噪，以及 JPEG 压缩伪影消除。在不同任务上，SwinIR 相对于当时先进方法的增益最高达 0.14–0.45 dB，参数总数最多可减少 67%。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2108.10257v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：超分结果的 PSNR 与模型参数量。">
-        <img src="../assets/figures/2108.10257v1/fig-1.webp" alt="超分结果的 PSNR 与模型参数量。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 超分结果的 PSNR 与模型参数量。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2108.10257v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：SwinIR 的浅层、深层特征提取与重建结构。">
         <img src="../assets/previews/figures/2108.10257v1/fig-2-560-64b5441f9382.webp" alt="SwinIR 的浅层、深层特征提取与重建结构。" loading="lazy" decoding="async">
@@ -201,7 +203,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> SwinIR 的浅层、深层特征提取与重建结构。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2108.10257v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：Manga109 二倍超分上的主要消融实验。">
         <img src="../assets/previews/figures/2108.10257v1/fig-3-560-e1dbf8d56ba6.webp" alt="Manga109 二倍超分上的主要消融实验。" loading="lazy" decoding="async">
@@ -211,16 +212,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>用同一深层特征主干搭配不同重建头完成多类图像复原。</dd></div>
       <div><dt>改进点</dt><dd>局部窗口注意力与残差路径提供可复用的强基线，论文还分析了窗口网络的深度等设置。</dd></div>
       <div><dt>局限</dt><dd>不同任务分别训练和评测，指标增益与参数降幅应按对应实验解读。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2108.10257v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2108.10257v1">论文 PDF</a> · <a href="https://arxiv.org/html/2108.10257v1">论文图注</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="conference" aria-labelledby="conference-title">
+    <section class="issue-section" data-topic="conference" id="conference" tabindex="-1" aria-labelledby="conference-title">
       <div class="section-banner">
         <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
         <div class="section-art art-motion" data-character="conference" aria-hidden="true">
@@ -231,7 +232,7 @@
 
     </section>
 
-    <section class="issue-section" id="sources" aria-labelledby="sources-title">
+    <section class="issue-section" data-topic="sources" id="sources" tabindex="-1" aria-labelledby="sources-title">
       <div class="section-plain">
         <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
 
@@ -242,7 +243,7 @@
         <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-04.html">← 上一期 2026-12-04</a>
 <a href="2026-12-06.html">下一期 2026-12-06 →</a></nav>
       </div>
-    </div></main>
+    </div><script src="../reading.js?v=8ed7a2238955" defer></script></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
     <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-06 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=0f77c79f4537">
+  <link rel="stylesheet" href="../styles.css?v=c56be3f4531e">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -39,20 +39,15 @@
     <div class="issue-layout">
       <nav class="issue-nav" aria-label="本期目录">
         <span class="eyebrow">本期目录</span>
-        <ul><li><a href="#reconstruction"><span aria-hidden="true">✦</span>超分重建</a></li>
-<li><a href="#detection-tracking"><span aria-hidden="true">◎</span>目标检测和追踪</a></li>
-<li><a href="#agents"><span aria-hidden="true">◇</span>智能体</a></li>
-<li><a href="#food-ai"><span aria-hidden="true">◉</span>食品 + AI</a></li>
-<li><a href="#highlights"><span aria-hidden="true">✿</span>主流文章</a></li>
-<li><a href="#classics"><span aria-hidden="true">☾</span>经典文章</a></li>
-<li><a href="#conference"><span aria-hidden="true">☆</span>顶会 Oral / Best Paper</a></li>
-<li><a href="#sources"><span aria-hidden="true">↗</span>来源</a></li></ul>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="section-menu" hidden><span>本期栏目</span><b></b><span aria-hidden="true">▾</span></button>
+        <ul id="section-menu"><li><a data-topic="reconstruction" href="#reconstruction"><span aria-hidden="true">✦</span><b>超分重建</b><small>0 篇</small></a></li><li><a data-topic="detection-tracking" href="#detection-tracking"><span aria-hidden="true">◎</span><b>目标检测和追踪</b><small>0 篇</small></a></li><li><a data-topic="agents" href="#agents"><span aria-hidden="true">◇</span><b>智能体</b><small>0 篇</small></a></li><li><a data-topic="food-ai" href="#food-ai"><span aria-hidden="true">◉</span><b>食品 + AI</b><small>0 篇</small></a></li><li><a data-topic="highlights" href="#highlights"><span aria-hidden="true">✿</span><b>主流文章</b><small>0 篇</small></a></li><li><a data-topic="classics" href="#classics"><span aria-hidden="true">☾</span><b>经典文章</b><small>1 篇</small></a></li><li><a data-topic="conference" href="#conference"><span aria-hidden="true">☆</span><b>顶会 Oral / Best Paper</b><small>1 篇</small></a></li><li><a data-topic="sources" href="#sources"><span aria-hidden="true">↗</span><b>来源</b></a></li></ul>
       </nav>
       <div class="issue-content">
-        <div class="brief"><p><strong>优先读</strong> 周末沿两条线读运动估计。SORT 做检测框间的身份关联，ECCV 2020 最佳论文 RAFT 估计逐像素光流。两者的输入、输出和速度口径各有不同。</p>
-<p><strong>本期范围</strong> 北京时间周末回读。本期选用已发表论文，年份和出处见卡片。</p></div>
+        <details class="brief"><summary>本期导读与收录范围</summary><p><strong>优先读</strong> 周末沿两条线读运动估计。SORT 做检测框间的身份关联，ECCV 2020 最佳论文 RAFT 估计逐像素光流。两者的输入、输出和速度口径各有不同。</p>
+<p><strong>本期范围</strong> 北京时间周末回读。本期选用已发表论文，年份和出处见卡片。</p></details>
+        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button></div>
 
-    <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
+    <section class="issue-section" data-topic="reconstruction" id="reconstruction" tabindex="-1" aria-labelledby="reconstruction-title">
       <div class="section-banner">
         <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
         <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
@@ -63,7 +58,7 @@
 
     </section>
 
-    <section class="issue-section" id="detection-tracking" aria-labelledby="detection-tracking-title">
+    <section class="issue-section" data-topic="detection-tracking" id="detection-tracking" tabindex="-1" aria-labelledby="detection-tracking-title">
       <div class="section-banner">
         <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
         <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
@@ -74,7 +69,7 @@
 
     </section>
 
-    <section class="issue-section" id="agents" aria-labelledby="agents-title">
+    <section class="issue-section" data-topic="agents" id="agents" tabindex="-1" aria-labelledby="agents-title">
       <div class="section-banner">
         <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
         <div class="section-art art-motion" data-character="agents" aria-hidden="true">
@@ -85,7 +80,7 @@
 
     </section>
 
-    <section class="issue-section" id="food-ai" aria-labelledby="food-ai-title">
+    <section class="issue-section" data-topic="food-ai" id="food-ai" tabindex="-1" aria-labelledby="food-ai-title">
       <div class="section-banner">
         <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
         <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
@@ -96,7 +91,7 @@
 
     </section>
 
-    <section class="issue-section" id="highlights" aria-labelledby="highlights-title">
+    <section class="issue-section" data-topic="highlights" id="highlights" tabindex="-1" aria-labelledby="highlights-title">
       <div class="section-banner">
         <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
         <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
@@ -107,7 +102,7 @@
 
     </section>
 
-    <section class="issue-section" id="classics" aria-labelledby="classics-title">
+    <section class="issue-section" data-topic="classics" id="classics" tabindex="-1" aria-labelledby="classics-title">
       <div class="section-banner">
         <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
         <div class="section-art art-motion" data-character="classics" aria-hidden="true">
@@ -115,9 +110,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-3a1e2e5ec229" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">☾</span> 经典文章</span>
     <h3>SORT：简单的在线实时多目标跟踪</h3>
     <p class="paper-title-en" lang="en">Simple Online and Realtime Tracking</p>
+    <p class="paper-takeaway">用检测框驱动状态预测、匹配及轨迹维护。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/1602.00763v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：SORT 与多种跟踪器的精度和速度比较。">
+        <img src="../assets/previews/figures/1602.00763v1/fig-1-560-b6af5b84a338.webp" alt="SORT 与多种跟踪器的精度和速度比较。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> SORT 与多种跟踪器的精度和速度比较。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Alex Bewley<sup>[1]</sup></span> · <span class="credit-item">Zongyuan Ge<sup>[1]</sup></span> · <span class="credit-item">Lionel Ott<sup>[2]</sup></span> · <span class="credit-item">Fabio Ramos<sup>[2]</sup></span> · <span class="credit-item">Ben Upcroft<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 昆士兰科技大学</span> · <span class="credit-item"><sup>[2]</sup> 悉尼大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/1602.00763v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">SORT 用卡尔曼滤波预测目标位置，以匈牙利算法关联观测。作者报告跟踪器更新频率 260 Hz，更换检测器可使跟踪表现提高最多 18.9%。</p></section>
@@ -134,26 +141,19 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">本文研究一种务实的多目标跟踪方法，重点是为在线实时应用高效关联目标。作者将检测质量识别为影响跟踪表现的关键因素，更换检测器可带来最高 18.9% 的改善。尽管跟踪部分仅组合了卡尔曼滤波和匈牙利算法等基础技术，该方法仍能取得与当时先进在线跟踪器相当的精度。由于方法简洁，跟踪器更新频率达到 260 Hz，比其他先进跟踪器快 20 倍以上。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/1602.00763v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：SORT 与多种跟踪器的精度和速度比较。">
-        <img src="../assets/previews/figures/1602.00763v1/fig-1-560-b6af5b84a338.webp" alt="SORT 与多种跟踪器的精度和速度比较。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> SORT 与多种跟踪器的精度和速度比较。</figcaption>
-    </figure></div></div>
+
     <p class="figure-note">本文正文的编号插图止于 Fig. 1。</p>
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>用检测框驱动状态预测、匹配及轨迹维护。</dd></div>
       <div><dt>改进点</dt><dd>将关联开销与检测质量的影响直接呈现，适合作为复现实验的起点。</dd></div>
       <div><dt>局限</dt><dd>260 Hz 描述的是跟踪器更新环节。长时间遮挡后的身份恢复需要额外证据。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/1602.00763v1">官方摘要</a> · <a href="https://arxiv.org/pdf/1602.00763v1">论文 PDF</a> · <a href="https://arxiv.org/html/1602.00763v1">论文图注</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="conference" aria-labelledby="conference-title">
+    <section class="issue-section" data-topic="conference" id="conference" tabindex="-1" aria-labelledby="conference-title">
       <div class="section-banner">
         <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
         <div class="section-art art-motion" data-character="conference" aria-hidden="true">
@@ -161,9 +161,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-faf1a9025cec" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">☆</span> 顶会 Oral / Best Paper</span>
     <h3>RAFT：通过循环查询全像素对相关体估计光流</h3>
     <p class="paper-title-en" lang="en">RAFT: Recurrent All-Pairs Field Transforms for Optical Flow</p>
+    <p class="paper-takeaway">估计连续两帧间每个像素的二维运动。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2003.12039v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：特征提取、相关体和循环更新模块。">
+        <img src="../assets/previews/figures/2003.12039v1/fig-1-560-5704fc2ca988.webp" alt="特征提取、相关体和循环更新模块。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 特征提取、相关体和循环更新模块。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Zachary Teed</span> · <span class="credit-item">Jia Deng</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">普林斯顿大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2003.12039v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">RAFT 构建多尺度四维相关体，并用循环模块反复更新每个像素的位移场。论文获得 ECCV 2020 Best Paper。</p></section>
@@ -180,15 +192,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">作者提出用于光流估计的新网络架构 RAFT，即循环全像素对场变换。RAFT 提取逐像素特征，为所有像素对建立多尺度四维相关体，并由循环单元查询相关体，迭代更新光流场。RAFT 取得当时领先的表现，具有较强的跨数据集泛化能力，在推理时间、训练速度和参数数量方面也十分高效。代码见 https://github.com/princeton-vl/RAFT 。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2003.12039v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：特征提取、相关体和循环更新模块。">
-        <img src="../assets/previews/figures/2003.12039v1/fig-1-560-5704fc2ca988.webp" alt="特征提取、相关体和循环更新模块。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 特征提取、相关体和循环更新模块。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2003.12039v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：四维相关体的构造及多尺度查询。">
         <img src="../assets/previews/figures/2003.12039v1/fig-2-560-1775fe8acafa.webp" alt="四维相关体的构造及多尺度查询。" loading="lazy" decoding="async">
@@ -196,7 +200,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 四维相关体的构造及多尺度查询。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2003.12039v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：Sintel 上的预测光流可视化。">
         <img src="../assets/previews/figures/2003.12039v1/fig-3-560-155bc2f5586e.webp" alt="Sintel 上的预测光流可视化。" loading="lazy" decoding="async">
@@ -206,16 +209,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>估计连续两帧间每个像素的二维运动。</dd></div>
       <div><dt>改进点</dt><dd>先保存所有像素对的匹配信息，再反复查询当前位置附近的候选，避免每步重算全部对应关系。</dd></div>
       <div><dt>局限</dt><dd>高分辨率输入下，全像素对相关体的显存开销需要专门评估。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2003.12039v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2003.12039v1">论文 PDF</a> · <a href="https://arxiv.org/html/2003.12039v1">论文图注</a> · <a href="https://www.ecva.net/index.php#awards">ECCV 2020 最佳论文奖</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="sources" aria-labelledby="sources-title">
+    <section class="issue-section" data-topic="sources" id="sources" tabindex="-1" aria-labelledby="sources-title">
       <div class="section-plain">
         <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
 
@@ -226,7 +229,7 @@
         <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-05.html">← 上一期 2026-12-05</a>
 <a href="2026-12-07.html">下一期 2026-12-07 →</a></nav>
       </div>
-    </div></main>
+    </div><script src="../reading.js?v=8ed7a2238955" defer></script></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
     <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-02 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=0f77c79f4537">
+  <link rel="stylesheet" href="../styles.css?v=c56be3f4531e">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -39,20 +39,15 @@
     <div class="issue-layout">
       <nav class="issue-nav" aria-label="本期目录">
         <span class="eyebrow">本期目录</span>
-        <ul><li><a href="#reconstruction"><span aria-hidden="true">✦</span>超分重建</a></li>
-<li><a href="#detection-tracking"><span aria-hidden="true">◎</span>目标检测和追踪</a></li>
-<li><a href="#agents"><span aria-hidden="true">◇</span>智能体</a></li>
-<li><a href="#food-ai"><span aria-hidden="true">◉</span>食品 + AI</a></li>
-<li><a href="#highlights"><span aria-hidden="true">✿</span>主流文章</a></li>
-<li><a href="#classics"><span aria-hidden="true">☾</span>经典文章</a></li>
-<li><a href="#conference"><span aria-hidden="true">☆</span>顶会 Oral / Best Paper</a></li>
-<li><a href="#sources"><span aria-hidden="true">↗</span>来源</a></li></ul>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="section-menu" hidden><span>本期栏目</span><b></b><span aria-hidden="true">▾</span></button>
+        <ul id="section-menu"><li><a data-topic="reconstruction" href="#reconstruction"><span aria-hidden="true">✦</span><b>超分重建</b><small>2 篇</small></a></li><li><a data-topic="detection-tracking" href="#detection-tracking"><span aria-hidden="true">◎</span><b>目标检测和追踪</b><small>0 篇</small></a></li><li><a data-topic="agents" href="#agents"><span aria-hidden="true">◇</span><b>智能体</b><small>1 篇</small></a></li><li><a data-topic="food-ai" href="#food-ai"><span aria-hidden="true">◉</span><b>食品 + AI</b><small>0 篇</small></a></li><li><a data-topic="highlights" href="#highlights"><span aria-hidden="true">✿</span><b>主流文章</b><small>0 篇</small></a></li><li><a data-topic="classics" href="#classics"><span aria-hidden="true">☾</span><b>经典文章</b><small>0 篇</small></a></li><li><a data-topic="conference" href="#conference"><span aria-hidden="true">☆</span><b>顶会 Oral / Best Paper</b><small>0 篇</small></a></li><li><a data-topic="sources" href="#sources"><span aria-hidden="true">↗</span><b>来源</b></a></li></ul>
       </nav>
       <div class="issue-content">
-        <div class="brief"><p><strong>优先读</strong> 先看 Sentinel-2 的原生分辨率验证，再对照 ScaleSR 如何把图块训练推广到整幅 4K。智能体栏目用成对轨迹检验“记得”能否转化为“选对动作”。</p>
-<p><strong>本期范围</strong> 北京时间 2026-12-02 可读的 arXiv 公告精选。日期按公开批次归档，论文编号沿用 arXiv 的月份和版本。</p></div>
+        <details class="brief"><summary>本期导读与收录范围</summary><p><strong>优先读</strong> 先看 Sentinel-2 的原生分辨率验证，再对照 ScaleSR 如何把图块训练推广到整幅 4K。智能体栏目用成对轨迹检验“记得”能否转化为“选对动作”。</p>
+<p><strong>本期范围</strong> 北京时间 2026-12-02 可读的 arXiv 公告精选。日期按公开批次归档，论文编号沿用 arXiv 的月份和版本。</p></details>
+        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button></div>
 
-    <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
+    <section class="issue-section" data-topic="reconstruction" id="reconstruction" tabindex="-1" aria-labelledby="reconstruction-title">
       <div class="section-banner">
         <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
         <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
@@ -60,9 +55,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-13e12e5cc687" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✦</span> 超分重建</span>
     <h3>Sentinel-2 原生分辨率超分是否有助于识别田块边界？</h3>
     <p class="paper-title-en" lang="en">Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study</p>
+    <p class="paper-takeaway">把卫星超分的评估延伸到田块边界这一可操作的下游任务。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.01662v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：有真值验证图上的插值与超分结果。">
+        <img src="../assets/previews/figures/2612.01662v1/fig-1-560-96d2ba762026.webp" alt="有真值验证图上的插值与超分结果。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 有真值验证图上的插值与超分结果。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Ron Mühlhaus<sup>[1,2]</sup></span> · <span class="credit-item">Sandeep Kumar Jangir<sup>[2]</sup></span> · <span class="credit-item">Cecilia Curreli<sup>[1,3]</sup></span> · <span class="credit-item">Paul Karlshöfer<sup>[2]</sup></span> · <span class="credit-item">Daniel Cremers<sup>[1,3]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 慕尼黑工业大学（TUM）</span> · <span class="credit-item"><sup>[2]</sup> 德国航空航天中心（DLR）</span> · <span class="credit-item"><sup>[3]</sup> 慕尼黑机器学习中心（MCML）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.01662v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">作者用 16 位单波段影像比较不同超分方法，并将结果送入田块边界检测器。保真度、感知质量和下游边界质量给出了不同的评价角度。</p></section>
@@ -79,15 +86,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">高分辨率对农业、城市规划和环境监测等地球观测应用十分重要。商业卫星可以提供亚米级影像，而 Sentinel-2 等开放数据源的地面采样距离约为 10 米，对很多任务仍显不足。本文研究如何用超分辨率缩小这一差距，提高免费卫星数据的下游表现。作者使用两个 16 位单波段数据集，包括 Sentinel-2 的 20 米至 10 米影像和 VENμS 的 10 米至 5 米影像，在多种数据组合下训练并比较先进的超分方法，其中包括 Transformer 和扩散方法。有真值时使用 PSNR、SSIM 等全参考指标，原生 20 米至 10 米和 10 米至 5 米放大则用 FID、NIQE 等无参考评分。不同架构在标准定量指标和感知质量间呈现不同取舍。作者还评估了这些模型对 Sentinel-2 田块边界检测的影响。实验显示，超分预处理改善了定量保真度和下游任务表现，使较低分辨率卫星影像更有能力与商业影像竞争。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.01662v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：有真值验证图上的插值与超分结果。">
-        <img src="../assets/previews/figures/2612.01662v1/fig-1-560-96d2ba762026.webp" alt="有真值验证图上的插值与超分结果。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 有真值验证图上的插值与超分结果。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.01662v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：原生 20 米到 10 米的放大比较。">
         <img src="../assets/previews/figures/2612.01662v1/fig-2-560-2b27a1106b5a.webp" alt="原生 20 米到 10 米的放大比较。" loading="lazy" decoding="async">
@@ -95,7 +94,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 原生 20 米到 10 米的放大比较。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.01662v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：原生 10 米到 5 米的放大比较。">
         <img src="../assets/previews/figures/2612.01662v1/fig-3-560-5b0edcc67779.webp" alt="原生 10 米到 5 米的放大比较。" loading="lazy" decoding="async">
@@ -105,16 +103,28 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>把卫星超分的评估延伸到田块边界这一可操作的下游任务。</dd></div>
       <div><dt>改进点</dt><dd>将合成配对验证与原生像素间距放大分开报告，有助于辨认指标的适用范围。</dd></div>
       <div><dt>局限</dt><dd>单波段实验无法直接回答整套多光谱波段的光谱一致性问题。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.01662v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2612.01662v1">论文 PDF</a> · <a href="https://arxiv.org/html/2612.01662v1">论文图注</a></p>
+    </details>
   </article>
-<article class="paper">
+<article class="paper" id="paper-f8253e554120" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✦</span> 超分重建</span>
     <h3>ScaleSR：一次前向传播完成免分块 4K 超分辨率</h3>
     <p class="paper-title-en" lang="en">ScaleSR: Tiling-Free 4K Super-Resolution via Scale-Aligned One-Step Pixel Diffusion</p>
+    <p class="paper-takeaway">用小图块训练可在整图上执行的像素扩散恢复模型。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.01466v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：整幅 4K 修复与分块推理结果对比。">
+        <img src="../assets/previews/figures/2612.01466v1/fig-1-560-1b5a44ffe2a8.webp" alt="整幅 4K 修复与分块推理结果对比。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 整幅 4K 修复与分块推理结果对比。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Jiangang Wang<sup>[1]</sup></span> · <span class="credit-item">Wenqi Ren<sup>[1]</sup></span> · <span class="credit-item">Yuning Cui<sup>[2]</sup></span> · <span class="credit-item">Shangquan Sun<sup>[3]</sup></span> · <span class="credit-item">Xiaochun Cao<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 中山大学</span> · <span class="credit-item"><sup>[2]</sup> 慕尼黑工业大学</span> · <span class="credit-item"><sup>[3]</sup> 南洋理工大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.01466v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">ScaleSR 在 512 × 512 图块上微调，通过局部注意力和重叠视图训练恢复整幅 4K 图像。作者报告，在 4096 × 4096 输入上比一步 VOSR 快 3.8 倍。</p></section>
@@ -131,15 +141,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">预训练扩散先验推动了近期真实图像超分辨率的大部分进展。但预训练主干只能处理有限的原生分辨率，直接用 4K 训练又受制于计算成本和数据不足。因此模型通常只在小图块上微调，恢复整幅 4K 图像时存在训练与测试尺度差异。现有方法常用分块推理，使每块维持训练尺度，代价是各块分别推理、缺少跨区交互，重叠区还会重复计算。本文提出 ScaleSR，在网络内部解决尺度差异，用一步像素扩散 Transformer 恢复整幅 4K 图像。尺度局部化修复把自注意力限制在训练尺度的滑动窗口内，并按窗口而非整图推导与分辨率相关的噪声尺度条件。为提高整幅 4K 的恢复质量，跨视图预测匹配用重叠视图对进行训练，鼓励模型在共同区域给出一致预测。输出端的可变欧拉步按频带和空间位置自适应选择步长，替代一步 x 预测的完整欧拉步。实验表明，仅在 512 × 512 图块上微调的 ScaleSR 在 512 × 512 至 4K 范围内取得领先的感知质量，恢复 4096 × 4096 图像比一步 VOSR 快 3.8 倍。超过 4K 时，单张 GPU 也能一次前向恢复整幅 10240 × 10240 图像。项目页见 https://w-jg.github.io/ScaleSR/ 。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.01466v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：整幅 4K 修复与分块推理结果对比。">
-        <img src="../assets/previews/figures/2612.01466v1/fig-1-560-1b5a44ffe2a8.webp" alt="整幅 4K 修复与分块推理结果对比。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 整幅 4K 修复与分块推理结果对比。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.01466v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：ScaleSR 的训练和推理流程。">
         <img src="../assets/previews/figures/2612.01466v1/fig-2-560-de2604ecf038.webp" alt="ScaleSR 的训练和推理流程。" loading="lazy" decoding="async">
@@ -147,7 +149,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> ScaleSR 的训练和推理流程。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.01466v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：同一区域随整图尺寸变化的修复表现。">
         <img src="../assets/previews/figures/2612.01466v1/fig-3-560-3c668a5485ca.webp" alt="同一区域随整图尺寸变化的修复表现。" loading="lazy" decoding="async">
@@ -157,16 +158,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>用小图块训练可在整图上执行的像素扩散恢复模型。</dd></div>
       <div><dt>改进点</dt><dd>窗口尺度条件和跨视图一致性分别处理噪声尺度偏移与接缝处预测分歧。</dd></div>
       <div><dt>局限</dt><dd>报告的倍速对应特定对照方法和尺寸。迁移到显存较小的设备需重新测量峰值显存。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.01466v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2612.01466v1">论文 PDF</a> · <a href="https://arxiv.org/html/2612.01466v1">论文图注</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="detection-tracking" aria-labelledby="detection-tracking-title">
+    <section class="issue-section" data-topic="detection-tracking" id="detection-tracking" tabindex="-1" aria-labelledby="detection-tracking-title">
       <div class="section-banner">
         <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
         <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
@@ -177,7 +178,7 @@
 
     </section>
 
-    <section class="issue-section" id="agents" aria-labelledby="agents-title">
+    <section class="issue-section" data-topic="agents" id="agents" tabindex="-1" aria-labelledby="agents-title">
       <div class="section-banner">
         <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
         <div class="section-art art-motion" data-character="agents" aria-hidden="true">
@@ -185,9 +186,21 @@
     </div>
       </div>
 
-      <article class="paper">
+      <article class="paper" id="paper-f0f5eb06d42f" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◇</span> 智能体</span>
     <h3>DC-Bench：智能体记忆是否保留了足以改变决策的信息？</h3>
     <p class="paper-title-en" lang="en">DC-Bench: Does Agent Memory Keep What Decisions Depend On?</p>
+    <p class="paper-takeaway">使用反事实轨迹对来区分能背出历史与能据此行动的智能体。</p>
+    </div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.01503v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：同一当前观察下需要采取不同动作的轨迹对。">
+        <img src="../assets/previews/figures/2612.01503v1/fig-1-560-5e3930e9c9dc.webp" alt="同一当前观察下需要采取不同动作的轨迹对。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 同一当前观察下需要采取不同动作的轨迹对。</figcaption>
+    </figure></div>
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Leon Oks<sup>[1]</sup></span> · <span class="credit-item">Kelvin Li<sup>[2]</sup></span> · <span class="credit-item">Wei Lin<sup>[3]</sup></span> · <span class="credit-item">Dhruv Pendharkar<sup>[2]</sup></span> · <span class="credit-item">Leonid Karlinsky<sup>[3]</sup></span> · <span class="credit-item">Trevor Darrell<sup>[2]</sup></span> · <span class="credit-item">Roei Herzig<sup>[2]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> Cal Poly San Luis Obispo</span> · <span class="credit-item"><sup>[2]</sup> 加州大学伯克利分校</span> · <span class="credit-item"><sup>[3]</sup> Xero</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.01503v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">基准为同一任务构造 800 对历史轨迹，当前观察相同，正确下一步不同。DC-Ledger 在成对信息恢复和成对决策上分别达到 64.6% 和 37.5%。</p></section>
@@ -204,15 +217,7 @@
       <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">执行多步任务的语言模型智能体常需要当前观察中已不可见的早期观测或动作结果。若在固定任务和当前观察时，改变某条信息会改变正确的下一步动作，作者称之为决策关键信息。已有记忆基准考查信息恢复或任务执行，但很少系统检验改变受测历史信息是否会改变下一步的正确动作。DC-Bench 收录八个领域的 800 对轨迹，涉及网页、桌面、移动设备和工具使用。每对轨迹仅在早期信息上局部不同，任务和当前观察相同，却需要不同的下一步动作。作者以固定读取器评估信息可恢复性 L1，以固定策略评估决策使用 L2，检验同一记忆能否同时支持关键信息恢复与正确选取动作。成对准确率要求两条轨迹均回答正确，只碰巧答对一条的默认答案不得分。作者测试了 12 种现有方法，涵盖规则式历史保留、上下文记忆和外部记忆，其最高成对准确率在 L1 为 57.5%，L2 为 27.9%。作者还提出免训练的上下文记忆方法 DC-Ledger，通过推理不同字段值会怎样改变正确动作来选择记账字段。其 L1 和 L2 分别达到 64.6% 和 37.5%，两项均超过所测已有方法。</p></section>
     </div>
   </details>
-    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
-    <figure class="paper-figure">
-      <a class="figure-preview" href="../assets/figures/2612.01503v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：同一当前观察下需要采取不同动作的轨迹对。">
-        <img src="../assets/previews/figures/2612.01503v1/fig-1-560-5e3930e9c9dc.webp" alt="同一当前观察下需要采取不同动作的轨迹对。" loading="lazy" decoding="async">
-        <span class="figure-zoom" aria-hidden="true">↗</span>
-      </a>
-      <figcaption><span class="fig-number">Fig. 1</span> 同一当前观察下需要采取不同动作的轨迹对。</figcaption>
-    </figure>
-
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.01503v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：决策准确率与提示长度的关系。">
         <img src="../assets/previews/figures/2612.01503v1/fig-2-560-a8f0b3ec7ae6.webp" alt="决策准确率与提示长度的关系。" loading="lazy" decoding="async">
@@ -220,7 +225,6 @@
       </a>
       <figcaption><span class="fig-number">Fig. 2</span> 决策准确率与提示长度的关系。</figcaption>
     </figure>
-
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.01503v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：决策准确率随历史线索距当前步数的变化。">
         <img src="../assets/previews/figures/2612.01503v1/fig-3-560-536886cdb77d.webp" alt="决策准确率随历史线索距当前步数的变化。" loading="lazy" decoding="async">
@@ -230,16 +234,16 @@
     </figure></div></div>
 
     <dl class="paper-analysis">
-      <div><dt>做什么</dt><dd>使用反事实轨迹对来区分能背出历史与能据此行动的智能体。</dd></div>
       <div><dt>改进点</dt><dd>在相同的读取器、策略和评分规则下比较记忆，默认回答难以从单边猜对中获益。</dd></div>
       <div><dt>局限</dt><dd>结果依赖所选固定策略和构造的轨迹对。开放环境中长期积累的记忆仍需另外评估。</dd></div>
     </dl>
 
     <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.01503v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2612.01503v1">论文 PDF</a> · <a href="https://arxiv.org/html/2612.01503v1">论文图注</a></p>
+    </details>
   </article>
     </section>
 
-    <section class="issue-section" id="food-ai" aria-labelledby="food-ai-title">
+    <section class="issue-section" data-topic="food-ai" id="food-ai" tabindex="-1" aria-labelledby="food-ai-title">
       <div class="section-banner">
         <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
         <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
@@ -250,7 +254,7 @@
 
     </section>
 
-    <section class="issue-section" id="highlights" aria-labelledby="highlights-title">
+    <section class="issue-section" data-topic="highlights" id="highlights" tabindex="-1" aria-labelledby="highlights-title">
       <div class="section-banner">
         <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
         <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
@@ -261,7 +265,7 @@
 
     </section>
 
-    <section class="issue-section" id="classics" aria-labelledby="classics-title">
+    <section class="issue-section" data-topic="classics" id="classics" tabindex="-1" aria-labelledby="classics-title">
       <div class="section-banner">
         <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
         <div class="section-art art-motion" data-character="classics" aria-hidden="true">
@@ -272,7 +276,7 @@
 
     </section>
 
-    <section class="issue-section" id="conference" aria-labelledby="conference-title">
+    <section class="issue-section" data-topic="conference" id="conference" tabindex="-1" aria-labelledby="conference-title">
       <div class="section-banner">
         <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
         <div class="section-art art-motion" data-character="conference" aria-hidden="true">
@@ -283,7 +287,7 @@
 
     </section>
 
-    <section class="issue-section" id="sources" aria-labelledby="sources-title">
+    <section class="issue-section" data-topic="sources" id="sources" tabindex="-1" aria-labelledby="sources-title">
       <div class="section-plain">
         <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
 
@@ -294,7 +298,7 @@
         <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-01.html">← 上一期 2026-12-01</a>
 <a href="2026-12-03.html">下一期 2026-12-03 →</a></nav>
       </div>
-    </div></main>
+    </div><script src="../reading.js?v=8ed7a2238955" defer></script></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
     <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
