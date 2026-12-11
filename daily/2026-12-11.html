@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-11 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=681742a6a41a">
+  <link rel="stylesheet" href="../styles.css?v=0f77c79f4537">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -30,7 +30,7 @@
       <div class="issue-heading-copy">
         <p class="eyebrow">本期日报</p>
         <h1><time datetime="2026-12-11">2026-12-11</time></h1>
-        <p class="meta issue-meta">星期五<span aria-hidden="true"> · </span>14 篇阅读条目</p>
+        <p class="meta issue-meta">星期五<span aria-hidden="true"> · </span>15 篇阅读条目</p>
       </div>
       <div class="issue-cover art-motion" data-character="cover" aria-hidden="true">
         <img src="../assets/previews/cover-960-27d2c6e73673.webp" srcset="../assets/previews/cover-480-27d2c6e73673.webp 480w, ../assets/previews/cover-960-27d2c6e73673.webp 960w, ../assets/previews/cover-1536-27d2c6e73673.webp 1536w" sizes="(max-width: 640px) calc(100vw - 1.5rem), (max-width: 155rem) 56vw, 86.25rem" width="1536" height="1024" fetchpriority="high" decoding="async" alt="">
@@ -45,6 +45,7 @@
 <li><a href="#large-models"><span aria-hidden="true">✧</span>大模型</a></li>
 <li><a href="#reinforcement-learning"><span aria-hidden="true">↻</span>强化学习（RL）</a></li>
 <li><a href="#food-ai"><span aria-hidden="true">◉</span>食品 + AI</a></li>
+<li><a href="#ai-astronomy"><span aria-hidden="true">✷</span>AI + 天文</a></li>
 <li><a href="#highlights"><span aria-hidden="true">✿</span>主流文章</a></li>
 <li><a href="#classics"><span aria-hidden="true">☾</span>经典文章</a></li>
 <li><a href="#conference"><span aria-hidden="true">☆</span>顶会 Oral / Best Paper</a></li>
@@ -52,7 +53,7 @@
       </nav>
       <div class="issue-content">
         <div class="brief"><p><strong>优先读</strong> 做遥感超分，可以从高光谱 ADMM 论文的图 1 入手，在同一组参数下同时看空间质量和光谱角误差。关心智能体记忆，可以把 SeaMem 和 CATCH 连起来读：前一篇问能否找回关键记录，后一篇追问读到记录以后能否据此执行正确动作。食品方向推荐 Uni-Nutri，图 3 展示同一盘菜在估计不同营养属性时受到关注的区域。</p>
-<p><strong>本期范围</strong> 北京时间 2026-12-11 归档，收录 14 篇当批新作、0 篇回读。超分重建 2 篇，检测与追踪 4 篇，智能体 3 篇，大模型 1 篇，强化学习 1 篇，食品 + AI 1 篇，主流文章 2 篇。候选来自 arXiv 官方列表标为 2026-12-10 的公开批次。卡片所列日期为 v1 的 UTC 提交日，例如 SeaMem 于 10 月 25 日提交。</p></div>
+<p><strong>本期范围</strong> 北京时间 2026-12-11 归档，收录 15 篇当批新作、0 篇回读。超分重建 2 篇，检测与追踪 4 篇，智能体 3 篇，大模型 1 篇，强化学习 1 篇，食品 + AI 1 篇，AI + 天文 1 篇，主流文章 2 篇。候选来自 arXiv 官方列表标为 2026-12-10 的公开批次。卡片所列日期为 v1 的 UTC 提交日，例如 SeaMem 于 10 月 25 日提交。</p></div>
 
     <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
       <div class="section-banner">
@@ -738,6 +739,68 @@
   </article>
     </section>
 
+    <section class="issue-section" id="ai-astronomy" aria-labelledby="ai-astronomy-title">
+      <div class="section-banner">
+        <h2 id="ai-astronomy-title"><span class="section-icon" aria-hidden="true">✷</span>AI + 天文</h2>
+        <div class="section-art art-motion" data-character="ai-astronomy" aria-hidden="true">
+      <img src="../assets/previews/topics/ai-astronomy-360-11eb358222a1.webp" srcset="../assets/previews/topics/ai-astronomy-360-11eb358222a1.webp 360w, ../assets/previews/topics/ai-astronomy-720-11eb358222a1.webp 720w, ../assets/previews/topics/ai-astronomy-960-11eb358222a1.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper">
+    <h3>用 Transformer 识别广视场图像中的恒星并初始化天体测量解</h3>
+    <p class="paper-title-en" lang="en">A Transformer for Wide-Field Star Identification and Astrometric Initialization</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Zhenye Li<sup>[1,2]</sup></span> · <span class="credit-item">Cunshi Wang<sup>[1,2]</sup></span> · <span class="credit-item">Tongyu Liu<sup>[2]</sup></span> · <span class="credit-item">Jifeng Liu<sup>[1,3]</sup></span> · <span class="credit-item">Song Wang<sup>[2,4]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 中国科学院大学天文与空间科学学院</span> · <span class="credit-item"><sup>[2]</sup> 中国科学院国家天文台</span> · <span class="credit-item"><sup>[3]</sup> 中国科学院国家天文台新基石科学实验室</span> · <span class="credit-item"><sup>[4]</sup> 北京师范大学天文与天体物理前沿科学研究所</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.14579v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">给定一张指向未知的星空照片，模型根据星点的位置和亮度次序预测它们在星表中的编号，再由几何拟合求出图像坐标与天球坐标的对应关系。在成功解算的流星监测图像上，作者测得中位耗时缩短约 70%。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Given a wide-field exposure with unknown pointing, the model uses star positions ordered by brightness to predict catalog identifiers. A geometric fit then maps image coordinates to sky coordinates. For successfully solved meteor-monitoring images, the authors report about 70% lower median runtime.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Astrometric Initialization requires reliable associations between detected stars and catalog sources, which is challenging for wide-angle images with unknown camera characteristics and pointing. In this work, we develop a fast learned front-end for World Coordinate System (WCS) initialization that directly predicts catalog identifiers from detected star coordinates across broad field-of-view (FOV) and distortion ranges. Two models are trained covering $30^\circ$--$100^\circ$ and $10^\circ$--$35^\circ$ respectively, and are evaluated using controlled simulations, real astronomical images, and a downstream WCS pipeline benchmarked against Astrometry.net. For successful solutions on meteor-monitoring and TESS data, our WCS pipeline reduces median runtime by about $70\%$ and $52\%$, and median pixel residuals by $39\%$ and $28\%$, respectively, compared with Astrometry.net with the same configuration. On simulated samples covering over 1,700 lens configurations, the two models achieve per-position classification accuracies of $95\%$ and $96\%$, showing their generalizability across a range of common photographic lenses. Ablation tests show that brightness ordering affects star identification most strongly, whereas other components have smaller effects. Our method provides a fast, effective way to initialize the WCS for wide-field astronomical imaging.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.14579v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">天体测量初始化需要在检测到的恒星与星表中的源之间建立可靠的对应关系。对于相机特性和指向未知的广角图像，这是一项挑战。我们开发了一个用于世界坐标系统（WCS）初始化的快速学习式前端，可在较广的视场角和畸变范围内，直接根据检测到的恒星坐标预测星表编号。我们训练了两个模型，分别覆盖 30°–100° 和 10°–35° 的视场角，并通过受控模拟、真实天文图像以及以 Astrometry.net 为基准的下游 WCS 流程进行评估。在流星监测数据和 TESS 数据上，对于成功得到解的样本，与配置相同的 Astrometry.net 相比，我们的 WCS 流程使中位运行时间分别减少约 70% 和 52%，中位像素残差分别降低 39% 和 28%。在涵盖超过 1,700 种镜头配置的模拟样本上，两个模型按输入位置统计的分类准确率分别为 95% 和 96%，表明它们可泛化到多种常见摄影镜头。消融测试表明，恒星按亮度排序对识别的影响最大，其他组件的影响较小。我们的方法为广视场天文成像的 WCS 初始化提供了一条快速、有效的途径。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14579v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：将按亮度排列的星点映射到星表编号，再将匹配结果用于 WCS 拟合。">
+        <img src="../assets/previews/figures/2612.14579v1/fig-1-560-b60dbbcf9a78.webp" alt="将按亮度排列的星点映射到星表编号，再将匹配结果用于 WCS 拟合。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 将按亮度排列的星点映射到星表编号，再将匹配结果用于 WCS 拟合。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14579v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：流星监测和 TESS 图像中，逐图统计星点分类准确率所得的分布。">
+        <img src="../assets/previews/figures/2612.14579v1/fig-2-560-3158b259ab0a.webp" alt="流星监测和 TESS 图像中，逐图统计星点分类准确率所得的分布。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 流星监测和 TESS 图像中，逐图统计星点分类准确率所得的分布。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14579v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：流星监测数据上两种流程的解算耗时、像素残差与星点匹配成功率。">
+        <img src="../assets/previews/figures/2612.14579v1/fig-3-560-b26ed835d1af.webp" alt="流星监测数据上两种流程的解算耗时、像素残差与星点匹配成功率。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 流星监测数据上两种流程的解算耗时、像素残差与星点匹配成功率。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>按亮度给检测到的星点排序，Transformer 为每个输入位置预测星表编号或伪星标签。筛除重复匹配后，用星表坐标拟合天球坐标系。</dd></div>
+      <div><dt>改进点</dt><dd>读图 3 可以分别比较解算时间、像素残差和星点匹配成功率。模型给出的对应点可以直接送入传统天体测量拟合，使学习方法的收益能在最终定位结果上检验。</dd></div>
+      <div><dt>局限</dt><dd>耗时降幅只统计成功解算的样本，表 2 另列了返回解的图像数。两个模型的训练视场分别为 10°–35° 和 30°–100°，更窄视场需要另行验证。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.14579v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.14579v1#page=4">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.14579v1#page=5">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.14579v1#page=6">Fig. 3 原页</a></p>
+  </article>
+    </section>
+
     <section class="issue-section" id="highlights" aria-labelledby="highlights-title">
       <div class="section-banner">
         <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
@@ -879,7 +942,7 @@
         <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
 
       </div>
-      <p><a href="https://info.arxiv.org/help/availability.html">arXiv 公告日程</a> · <a href="https://arxiv.org/list/cs.CV/2026-12?show=2000">cs.CV 12 月分类归档</a> · <a href="https://arxiv.org/list/eess.IV/2026-12?show=2000">eess.IV 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.AI/2026-12?show=2000">cs.AI 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.LG/2026-12?show=2000">cs.LG 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.RO/2026-12?show=2000">cs.RO 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.CL/2026-12?show=2000">cs.CL 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.IR/2026-12?show=2000">cs.IR 12 月分类归档</a></p>
+      <p><a href="https://info.arxiv.org/help/availability.html">arXiv 公告日程</a> · <a href="https://arxiv.org/list/cs.CV/2026-12?show=2000">cs.CV 12 月分类归档</a> · <a href="https://arxiv.org/list/eess.IV/2026-12?show=2000">eess.IV 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.AI/2026-12?show=2000">cs.AI 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.LG/2026-12?show=2000">cs.LG 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.RO/2026-12?show=2000">cs.RO 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.CL/2026-12?show=2000">cs.CL 12 月分类归档</a> · <a href="https://arxiv.org/list/cs.IR/2026-12?show=2000">cs.IR 12 月分类归档</a> · <a href="https://arxiv.org/list/astro-ph/2026-12?show=2000">astro-ph 12 月分类归档</a></p>
 
     </section>
         <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-10.html">← 上一期 2026-12-10</a></nav>
@@ -890,7 +953,7 @@
     <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
   </footer>
   <script src="../applause.js?v=3c4f3ecb93db" defer></script>
-  <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=902315405aed" defer></script>
+  <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=6c51c5b6065f" defer></script>
   <dialog class="figure-modal" aria-label="论文原图">
     <form method="dialog"><button value="close" aria-label="关闭原图" autofocus>×</button></form>
     <figure><img alt=""><figcaption></figcaption></figure>

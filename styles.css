@@ -184,6 +184,7 @@ p, dd, h3 { overflow-wrap: anywhere; }
 #large-models .section-banner { --band: #eae6fa; }
 #reinforcement-learning .section-banner { --band: #e4efdf; }
 #food-ai .section-banner { --band: #fcebe2; }
+#ai-astronomy .section-banner { --band: #e0e9f8; }
 #highlights .section-banner { --band: #fae8f1; }
 #classics .section-banner { --band: #faf0da; }
 .issue-section > p { color: var(--muted); }
