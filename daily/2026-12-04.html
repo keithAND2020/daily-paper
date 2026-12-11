@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-04 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=07567ebd54de">
+  <script>try{const p=localStorage.getItem('arxiv-day:theme');document.documentElement.dataset.theme=(p==='dark'||p==='light')?p:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <link rel="stylesheet" href="../styles.css?v=9832f2436718">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -16,6 +17,7 @@
       <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
       <div class="masthead-actions">
         <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
+        <details class="reader-settings" hidden><summary aria-label="阅读设置">设置</summary><div class="settings-panel"><label>阅读外观<select class="theme-choice"><option value="system">跟随系统</option><option value="light">日间</option><option value="dark">夜间</option></select></label><button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button></div></details>
         <div class="like-widget">
           <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
             <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
@@ -69,23 +71,17 @@
       </a>
       <figcaption><span class="fig-number">Fig. 1</span> RTX 4080 上的性能与效率比较。</figcaption>
     </figure></div>
+
     <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Phan Nguyen Phu<sup>[1]</sup></span> · <span class="credit-item">Minh Tran Quang<sup>[1]</sup></span> · <span class="credit-item">Sang Nguyen Quang<sup>[2]</sup></span> · <span class="credit-item">Dang Bui Dinh<sup>[3]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> Hanoi–Amsterdam High School for the Gifted</span> · <span class="credit-item"><sup>[2]</sup> National Yang Ming Chiao Tung University</span> · <span class="credit-item"><sup>[3]</sup> VNU University of Engineering and Technology</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.04969v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">模型用高分辨率 RGB 引导低分辨率热像重建，同时优化作物缺水分级。作者在多物种温室数据上报告 F1 为 84.03%，并在 Jetson Nano 4GB 上测试部署效率。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">AgriTATSR uses high-resolution RGB guidance for thermal super-resolution and drought classification. The authors report 84.03% F1 in a multi-species greenhouse dataset and evaluate deployment on a 4 GB Jetson Nano.</p></section>
     </div>
-    <details class="full-abstract">
-    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
-    <div class="abstract-grid full-abstract-grid">
-      <section class="paper-abstract">
-        <h4>英文原文</h4>
-        <p lang="en">Reliable crop water stress assessment requires physiologically meaningful thermal imagery, yet low-cost UAV-mounted sensors often produce low-resolution thermal observations that limit accurate Crop Water Stress Index (CWSI) estimation. To address this issue, we propose AgriTATSR, an RGB-guided task-aware thermal image super-resolution framework for agricultural water stress monitoring. AgriTATSR consists of an Attentive Structural Guidance Stream (ASGS), which extracts hierarchical high-frequency structural priors from high-resolution RGB images, and a Selective Physiological Gating Stream (SPGS), which progressively integrates these priors through Efficient Spatial Processing Groups (ESPGs). By combining multi-scale feature extraction, spatial gating, and efficient channel attention, ESPG selectively enhances physiologically meaningful thermal structures while preserving computational efficiency. Under multi-objective supervision, AgriTATSR jointly optimizes reconstruction fidelity and downstream CWSI-based drought classification performance. Experiments on a multi-species greenhouse dataset show that the proposed method achieves an F1-score of 84.03%, while maintaining competitive reconstruction quality and edge-deployment efficiency on an NVIDIA Jetson Nano 4GB.</p>
-        <a class="abstract-source" href="https://arxiv.org/abs/2612.04969v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a>
-      </section>
-      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">可靠的作物水分胁迫评估需要保留生理意义的热图像，但低成本机载传感器通常只能得到低分辨率热观测，限制了作物水分胁迫指数 CWSI 的估计精度。作者提出 AgriTATSR，一种面向农业缺水监测、以 RGB 引导的任务感知热图超分框架。注意力结构引导分支 ASGS 从高分辨率 RGB 影像中提取分层高频结构先验。选择性生理门控分支 SPGS 通过高效空间处理组 ESPG 渐进整合这些先验。ESPG 结合多尺度特征提取、空间门控和高效通道注意力，选择性增强具有生理意义的热结构，同时维持计算效率。在多目标监督下，模型共同优化重建保真度和下游基于 CWSI 的干旱分类表现。多物种温室数据集上的实验得到 84.03% 的 F1 分数，同时维持了有竞争力的重建质量和在 NVIDIA Jetson Nano 4GB 上的边缘部署效率。</p></section>
-    </div>
-  </details>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Reliable crop water stress assessment requires physiologically meaningful thermal imagery, yet low-cost UAV-mounted sensors often produce low-resolution thermal observations that limit accurate Crop Water Stress Index (CWSI) estimation. To address this issue, we propose AgriTATSR, an RGB-guided task-aware thermal image super-resolution framework for agricultural water stress monitoring. AgriTATSR consists of an Attentive Structural Guidance Stream (ASGS), which extracts hierarchical high-frequency structural priors from high-resolution RGB images, and a Selective Physiological Gating Stream (SPGS), which progressively integrates these priors through Efficient Spatial Processing Groups (ESPGs). By combining multi-scale feature extraction, spatial gating, and efficient channel attention, ESPG selectively enhances physiologically meaningful thermal structures while preserving computational efficiency. Under multi-objective supervision, AgriTATSR jointly optimizes reconstruction fidelity and downstream CWSI-based drought classification performance. Experiments on a multi-species greenhouse dataset show that the proposed method achieves an F1-score of 84.03%, while maintaining competitive reconstruction quality and edge-deployment efficiency on an NVIDIA Jetson Nano 4GB.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">可靠的作物水分胁迫评估需要保留生理意义的热图像，但低成本机载传感器通常只能得到低分辨率热观测，限制了作物水分胁迫指数 CWSI 的估计精度。作者提出 AgriTATSR，一种面向农业缺水监测、以 RGB 引导的任务感知热图超分框架。注意力结构引导分支 ASGS 从高分辨率 RGB 影像中提取分层高频结构先验。选择性生理门控分支 SPGS 通过高效空间处理组 ESPG 渐进整合这些先验。ESPG 结合多尺度特征提取、空间门控和高效通道注意力，选择性增强具有生理意义的热结构，同时维持计算效率。在多目标监督下，模型共同优化重建保真度和下游基于 CWSI 的干旱分类表现。多物种温室数据集上的实验得到 84.03% 的 F1 分数，同时维持了有竞争力的重建质量和在 NVIDIA Jetson Nano 4GB 上的边缘部署效率。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.04969v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a></details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.04969v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：RGB 结构引导和热像门控分支的架构。">
@@ -134,23 +130,17 @@
       </a>
       <figcaption><span class="fig-number">Fig. 1</span> 末层预测与多阶段预测的差别及相应增益。</figcaption>
     </figure></div>
+
     <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Shuchen Du<sup>[1]</sup></span> · <span class="credit-item">Vlad Hosu<sup>[2]</sup></span> · <span class="credit-item">Jiacheng Li<sup>[1]</sup></span> · <span class="credit-item">Beril Besbinar<sup>[2]</sup></span> · <span class="credit-item">Feiran Li<sup>[1]</sup></span> · <span class="credit-item">Daisuke Iso<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> Sony Group Corporation</span> · <span class="credit-item"><sup>[2]</sup> Sony Europe B.V.</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.05262v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">HieraJEPA 从被遮挡的目标域图像预测四层教师特征。保持检测监督相同时，多层预测比只预测末层高 0.5–1.2 个 mAP 点。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">HieraJEPA predicts teacher features at four stages from masked target-domain views. With matched detection supervision, it improves mAP by 0.5–1.2 points over prediction at the final stage alone.</p></section>
     </div>
-    <details class="full-abstract">
-    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
-    <div class="abstract-grid full-abstract-grid">
-      <section class="paper-abstract">
-        <h4>英文原文</h4>
-        <p lang="en">Domain-adaptive object detection (DAOD) transfers knowledge from labeled source images to an unlabeled target domain. Pseudo-labels and masked task consistency constrain a detector&#39;s outputs without explicitly requiring it to predict latent features throughout its feature hierarchy. To complement these constraints, we introduce HieraJEPA, a hierarchical masked latent prediction approach for DAOD. Separate predictors estimate unmasked exponential moving average (EMA) teacher representations from masked target views at four backbone stages with different spatial resolutions. We then complement fixed-labeler supervision with a teacher-guided sparse detection consistency term, jointly supervising context representations at object and feature levels. Across three benchmarks covering six adaptation settings, HieraJEPA achieves a mean average precision (mAP) of 59.8% on Cityscapes to Foggy Cityscapes and 52.4% on BDD100K Day to Night, and matches or exceeds the strongest compared result in five settings, including three of the four ACDC conditions. Ablations with and without sparse consistency show gains from JEPA. Under matched detection supervision, hierarchical prediction achieves 0.5 to 1.2 points higher mAP than final-stage prediction across all settings.</p>
-        <a class="abstract-source" href="https://arxiv.org/abs/2612.05262v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a>
-      </section>
-      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">域自适应目标检测将有标签源域图像的知识迁移到无标签目标域。伪标签和掩码任务一致性约束检测器输出，却未显式要求检测器在完整的特征层级中预测隐表示。作者提出 HieraJEPA，用分层掩码隐预测补充这两种约束。相互独立的预测器根据遮挡后的目标域视图，估计指数移动平均教师在未遮挡视图上的表示，覆盖主干四个空间分辨率不同的阶段。在固定标注器监督之外，还加入教师引导的稀疏检测一致性项，在物体和特征层面共同监督上下文表征。三个基准的六种适配设置中，Cityscapes 到 Foggy Cityscapes 的 mAP 为 59.8%，BDD100K 白天到夜间为 52.4%。六种设置中有五种达到或超过所比方法的最高结果，其中包含四种 ACDC 条件中的三种。在有无稀疏一致性时进行的消融实验均显示 JEPA 带来收益。在检测监督相同的条件下，分层预测比仅预测末层在各设置下高 0.5–1.2 个 mAP 点。</p></section>
-    </div>
-  </details>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Domain-adaptive object detection (DAOD) transfers knowledge from labeled source images to an unlabeled target domain. Pseudo-labels and masked task consistency constrain a detector&#39;s outputs without explicitly requiring it to predict latent features throughout its feature hierarchy. To complement these constraints, we introduce HieraJEPA, a hierarchical masked latent prediction approach for DAOD. Separate predictors estimate unmasked exponential moving average (EMA) teacher representations from masked target views at four backbone stages with different spatial resolutions. We then complement fixed-labeler supervision with a teacher-guided sparse detection consistency term, jointly supervising context representations at object and feature levels. Across three benchmarks covering six adaptation settings, HieraJEPA achieves a mean average precision (mAP) of 59.8% on Cityscapes to Foggy Cityscapes and 52.4% on BDD100K Day to Night, and matches or exceeds the strongest compared result in five settings, including three of the four ACDC conditions. Ablations with and without sparse consistency show gains from JEPA. Under matched detection supervision, hierarchical prediction achieves 0.5 to 1.2 points higher mAP than final-stage prediction across all settings.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">域自适应目标检测将有标签源域图像的知识迁移到无标签目标域。伪标签和掩码任务一致性约束检测器输出，却未显式要求检测器在完整的特征层级中预测隐表示。作者提出 HieraJEPA，用分层掩码隐预测补充这两种约束。相互独立的预测器根据遮挡后的目标域视图，估计指数移动平均教师在未遮挡视图上的表示，覆盖主干四个空间分辨率不同的阶段。在固定标注器监督之外，还加入教师引导的稀疏检测一致性项，在物体和特征层面共同监督上下文表征。三个基准的六种适配设置中，Cityscapes 到 Foggy Cityscapes 的 mAP 为 59.8%，BDD100K 白天到夜间为 52.4%。六种设置中有五种达到或超过所比方法的最高结果，其中包含四种 ACDC 条件中的三种。在有无稀疏一致性时进行的消融实验均显示 JEPA 带来收益。在检测监督相同的条件下，分层预测比仅预测末层在各设置下高 0.5–1.2 个 mAP 点。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.05262v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a></details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2612.05262v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：源域预训练和目标域适配流程。">
@@ -246,8 +236,8 @@
     </div><p class="save-notice" role="status"></p><nav class="end-tools"><a href="../library.html?saved=1">我的待读</a><a href="../library.html">跨期检索</a></nav><script src="../library.js?v=b5a0721915f8" defer></script><script src="../reading.js?v=8ed7a2238955" defer></script></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
-    <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
   </footer>
+  <script src="../reader-ui.js?v=b72221a9824f" defer></script>
   <script src="../applause.js?v=3c4f3ecb93db" defer></script>
   <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=6c51c5b6065f" defer></script>
   <dialog class="figure-modal" aria-label="论文原图">

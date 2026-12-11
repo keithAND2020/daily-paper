@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-01 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=07567ebd54de">
+  <script>try{const p=localStorage.getItem('arxiv-day:theme');document.documentElement.dataset.theme=(p==='dark'||p==='light')?p:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <link rel="stylesheet" href="../styles.css?v=9832f2436718">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -16,6 +17,7 @@
       <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
       <div class="masthead-actions">
         <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
+        <details class="reader-settings" hidden><summary aria-label="阅读设置">设置</summary><div class="settings-panel"><label>阅读外观<select class="theme-choice"><option value="system">跟随系统</option><option value="light">日间</option><option value="dark">夜间</option></select></label><button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button></div></details>
         <div class="like-widget">
           <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
             <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
@@ -69,23 +71,17 @@
       </a>
       <figcaption><span class="fig-number">Fig. 1</span> 广角锚点与多张长焦参考图的采集和重建流程。</figcaption>
     </figure></div>
+
     <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Alexander Yakovenko</span> · <span class="credit-item">Aleksei Denisov</span> · <span class="credit-item">Iaroslav Koshelev</span> · <span class="credit-item">Violetta Firyaridi</span> · <span class="credit-item">Aleksei Leonov</span> · <span class="credit-item">Xueyi Zou</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">Huawei Noah’s Ark Lab（深圳）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2611.41664v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">手机先拍一张广角锚点图，再用长焦扫描同一场景。系统从重叠区域转移实拍细节，在缺少可靠参考的位置用广角图引导生成修复。演示最多使用 36 张长焦图。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">A wide-angle anchor guides the reconstruction while up to 36 telephoto views supply fine detail. Generative restoration fills regions that lack a reliable reference.</p></section>
     </div>
-    <details class="full-abstract">
-    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
-    <div class="abstract-grid full-abstract-grid">
-      <section class="paper-abstract">
-        <h4>英文原文</h4>
-        <p lang="en">Modern smartphones increasingly target very high-resolution imaging through advances in both optics and computational photography. Telephoto cameras provide access to finer spatial detail, but only cover a restricted field of view. One way to extend this detail across a larger scene is to capture multiple telephoto views and stitch them together; however, stitching lacks a global reference for preserving consistent geometry and appearance. Conventional dual-camera reference-based super-resolution (RefSR) instead uses a wide-angle image as the reconstruction target and transfers high-resolution details from a telephoto image, but enhancement remains limited to their fixed overlap. We generalize this setting to multi-reference super-resolution, where a wide-angle anchor is enhanced using multiple telephoto observations covering its full field-of-view. We develop a guided smartphone capture and processing pipeline for these sequentially captured, unsynchronized references, which may differ due to perspective, parallax, exposure, and occlusions. The pipeline retrieves local telephoto references, transfers their details using a RefSR transformer, and applies generative restoration conditioned on the wide-angle anchor where reliable reference information is unavailable. We demonstrate the system with scans containing up to 36 telephoto images and produce full-frame outputs at resolutions up to $15\mathrm{K}\times20\mathrm{K}$. Project page: https://dual-camera-multi-ref-sr.github.io/</p>
-        <a class="abstract-source" href="https://arxiv.org/abs/2611.41664v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a>
-      </section>
-      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">随着光学和计算摄影的发展，现代手机正朝着更高成像分辨率发展。长焦相机能获取更细的空间细节，但视场有限。一种扩大细节覆盖范围的办法是拍摄多个长焦视图并拼接，然而拼接缺少维持几何与外观一致的全局参照。传统双摄参考超分辨率以广角图像为重建目标，从一张长焦图像中转移高分辨率细节，增强仅限于两者固定的重叠区域。本文将该设定推广到多参考超分辨率，用覆盖整个广角视场的多张长焦观测来增强广角锚点图。作者为这些先后拍摄、未同步的参考图开发了手机引导采集和处理流程，处理视角、视差、曝光及遮挡差异。流程检索局部长焦参考图，用参考超分 Transformer 转移细节，在缺少可靠参考信息处用广角锚点作为条件进行生成式修复。演示中的扫描序列最多包含 36 张长焦图像，可输出最高 15K × 20K 的完整图像。项目页见 https://dual-camera-multi-ref-sr.github.io/ 。</p></section>
-    </div>
-  </details>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Modern smartphones increasingly target very high-resolution imaging through advances in both optics and computational photography. Telephoto cameras provide access to finer spatial detail, but only cover a restricted field of view. One way to extend this detail across a larger scene is to capture multiple telephoto views and stitch them together; however, stitching lacks a global reference for preserving consistent geometry and appearance. Conventional dual-camera reference-based super-resolution (RefSR) instead uses a wide-angle image as the reconstruction target and transfers high-resolution details from a telephoto image, but enhancement remains limited to their fixed overlap. We generalize this setting to multi-reference super-resolution, where a wide-angle anchor is enhanced using multiple telephoto observations covering its full field-of-view. We develop a guided smartphone capture and processing pipeline for these sequentially captured, unsynchronized references, which may differ due to perspective, parallax, exposure, and occlusions. The pipeline retrieves local telephoto references, transfers their details using a RefSR transformer, and applies generative restoration conditioned on the wide-angle anchor where reliable reference information is unavailable. We demonstrate the system with scans containing up to 36 telephoto images and produce full-frame outputs at resolutions up to $15\mathrm{K}\times20\mathrm{K}$. Project page: https://dual-camera-multi-ref-sr.github.io/</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">随着光学和计算摄影的发展，现代手机正朝着更高成像分辨率发展。长焦相机能获取更细的空间细节，但视场有限。一种扩大细节覆盖范围的办法是拍摄多个长焦视图并拼接，然而拼接缺少维持几何与外观一致的全局参照。传统双摄参考超分辨率以广角图像为重建目标，从一张长焦图像中转移高分辨率细节，增强仅限于两者固定的重叠区域。本文将该设定推广到多参考超分辨率，用覆盖整个广角视场的多张长焦观测来增强广角锚点图。作者为这些先后拍摄、未同步的参考图开发了手机引导采集和处理流程，处理视角、视差、曝光及遮挡差异。流程检索局部长焦参考图，用参考超分 Transformer 转移细节，在缺少可靠参考信息处用广角锚点作为条件进行生成式修复。演示中的扫描序列最多包含 36 张长焦图像，可输出最高 15K × 20K 的完整图像。项目页见 https://dual-camera-multi-ref-sr.github.io/ 。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2611.41664v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a></details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2611.41664v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：三种获得高分辨率全幅图像的方式。">
@@ -134,23 +130,17 @@
       </a>
       <figcaption><span class="fig-number">Fig. 1</span> 三模态的信息流、门控和提示注入位置。</figcaption>
     </figure></div>
+
     <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Mingzhe Liu<sup>[1,7]</sup></span> · <span class="credit-item">Junkai Ding<sup>[1]</sup></span> · <span class="credit-item">Zhihao Chen<sup>[2]</sup></span> · <span class="credit-item">Yihan Ba<sup>[1]</sup></span> · <span class="credit-item">Yuk-Kit Hou<sup>[3,7]</sup></span> · <span class="credit-item">Junhan Sun<sup>[4,7]</sup></span> · <span class="credit-item">Weiyang Huang<sup>[5]</sup></span> · <span class="credit-item">Hang Guo<sup>[6]</sup></span> · <span class="credit-item">Tao Dai<sup>[1,6]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 深圳大学</span> · <span class="credit-item"><sup>[2]</sup> 吉林大学</span> · <span class="credit-item"><sup>[3]</sup> 北京大学</span> · <span class="credit-item"><sup>[4]</sup> 浙江大学</span> · <span class="credit-item"><sup>[5]</sup> 华盛顿大学</span> · <span class="credit-item"><sup>[6]</sup> 清华大学</span> · <span class="credit-item"><sup>[7]</sup> RoboParty Lab</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2611.39786v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">HiGRTrack 保留 RGB 跟踪主干，按位置和通道选择深度、热成像提供的信息。在 RGBDT500 上，作者报告 AUC 为 0.759，距离精度 DP 为 0.804。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">HiGRTrack routes depth and thermal signals into a frozen RGB tracking backbone. It reports 0.759 AUC and 0.804 distance precision on RGBDT500.</p></section>
     </div>
-    <details class="full-abstract">
-    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
-    <div class="abstract-grid full-abstract-grid">
-      <section class="paper-abstract">
-        <h4>英文原文</h4>
-        <p lang="en">RGB-D-T tracking combines appearance, geometry, and thermal contrast, providing complementary evidence for target localization under diverse conditions. However, the three modalities play different roles, and their useful information varies across targets, regions, and frames. Direct fusion can weaken reliable RGB representations and mix redundant responses from depth and thermal inputs. We propose HiGRTrack (Hierarchical Gated Residual Tracking), a hierarchical collaboration framework that coordinates the three modalities according to their roles. First, frozen DINOv3 features enrich RGB semantics, and a residual gate controls their contribution to the tracker tokens. In parallel, a bidirectional residual interaction processes depth and thermal features, while spatial and channel routing selects their contributions. The calibrated representations are then delivered to a frozen tracking backbone through recurrent deep prompts. Experiments on RGBDT500 show that HiGRTrack achieves 0.759 AUC and 0.804 DP, and ablation results support the complete configuration.</p>
-        <a class="abstract-source" href="https://arxiv.org/abs/2611.39786v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a>
-      </section>
-      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">RGB-D-T 跟踪将外观、几何和热对比相结合，为不同条件下的目标定位提供互补证据。三种模态承担的作用不同，其有效信息会随目标、区域和帧而变化。直接融合可能削弱可靠的 RGB 表征，并把深度与热输入的冗余响应混在一起。作者提出分层门控残差跟踪框架 HiGRTrack，按模态的作用协调三者。首先用冻结的 DINOv3 特征丰富 RGB 语义，并通过残差门控控制这些特征对跟踪 token 的贡献。同时以双向残差交互处理深度和热特征，通过空间与通道路由选择它们的贡献。校准后的表征通过循环深层提示传入冻结的跟踪主干。在 RGBDT500 上，HiGRTrack 的 AUC 达到 0.759，DP 达到 0.804，消融结果支持采用完整配置。</p></section>
-    </div>
-  </details>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">RGB-D-T tracking combines appearance, geometry, and thermal contrast, providing complementary evidence for target localization under diverse conditions. However, the three modalities play different roles, and their useful information varies across targets, regions, and frames. Direct fusion can weaken reliable RGB representations and mix redundant responses from depth and thermal inputs. We propose HiGRTrack (Hierarchical Gated Residual Tracking), a hierarchical collaboration framework that coordinates the three modalities according to their roles. First, frozen DINOv3 features enrich RGB semantics, and a residual gate controls their contribution to the tracker tokens. In parallel, a bidirectional residual interaction processes depth and thermal features, while spatial and channel routing selects their contributions. The calibrated representations are then delivered to a frozen tracking backbone through recurrent deep prompts. Experiments on RGBDT500 show that HiGRTrack achieves 0.759 AUC and 0.804 DP, and ablation results support the complete configuration.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">RGB-D-T 跟踪将外观、几何和热对比相结合，为不同条件下的目标定位提供互补证据。三种模态承担的作用不同，其有效信息会随目标、区域和帧而变化。直接融合可能削弱可靠的 RGB 表征，并把深度与热输入的冗余响应混在一起。作者提出分层门控残差跟踪框架 HiGRTrack，按模态的作用协调三者。首先用冻结的 DINOv3 特征丰富 RGB 语义，并通过残差门控控制这些特征对跟踪 token 的贡献。同时以双向残差交互处理深度和热特征，通过空间与通道路由选择它们的贡献。校准后的表征通过循环深层提示传入冻结的跟踪主干。在 RGBDT500 上，HiGRTrack 的 AUC 达到 0.759，DP 达到 0.804，消融结果支持采用完整配置。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2611.39786v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a></details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2611.39786v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：RGBDT500 上的成功率曲线与精度曲线。">
@@ -238,8 +228,8 @@
     </div><p class="save-notice" role="status"></p><nav class="end-tools"><a href="../library.html?saved=1">我的待读</a><a href="../library.html">跨期检索</a></nav><script src="../library.js?v=b5a0721915f8" defer></script><script src="../reading.js?v=8ed7a2238955" defer></script></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
-    <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
   </footer>
+  <script src="../reader-ui.js?v=b72221a9824f" defer></script>
   <script src="../applause.js?v=3c4f3ecb93db" defer></script>
   <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=6c51c5b6065f" defer></script>
   <dialog class="figure-modal" aria-label="论文原图">

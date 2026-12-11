@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-06 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=07567ebd54de">
+  <script>try{const p=localStorage.getItem('arxiv-day:theme');document.documentElement.dataset.theme=(p==='dark'||p==='light')?p:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <link rel="stylesheet" href="../styles.css?v=9832f2436718">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -16,6 +17,7 @@
       <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
       <div class="masthead-actions">
         <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
+        <details class="reader-settings" hidden><summary aria-label="阅读设置">设置</summary><div class="settings-panel"><label>阅读外观<select class="theme-choice"><option value="system">跟随系统</option><option value="light">日间</option><option value="dark">夜间</option></select></label><button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button></div></details>
         <div class="like-widget">
           <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
             <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
@@ -124,23 +126,17 @@
       </a>
       <figcaption><span class="fig-number">Fig. 1</span> SORT 与多种跟踪器的精度和速度比较。</figcaption>
     </figure></div>
+
     <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Alex Bewley<sup>[1]</sup></span> · <span class="credit-item">Zongyuan Ge<sup>[1]</sup></span> · <span class="credit-item">Lionel Ott<sup>[2]</sup></span> · <span class="credit-item">Fabio Ramos<sup>[2]</sup></span> · <span class="credit-item">Ben Upcroft<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 昆士兰科技大学</span> · <span class="credit-item"><sup>[2]</sup> 悉尼大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/1602.00763v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">SORT 用卡尔曼滤波预测目标位置，以匈牙利算法关联观测。作者报告跟踪器更新频率 260 Hz，更换检测器可使跟踪表现提高最多 18.9%。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">SORT pairs Kalman filtering with Hungarian assignment. The authors report a 260 Hz tracker update rate and up to an 18.9% improvement in tracking performance when changing the detector.</p></section>
     </div>
-    <details class="full-abstract">
-    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
-    <div class="abstract-grid full-abstract-grid">
-      <section class="paper-abstract">
-        <h4>英文原文</h4>
-        <p lang="en">This paper explores a pragmatic approach to multiple object tracking where the main focus is to associate objects efficiently for online and realtime applications. To this end, detection quality is identified as a key factor influencing tracking performance, where changing the detector can improve tracking by up to 18.9%. Despite only using a rudimentary combination of familiar techniques such as the Kalman Filter and Hungarian algorithm for the tracking components, this approach achieves an accuracy comparable to state-of-the-art online trackers. Furthermore, due to the simplicity of our tracking method, the tracker updates at a rate of 260 Hz which is over 20x faster than other state-of-the-art trackers.</p>
-        <a class="abstract-source" href="https://arxiv.org/abs/1602.00763v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a>
-      </section>
-      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">本文研究一种务实的多目标跟踪方法，重点是为在线实时应用高效关联目标。作者将检测质量识别为影响跟踪表现的关键因素，更换检测器可带来最高 18.9% 的改善。尽管跟踪部分仅组合了卡尔曼滤波和匈牙利算法等基础技术，该方法仍能取得与当时先进在线跟踪器相当的精度。由于方法简洁，跟踪器更新频率达到 260 Hz，比其他先进跟踪器快 20 倍以上。</p></section>
-    </div>
-  </details>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">This paper explores a pragmatic approach to multiple object tracking where the main focus is to associate objects efficiently for online and realtime applications. To this end, detection quality is identified as a key factor influencing tracking performance, where changing the detector can improve tracking by up to 18.9%. Despite only using a rudimentary combination of familiar techniques such as the Kalman Filter and Hungarian algorithm for the tracking components, this approach achieves an accuracy comparable to state-of-the-art online trackers. Furthermore, due to the simplicity of our tracking method, the tracker updates at a rate of 260 Hz which is over 20x faster than other state-of-the-art trackers.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">本文研究一种务实的多目标跟踪方法，重点是为在线实时应用高效关联目标。作者将检测质量识别为影响跟踪表现的关键因素，更换检测器可带来最高 18.9% 的改善。尽管跟踪部分仅组合了卡尔曼滤波和匈牙利算法等基础技术，该方法仍能取得与当时先进在线跟踪器相当的精度。由于方法简洁，跟踪器更新频率达到 260 Hz，比其他先进跟踪器快 20 倍以上。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/1602.00763v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a></details>
 
     <p class="figure-note">本文正文的编号插图止于 Fig. 1。</p>
     <dl class="paper-analysis">
@@ -175,23 +171,17 @@
       </a>
       <figcaption><span class="fig-number">Fig. 1</span> 特征提取、相关体和循环更新模块。</figcaption>
     </figure></div>
+
     <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
     <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Zachary Teed</span> · <span class="credit-item">Jia Deng</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">普林斯顿大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2003.12039v1#page=1">论文首页</a></p></div>
     <div class="abstract-grid">
       <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">RAFT 构建多尺度四维相关体，并用循环模块反复更新每个像素的位移场。论文获得 ECCV 2020 Best Paper。</p></section>
       <section class="paper-abstract"><h4>英文简读</h4><p lang="en">RAFT builds multi-scale 4D all-pairs correlations and recurrently updates a per-pixel flow field. It received an ECCV 2020 Best Paper Award.</p></section>
     </div>
-    <details class="full-abstract">
-    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
-    <div class="abstract-grid full-abstract-grid">
-      <section class="paper-abstract">
-        <h4>英文原文</h4>
-        <p lang="en">We introduce Recurrent All-Pairs Field Transforms (RAFT), a new deep network architecture for optical flow. RAFT extracts per-pixel features, builds multi-scale 4D correlation volumes for all pairs of pixels, and iteratively updates a flow field through a recurrent unit that performs lookups on the correlation volumes. RAFT achieves state-of-the-art performance, with strong cross-dataset generalization and high efficiency in inference time, training speed, and parameter count. Code is available \url{https://github.com/princeton-vl/RAFT}.</p>
-        <a class="abstract-source" href="https://arxiv.org/abs/2003.12039v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a>
-      </section>
-      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">作者提出用于光流估计的新网络架构 RAFT，即循环全像素对场变换。RAFT 提取逐像素特征，为所有像素对建立多尺度四维相关体，并由循环单元查询相关体，迭代更新光流场。RAFT 取得当时领先的表现，具有较强的跨数据集泛化能力，在推理时间、训练速度和参数数量方面也十分高效。代码见 https://github.com/princeton-vl/RAFT 。</p></section>
-    </div>
-  </details>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">We introduce Recurrent All-Pairs Field Transforms (RAFT), a new deep network architecture for optical flow. RAFT extracts per-pixel features, builds multi-scale 4D correlation volumes for all pairs of pixels, and iteratively updates a flow field through a recurrent unit that performs lookups on the correlation volumes. RAFT achieves state-of-the-art performance, with strong cross-dataset generalization and high efficiency in inference time, training speed, and parameter count. Code is available \url{https://github.com/princeton-vl/RAFT}.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">作者提出用于光流估计的新网络架构 RAFT，即循环全像素对场变换。RAFT 提取逐像素特征，为所有像素对建立多尺度四维相关体，并由循环单元查询相关体，迭代更新光流场。RAFT 取得当时领先的表现，具有较强的跨数据集泛化能力，在推理时间、训练速度和参数数量方面也十分高效。代码见 https://github.com/princeton-vl/RAFT 。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2003.12039v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a></details>
     <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
     <figure class="paper-figure">
       <a class="figure-preview" href="../assets/figures/2003.12039v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：四维相关体的构造及多尺度查询。">
@@ -232,8 +222,8 @@
     </div><p class="save-notice" role="status"></p><nav class="end-tools"><a href="../library.html?saved=1">我的待读</a><a href="../library.html">跨期检索</a></nav><script src="../library.js?v=b5a0721915f8" defer></script><script src="../reading.js?v=8ed7a2238955" defer></script></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
-    <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
   </footer>
+  <script src="../reader-ui.js?v=b72221a9824f" defer></script>
   <script src="../applause.js?v=3c4f3ecb93db" defer></script>
   <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=6c51c5b6065f" defer></script>
   <dialog class="figure-modal" aria-label="论文原图">

@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>arXiv 日报 · 日期归档</title>
-  <link rel="stylesheet" href="styles.css?v=07567ebd54de">
+  <script>try{const p=localStorage.getItem('arxiv-day:theme');document.documentElement.dataset.theme=(p==='dark'||p==='light')?p:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <link rel="stylesheet" href="styles.css?v=9832f2436718">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -16,6 +17,7 @@
       <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
       <div class="masthead-actions">
         <a class="quiet-link" href="#archive">日期归档 ↓</a>
+        <details class="reader-settings" hidden><summary aria-label="阅读设置">设置</summary><div class="settings-panel"><label>阅读外观<select class="theme-choice"><option value="system">跟随系统</option><option value="light">日间</option><option value="dark">夜间</option></select></label><button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button></div></details>
         <div class="like-widget">
           <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
             <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
@@ -34,7 +36,7 @@
           <span class="eyebrow">最新一期</span>
           <time datetime="2026-12-11">2026-12-11</time>
           <span class="meta">星期五 · 21 篇阅读条目</span>
-        </div><div class="cover-actions"><a class="button" href="daily/2026-12-11.html">看全部 21 篇 <span aria-hidden="true">↗</span></a><a class="quiet-link" href="#archive">按日期查找 ↓</a></div><section class="cover-picks" aria-label="本期优先读"><h2>本期优先读</h2><ul><li><a data-topic="reconstruction" href="daily/2026-12-11.html#paper-7e3bf52f41b2"><span class="topic-tag"><span aria-hidden="true">✦</span> 超分重建</span><strong>高光谱复原的两次校正</strong><small>在同一组参数下，对照空间质量和光谱角误差。</small></a></li><li><a data-topic="agents" href="daily/2026-12-11.html#paper-98d3b0525f06"><span class="topic-tag"><span aria-hidden="true">◇</span> 智能体</span><strong>SeaMem 如何找回关键记忆</strong><small>跟着同一道排期题，看分组和检索路径如何改变智能体读到的证据。</small></a></li><li><a data-topic="food-ai" href="daily/2026-12-11.html#paper-032c288fc580"><span class="topic-tag"><span aria-hidden="true">◉</span> 食品 + AI</span><strong>Uni-Nutri 看一盘菜的营养</strong><small>对照图 3，看估计热量和宏量营养素时模型分别关注哪里。</small></a></li></ul></section>
+        </div><div class="home-personal" hidden><div class="pin-links"></div><details class="pin-settings"><summary>置顶栏目</summary><div><label><input type="checkbox" value="reconstruction" data-ref="daily/2026-12-11.html#reconstruction" data-name="超分重建" data-count="3 篇">超分重建</label><label><input type="checkbox" value="detection-tracking" data-ref="daily/2026-12-11.html#detection-tracking" data-name="目标检测和追踪" data-count="4 篇">目标检测和追踪</label><label><input type="checkbox" value="agents" data-ref="daily/2026-12-11.html#agents" data-name="智能体" data-count="4 篇">智能体</label><label><input type="checkbox" value="large-models" data-ref="daily/2026-12-11.html#large-models" data-name="大模型" data-count="2 篇">大模型</label><label><input type="checkbox" value="reinforcement-learning" data-ref="daily/2026-12-11.html#reinforcement-learning" data-name="强化学习（RL）" data-count="2 篇">强化学习（RL）</label><label><input type="checkbox" value="food-ai" data-ref="daily/2026-12-11.html#food-ai" data-name="食品 + AI" data-count="1 篇">食品 + AI</label><label><input type="checkbox" value="ai-astronomy" data-ref="daily/2026-12-11.html#ai-astronomy" data-name="AI + 天文" data-count="3 篇">AI + 天文</label><label><input type="checkbox" value="highlights" data-ref="daily/2026-12-11.html#highlights" data-name="主流文章" data-count="2 篇">主流文章</label></div></details><a class="resume-link" hidden></a></div><div class="cover-actions"><a class="button" href="daily/2026-12-11.html">看全部 21 篇 <span aria-hidden="true">↗</span></a><a class="quiet-link" href="#archive">按日期查找 ↓</a></div><section class="cover-picks" aria-label="本期优先读"><h2>本期优先读</h2><ul><li><a data-topic="reconstruction" href="daily/2026-12-11.html#paper-7e3bf52f41b2"><span class="topic-tag"><span aria-hidden="true">✦</span> 超分重建</span><strong>高光谱复原的两次校正</strong><small>在同一组参数下，对照空间质量和光谱角误差。</small></a></li><li><a data-topic="agents" href="daily/2026-12-11.html#paper-98d3b0525f06"><span class="topic-tag"><span aria-hidden="true">◇</span> 智能体</span><strong>SeaMem 如何找回关键记忆</strong><small>跟着同一道排期题，看分组和检索路径如何改变智能体读到的证据。</small></a></li><li><a data-topic="food-ai" href="daily/2026-12-11.html#paper-032c288fc580"><span class="topic-tag"><span aria-hidden="true">◉</span> 食品 + AI</span><strong>Uni-Nutri 看一盘菜的营养</strong><small>对照图 3，看估计热量和宏量营养素时模型分别关注哪里。</small></a></li></ul></section>
       </div>
       <div class="hero-cover art-motion" data-character="cover" aria-hidden="true"><img src="assets/previews/cover-960-27d2c6e73673.webp" srcset="assets/previews/cover-480-27d2c6e73673.webp 480w, assets/previews/cover-960-27d2c6e73673.webp 960w, assets/previews/cover-1536-27d2c6e73673.webp 1536w" sizes="(max-width: 640px) calc(100vw - 1.5rem), (max-width: 155rem) 56vw, 86.25rem" width="1536" height="1024" fetchpriority="high" decoding="async" alt=""></div>
     </div>
@@ -156,8 +158,8 @@
     </section></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
-    <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
   </footer>
+  <script src="reader-ui.js?v=b72221a9824f" defer></script>
   <script src="applause.js?v=3c4f3ecb93db" defer></script>
   <script src="effects.js?v=1b3ebe65b2f7" data-portrait="portrait.js?v=6c51c5b6065f" defer></script>
 

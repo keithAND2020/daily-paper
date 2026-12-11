@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>本周阅读路线 · arXiv 日报</title>
-  <link rel="stylesheet" href="styles.css?v=07567ebd54de">
+  <script>try{const p=localStorage.getItem('arxiv-day:theme');document.documentElement.dataset.theme=(p==='dark'||p==='light')?p:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <link rel="stylesheet" href="styles.css?v=9832f2436718">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -16,6 +17,7 @@
       <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
       <div class="masthead-actions">
         <a class="quiet-link" href="index.html">返回首页</a>
+        <details class="reader-settings" hidden><summary aria-label="阅读设置">设置</summary><div class="settings-panel"><label>阅读外观<select class="theme-choice"><option value="system">跟随系统</option><option value="light">日间</option><option value="dark">夜间</option></select></label><button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button></div></details>
         <div class="like-widget">
           <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
             <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
@@ -28,12 +30,12 @@
   <main id="main" class="wrap"><header class="weekly-cover"><div class="weekly-copy"><p class="weekly-label">本周导读</p>
     <h1>本周阅读路线</h1><p>工作日归档 2026-12-07 — 2026-12-11</p>
     <p>已归档 5 天 · 周六汇总</p></div><img class="weekly-art" src="assets/previews/topics/agents-720-01c6047d9ae7.webp" srcset="assets/previews/topics/agents-360-01c6047d9ae7.webp 360w, assets/previews/topics/agents-720-01c6047d9ae7.webp 720w, assets/previews/topics/agents-960-01c6047d9ae7.webp 960w" sizes="(max-width: 640px) 100vw, 42vw" width="960" height="640" decoding="async" alt=""></header>
-    <div class="weekly-routes"><section><h2>智能体怎样找回记忆，并用它做对下一步？</h2><ol><li data-topic="agents"><span class="meta">2026-12-10 · 智能体</span><h3><a href="daily/2026-12-10.html#paper-ef7289f3d757">让长时程大语言模型智能体找回已压缩的上下文</a></h3><p>先看工具输出被压缩后，智能体如何沿书签找回原始记录。</p></li><li data-topic="agents"><span class="meta">2026-12-11 · 智能体</span><h3><a href="daily/2026-12-11.html#paper-98d3b0525f06">SeaMem 用结构化证据检索支持智能体的长期记忆</a></h3><p>换成没有现成书签的情形。对照 SeaMem 图 2，看不同检索路径能否找回同一道排期题的关键证据。</p></li><li data-topic="agents"><span class="meta">2026-12-11 · 智能体</span><h3><a href="daily/2026-12-11.html#paper-da123ded36c5">CATCH 用反事实轨迹评测长程智能体如何保留可用于行动的上下文</a></h3><p>最后用 CATCH 追问一步。修改历史中的一个事件后，智能体的后续动作是否也跟着改变？</p></li></ol></section><section><h2>从一张菜品照片，究竟能推断出什么？</h2><ol><li data-topic="food-ai"><span class="meta">2026-12-10 · 食品 + AI</span><h3><a href="daily/2026-12-10.html#paper-661bbad909ba">逆向烹饪：从成菜照片生成食谱（食品专题回读）</a></h3><p>先从食材和食谱回推，看哪一种食材识别错误会传到后续烹饪步骤。</p></li><li data-topic="food-ai"><span class="meta">2026-12-11 · 食品 + AI</span><h3><a href="daily/2026-12-11.html#paper-032c288fc580">Uni-Nutri 在以 RGB 为基础的任意模态组合下统一估计食物营养</a></h3><p>再把目标换成质量和营养素估计。对照 Uni-Nutri 图 3，看看同一盘菜在不同预测任务下受到关注的部位。</p></li></ol></section></div>
+    <div class="weekly-routes comic-routes"><section><h2>智能体怎样找回记忆，并用它做对下一步？</h2><ol><li data-topic="agents"><span class="frame-index" aria-hidden="true">1</span><div class="comic-frame"><h3 class="frame-question">压缩后的工具输出，怎么找回？</h3><span class="meta">2026-12-10 · 智能体</span><a class="frame-link" href="daily/2026-12-10.html#paper-ef7289f3d757">让长时程大语言模型智能体找回已压缩的上下文</a><p>先看工具输出被压缩后，智能体如何沿书签找回原始记录。</p></div></li><li data-topic="agents"><span class="frame-index" aria-hidden="true">2</span><div class="comic-frame"><h3 class="frame-question">没有书签，还能找到关键证据吗？</h3><span class="meta">2026-12-11 · 智能体</span><a class="frame-link" href="daily/2026-12-11.html#paper-98d3b0525f06">SeaMem 用结构化证据检索支持智能体的长期记忆</a><p>换成没有现成书签的情形。对照 SeaMem 图 2，看不同检索路径能否找回同一道排期题的关键证据。</p></div></li><li data-topic="agents"><span class="frame-index" aria-hidden="true">3</span><div class="comic-frame"><h3 class="frame-question">找回了证据，下一步会做对吗？</h3><span class="meta">2026-12-11 · 智能体</span><a class="frame-link" href="daily/2026-12-11.html#paper-da123ded36c5">CATCH 用反事实轨迹评测长程智能体如何保留可用于行动的上下文</a><p>最后用 CATCH 追问一步。修改历史中的一个事件后，智能体的后续动作是否也跟着改变？</p></div></li></ol></section><section><h2>从一张菜品照片，究竟能推断出什么？</h2><ol><li data-topic="food-ai"><span class="frame-index" aria-hidden="true">1</span><div class="comic-frame"><h3 class="frame-question">哪些食材影响了后续食谱？</h3><span class="meta">2026-12-10 · 食品 + AI</span><a class="frame-link" href="daily/2026-12-10.html#paper-661bbad909ba">逆向烹饪：从成菜照片生成食谱（食品专题回读）</a><p>先从食材和食谱回推，看哪一种食材识别错误会传到后续烹饪步骤。</p></div></li><li data-topic="food-ai"><span class="frame-index" aria-hidden="true">2</span><div class="comic-frame"><h3 class="frame-question">换成营养估计，模型在看哪里？</h3><span class="meta">2026-12-11 · 食品 + AI</span><a class="frame-link" href="daily/2026-12-11.html#paper-032c288fc580">Uni-Nutri 在以 RGB 为基础的任意模态组合下统一估计食物营养</a><p>再把目标换成质量和营养素估计。对照 Uni-Nutri 图 3，看看同一盘菜在不同预测任务下受到关注的部位。</p></div></li></ol></section></div>
     <nav class="week-days" aria-label="本周日报">本周日报 <a href="daily/2026-12-07.html">12-07</a><a href="daily/2026-12-08.html">12-08</a><a href="daily/2026-12-09.html">12-09</a><a href="daily/2026-12-10.html">12-10</a><a href="daily/2026-12-11.html">12-11</a></nav></main>
   <footer class="wrap footer">
     <span>arXiv 日报 · 日期按北京时间记录</span>
-    <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
   </footer>
+  <script src="reader-ui.js?v=b72221a9824f" defer></script>
   <script src="applause.js?v=3c4f3ecb93db" defer></script>
   <script src="effects.js?v=1b3ebe65b2f7" data-portrait="portrait.js?v=6c51c5b6065f" defer></script>
 
