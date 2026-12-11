@@ -181,6 +181,8 @@ p, dd, h3 { overflow-wrap: anywhere; }
 }
 .section-art[data-character="reconstruction"] { --art-position: 100% 22%; }
 #detection-tracking .section-banner { --band: #e4f2ee; }
+#large-models .section-banner { --band: #eae6fa; }
+#reinforcement-learning .section-banner { --band: #e4efdf; }
 #food-ai .section-banner { --band: #fcebe2; }
 #highlights .section-banner { --band: #fae8f1; }
 #classics .section-banner { --band: #faf0da; }

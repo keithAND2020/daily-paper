@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf5fa">
   <title>2026-12-11 · arXiv 日报</title>
-  <link rel="stylesheet" href="../styles.css?v=e5691b95ee57">
+  <link rel="stylesheet" href="../styles.css?v=681742a6a41a">
 </head>
 <body>
   <canvas class="particle-background" aria-hidden="true" hidden></canvas>
@@ -30,7 +30,7 @@
       <div class="issue-heading-copy">
         <p class="eyebrow">本期日报</p>
         <h1><time datetime="2026-12-11">2026-12-11</time></h1>
-        <p class="meta issue-meta">星期五<span aria-hidden="true"> · </span>12 篇阅读条目</p>
+        <p class="meta issue-meta">星期五<span aria-hidden="true"> · </span>14 篇阅读条目</p>
       </div>
       <div class="issue-cover art-motion" data-character="cover" aria-hidden="true">
         <img src="../assets/previews/cover-960-27d2c6e73673.webp" srcset="../assets/previews/cover-480-27d2c6e73673.webp 480w, ../assets/previews/cover-960-27d2c6e73673.webp 960w, ../assets/previews/cover-1536-27d2c6e73673.webp 1536w" sizes="(max-width: 640px) calc(100vw - 1.5rem), (max-width: 155rem) 56vw, 86.25rem" width="1536" height="1024" fetchpriority="high" decoding="async" alt="">
@@ -42,6 +42,8 @@
         <ul><li><a href="#reconstruction"><span aria-hidden="true">✦</span>超分重建</a></li>
 <li><a href="#detection-tracking"><span aria-hidden="true">◎</span>目标检测和追踪</a></li>
 <li><a href="#agents"><span aria-hidden="true">◇</span>智能体</a></li>
+<li><a href="#large-models"><span aria-hidden="true">✧</span>大模型</a></li>
+<li><a href="#reinforcement-learning"><span aria-hidden="true">↻</span>强化学习（RL）</a></li>
 <li><a href="#food-ai"><span aria-hidden="true">◉</span>食品 + AI</a></li>
 <li><a href="#highlights"><span aria-hidden="true">✿</span>主流文章</a></li>
 <li><a href="#classics"><span aria-hidden="true">☾</span>经典文章</a></li>
@@ -50,7 +52,7 @@
       </nav>
       <div class="issue-content">
         <div class="brief"><p><strong>优先读</strong> 做遥感超分，可以从高光谱 ADMM 论文的图 1 入手，在同一组参数下同时看空间质量和光谱角误差。关心智能体记忆，可以把 SeaMem 和 CATCH 连起来读：前一篇问能否找回关键记录，后一篇追问读到记录以后能否据此执行正确动作。食品方向推荐 Uni-Nutri，图 3 展示同一盘菜在估计不同营养属性时受到关注的区域。</p>
-<p><strong>本期范围</strong> 北京时间 2026-12-11 归档，收录 12 篇当批新作、0 篇回读。超分重建 2 篇，检测与追踪 4 篇，智能体 3 篇，食品 + AI 1 篇，主流文章 2 篇。候选来自 arXiv 官方列表标为 2026-12-10 的公开批次。卡片所列日期为 v1 的 UTC 提交日，例如 SeaMem 于 10 月 25 日提交。</p></div>
+<p><strong>本期范围</strong> 北京时间 2026-12-11 归档，收录 14 篇当批新作、0 篇回读。超分重建 2 篇，检测与追踪 4 篇，智能体 3 篇，大模型 1 篇，强化学习 1 篇，食品 + AI 1 篇，主流文章 2 篇。候选来自 arXiv 官方列表标为 2026-12-10 的公开批次。卡片所列日期为 v1 的 UTC 提交日，例如 SeaMem 于 10 月 25 日提交。</p></div>
 
     <section class="issue-section" id="reconstruction" aria-labelledby="reconstruction-title">
       <div class="section-banner">
@@ -550,6 +552,130 @@
   </article>
     </section>
 
+    <section class="issue-section" id="large-models" aria-labelledby="large-models-title">
+      <div class="section-banner">
+        <h2 id="large-models-title"><span class="section-icon" aria-hidden="true">✧</span>大模型</h2>
+        <div class="section-art art-motion" data-character="large-models" aria-hidden="true">
+      <img src="../assets/previews/topics/large-models-360-15b0b13e3403.webp" srcset="../assets/previews/topics/large-models-360-15b0b13e3403.webp 360w, ../assets/previews/topics/large-models-720-15b0b13e3403.webp 720w, ../assets/previews/topics/large-models-960-15b0b13e3403.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper">
+    <h3>TESS 利用输出模板加速大语言模型的推测采样</h3>
+    <p class="paper-title-en" lang="en">TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yong Wu</span> · <span class="credit-item">GuoZhi Zhao</span> · <span class="credit-item">TengTeng Zhang</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">招商银行人工智能实验室</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.14213v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">生成订单回执时，订单号要临时决定，但它前后的提示语早已写好。TESS 把这些固定文本变成草稿 token，交给目标模型一次验证。作者报告模板越固定，加速越明显。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">An order confirmation has variable values surrounded by predictable text. TESS proposes the fixed spans as draft tokens and verifies them in one target-model pass. The reported speedup grows with the proportion of fixed text.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">The autoregressive decoding process of large language models leads to high costs and slow inference speeds. Speculative sampling is a common way to speed up these models, but many current methods require training a separate draft model and using extra GPU memory. These requirements make it hard to quickly deploy models in many specific industries. In this paper, we propose TESS (Template-Enhanced Speculative Sampling), an approach that speeds up inference without any extra training or memory overhead. We observed that in many fields, such as finance and medicine, a large portion of the output is fixed and follows a specific template. TESS uses these fixed sections as draft tokens and verifies them in a single forward pass with the target model. Additionally, its matching-based design naturally provides users with the flexibility to define custom suggested tokens, extending acceleration to partially predictable outputs. We implemented TESS within the vLLM engine to provide a simple solution that works alongside existing tools. Experiments on Llama-3.1, DeepSeek R1, and Qwen3 show that TESS achieves a speedup of 1.1x to 4.6x. The acceleration improves as the template contains more fixed content. On general benchmarks like SOB, TESS provides a basic speed increase of about 50\%. In cases with a low ratio of fixed content, TESS is not as fast as EAGLE-3, but it still maintains a close level of performance. However, as the number of fixed fields increases, TESS significantly outperforms EAGLE-3. This makes our approach a low-cost and useful tool for improving model speed in production environments.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.14213v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">大语言模型的自回归解码过程成本高、推理速度慢。推测采样是加速这类模型的常用方法，但许多现有方法需要训练独立的草稿模型，并占用额外的 GPU 显存。这些要求使模型难以在许多特定行业快速部署。本文提出 TESS（模板增强推测采样），在无需额外训练或额外内存开销的情况下加快推理。我们观察到，在金融、医疗等许多领域，输出有很大一部分是固定的，遵循特定模板。TESS 将这些固定片段作为草稿 token，以目标模型的一次前向传播进行验证。此外，基于匹配的设计也使用户能够灵活地自定义建议 token，将加速范围扩展到部分可预测的输出。我们在 vLLM 引擎内实现了 TESS，提供能与现有工具配合使用的简单方案。在 Llama-3.1、DeepSeek R1 和 Qwen3 上的实验显示，TESS 可实现 1.1 至 4.6 倍加速。模板包含的固定内容越多，加速效果越好。在 SOB 等通用基准上，TESS 能带来约 50% 的基础速度提升。在固定内容占比较低的情况下，TESS 的速度略低于 EAGLE-3，但性能仍与其接近。随着固定字段数量增加，TESS 显著超过 EAGLE-3。这使我们的方法成为在生产环境中提升模型速度的一种低成本实用工具。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14213v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：Qwen3 8B 在四种固定内容比例下，三种推测方法的加速比。">
+        <img src="../assets/figures/2612.14213v1/fig-1.webp" alt="Qwen3 8B 在四种固定内容比例下，三种推测方法的加速比。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> Qwen3 8B 在四种固定内容比例下，三种推测方法的加速比。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14213v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：模板预处理、运行时匹配、提议草稿和目标模型验证的流程。">
+        <img src="../assets/previews/figures/2612.14213v1/fig-2-560-a0ba9a55456e.webp" alt="模板预处理、运行时匹配、提议草稿和目标模型验证的流程。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 模板预处理、运行时匹配、提议草稿和目标模型验证的流程。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.14213v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：改变每轮提议的 token 数量后，不同模型与方法的加速比。">
+        <img src="../assets/previews/figures/2612.14213v1/fig-3-560-5dc6950c4c00.webp" alt="改变每轮提议的 token 数量后，不同模型与方法的加速比。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 改变每轮提议的 token 数量后，不同模型与方法的加速比。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>把模板预先切分并编码。生成过程中，若最近输出与固定片段匹配，就提议接下来的固定 token，由目标模型验证。</dd></div>
+      <div><dt>改进点</dt><dd>图 1 按固定字段比例分组比较，而图 3 改变草稿长度。两张图一起看，能区分加速来自输出可预测性还是单次验证覆盖的长度。</dd></div>
+      <div><dt>局限</dt><dd>低固定内容比例时，作者测得 EAGLE-3 更快。对于几乎全是自由文本的请求，论文给出的最高加速比参考价值有限。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.14213v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.14213v1#page=2">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.14213v1#page=3">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.14213v1#page=7">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </article>
+    </section>
+
+    <section class="issue-section" id="reinforcement-learning" aria-labelledby="reinforcement-learning-title">
+      <div class="section-banner">
+        <h2 id="reinforcement-learning-title"><span class="section-icon" aria-hidden="true">↻</span>强化学习（RL）</h2>
+        <div class="section-art art-motion" data-character="reinforcement-learning" aria-hidden="true">
+      <img src="../assets/previews/topics/reinforcement-learning-360-1aab76c4dce6.webp" srcset="../assets/previews/topics/reinforcement-learning-360-1aab76c4dce6.webp 360w, ../assets/previews/topics/reinforcement-learning-720-1aab76c4dce6.webp 720w, ../assets/previews/topics/reinforcement-learning-960-1aab76c4dce6.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper">
+    <h3>Pot of Gold 用进化式策略混合提高深度强化学习的训练效率</h3>
+    <p class="paper-title-en" lang="en">Pot of Gold: Efficient and Performant Evolutionary Policy Mixtures for Deep Reinforcement Learning</p>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Tyler Clark<sup>[1]</sup></span> · <span class="credit-item">Behrad Koohy<sup>[2]</sup></span> · <span class="credit-item">Mark Towers<sup>[3]</sup></span> · <span class="credit-item">Christine Evers<sup>[1]</sup></span> · <span class="credit-item">Jonathon Hare<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 南安普顿大学</span> · <span class="credit-item"><sup>[2]</sup> Luffy AI</span> · <span class="credit-item"><sup>[3]</sup> Anyscale</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.15047v1#page=1">v1 论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">在 Atari 游戏中，适合眼前得分的策略和重视远期回报的策略会采到不同经历。PoG 让元控制器选择采样时的策略混合，并研究最终表现有多少来自选择合适策略、有多少来自训练数据的多样性。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Policies with different discount rates collect different experiences in Atari games. PoG evolves mixtures for data collection and tests how both task-specific policy choice and diversity of experience affect performance.</p></section>
+    </div>
+    <details class="full-abstract">
+    <summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-grid full-abstract-grid">
+      <section class="paper-abstract">
+        <h4>英文原文</h4>
+        <p lang="en">Multi-policy deep reinforcement learning has achieved the highest scores on the long-standing Atari-57 benchmark, yet these methods remain rarely adopted due to their distributed training infrastructure requirement and closed source code. We introduce Pot of Gold (PoG), a multi-policy algorithm that achieves a human-normalized interquartile mean (IQM) of 11.7 on the Atari-200M benchmark, compared to 9.5 for MEME and 8.9 for Dreamer-v3, while training in 11 hours on a single GPU with open-source code available. PoG combines two technical contributions: (i) an evolutionary meta-controller that selects which policy (or combination of policies) to use during data collection, and (ii) a novel reward rescaling method based on the second-order standard deviation of returns, which balances learning across policies with different scales. We further provide analysis of multi-policy RL, finding that both selecting the policy most suitable to the task and producing data with diverse policies are critical to improving performance. Our code is available at https://github.com/VIPTankz/PoG-Arxiv.</p>
+        <a class="abstract-source" href="https://arxiv.org/abs/2612.15047v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a>
+      </section>
+      <section class="paper-abstract"><h4>中文全译</h4><p lang="zh-CN">多策略深度强化学习在长期使用的 Atari-57 基准上已取得最高分，但由于此类方法需要分布式训练基础设施，且代码未公开，实际采用仍不普遍。我们提出多策略算法 Pot of Gold（PoG）。在 Atari-200M 基准上，PoG 的人类归一化分数四分位间均值（IQM）达到 11.7，MEME 为 9.5，Dreamer-v3 为 8.9。训练在单张 GPU 上用时 11 小时，代码已开源。PoG 结合了两项技术贡献。其一是进化式元控制器，用于选择在采集数据时使用哪项策略或哪种策略组合。其二是基于回报标准差的二阶统计量进行奖励重缩放，以平衡不同尺度策略的学习。我们还分析了多策略强化学习，发现选择最适合任务的策略和利用多样化策略生成数据，对提高性能都很重要。代码见作者仓库（https://github.com/VIPTankz/PoG-Arxiv）。</p></section>
+    </div>
+  </details>
+    <div class="paper-gallery"><h4>论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.15047v1/fig-1.webp" data-figure aria-label="放大 Fig. 1：Atari-57 在两亿帧预算下的中位数、四分位间均值、均值与最优性差距。">
+        <img src="../assets/figures/2612.15047v1/fig-1.webp" alt="Atari-57 在两亿帧预算下的中位数、四分位间均值、均值与最优性差距。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> Atari-57 在两亿帧预算下的中位数、四分位间均值、均值与最优性差距。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.15047v1/fig-2.webp" data-figure aria-label="放大 Fig. 2：三款游戏中不同策略的动作一致率，以及训练前后半程选择的混合比例。">
+        <img src="../assets/previews/figures/2612.15047v1/fig-2-560-dc5b6b604502.webp" alt="三款游戏中不同策略的动作一致率，以及训练前后半程选择的混合比例。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 三款游戏中不同策略的动作一致率，以及训练前后半程选择的混合比例。</figcaption>
+    </figure>
+
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.15047v1/fig-3.webp" data-figure aria-label="放大 Fig. 3：在五款游戏中比较多策略 PoG 与采用不同固定折扣率的单策略变体。">
+        <img src="../assets/previews/figures/2612.15047v1/fig-3-560-0f4f826dc0b4.webp" alt="在五款游戏中比较多策略 PoG 与采用不同固定折扣率的单策略变体。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 在五款游戏中比较多策略 PoG 与采用不同固定折扣率的单策略变体。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>用多个折扣率训练策略，进化式元控制器决定采集经历时如何组合这些策略，共享的训练数据随后用于更新各策略。</dd></div>
+      <div><dt>改进点</dt><dd>图 2 对照训练前后半程选过的混合比例，图 3 进一步对比固定折扣率的单策略，检验能否仅凭挑对一个折扣率解释得分。</dd></div>
+      <div><dt>局限</dt><dd>实验的核心证据来自固定交互预算的 Atari 游戏。跨到连续控制时，策略混合的形式和共享经验的收益仍需单独验证。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.15047v1">arXiv 论文与版本</a> · v1 提交日期（UTC）2026-12-09 · <a href="https://arxiv.org/pdf/2612.15047v1#page=6">Fig. 1 原页</a> · <a href="https://arxiv.org/pdf/2612.15047v1#page=7">Fig. 2 原页</a> · <a href="https://arxiv.org/pdf/2612.15047v1#page=8">Fig. 3 原页</a> · 图面节选自作者 PDF，裁切并转换为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </article>
+    </section>
+
     <section class="issue-section" id="food-ai" aria-labelledby="food-ai-title">
       <div class="section-banner">
         <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
@@ -764,7 +890,7 @@
     <button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button>
   </footer>
   <script src="../applause.js?v=3c4f3ecb93db" defer></script>
-  <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=407c1594044a" defer></script>
+  <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=902315405aed" defer></script>
   <dialog class="figure-modal" aria-label="论文原图">
     <form method="dialog"><button value="close" aria-label="关闭原图" autofocus>×</button></form>
     <figure><img alt=""><figcaption></figcaption></figure>
