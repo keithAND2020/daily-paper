@@ -67,7 +67,7 @@
       }
     }
     function restore() {
-      const value = read('pins', []);
+      const value = read('pins', ['ai-astronomy']);
       pins = Array.isArray(value) ? value : [];
       renderPins();
       const last = read('last-paper', {});
