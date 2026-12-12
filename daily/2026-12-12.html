@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf5fa">
+  <title>2026-12-12 · arXiv 周报</title>
+  <script>try{const p=localStorage.getItem('arxiv-day:theme');document.documentElement.dataset.theme=(p==='dark'||p==='light')?p:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <link rel="stylesheet" href="../styles.css?v=9832f2436718">
+</head>
+<body>
+  <canvas class="particle-background" aria-hidden="true" hidden></canvas>
+  <canvas class="particle-sparkles" aria-hidden="true" hidden></canvas>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
+      <div class="masthead-actions">
+        <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
+        <details class="reader-settings" hidden><summary aria-label="阅读设置">设置</summary><div class="settings-panel"><label>阅读外观<select class="theme-choice"><option value="system">跟随系统</option><option value="light">日间</option><option value="dark">夜间</option></select></label><button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button></div></details>
+        <div class="like-widget">
+          <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
+            <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
+          </button>
+          <span class="like-status" role="status"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <header class="weekly-cover"><div class="weekly-copy"><p class="weekly-label">本期周报</p>
+    <h1>2026-12-12 · arXiv 周报</h1><p>工作日归档 2026-12-07 — 2026-12-11</p>
+    </div><img class="weekly-art" src="../assets/previews/topics/ai-astronomy-720-11eb358222a1.webp" srcset="../assets/previews/topics/ai-astronomy-360-11eb358222a1.webp 360w, ../assets/previews/topics/ai-astronomy-720-11eb358222a1.webp 720w, ../assets/previews/topics/ai-astronomy-960-11eb358222a1.webp 960w" sizes="(max-width: 640px) 100vw, 42vw" width="960" height="640" decoding="async" alt=""></header>
+    <div class="weekly-routes comic-routes"><section><h2>AI + 天文：星点、光变曲线和伽马射线各能告诉我们什么？</h2><ol><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">1</span><div class="comic-frame"><h3 class="frame-question">这颗星在天空的什么位置？</h3><span class="meta">2026-12-11 · AI + 天文</span><a class="frame-link" href="2026-12-11.html#paper-7dfd32d9ad12">用 Transformer 识别广视场图像中的恒星并初始化天体测量解</a><p>先读广视场恒星识别。看图 1，跟着一个星点从图像坐标走到星表编号，再看这些匹配怎样确定整幅图的天球坐标。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">2</span><div class="comic-frame"><h3 class="frame-question">同一颗星反复变亮，是周期变化还是一次事件？</h3><span class="meta">2026-12-11 · AI + 天文</span><a class="frame-link" href="2026-12-11.html#paper-06c7c4a65594">天文时间序列分析中的机器学习方法</a><p>接着把多次观测排成时间序列。对照 Gaia 综述的图 2 和图 3，比较一次微引力透镜增亮与周期星的光变曲线，留意观测之间的时间间隔。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">3</span><div class="comic-frame"><h3 class="frame-question">给每个光子加上能量信息，能多约束哪些参数？</h3><span class="meta">2026-12-11 · AI + 天文</span><a class="frame-link" href="2026-12-11.html#paper-a5dc4d114200">用神经后验估计和 AEGIS 分析弥散伽马射线背景</a><p>最后把观测对象换成弥散伽马射线背景。沿图 3 对比只用光子计数和加入能量分箱时的联合可信区域，再看作者怎样用已知真值的模拟天空检验覆盖率。</p></div></li></ol></section><section><h2>智能体怎样找回记忆，并用它做对下一步？</h2><ol><li data-topic="agents"><span class="frame-index" aria-hidden="true">1</span><div class="comic-frame"><h3 class="frame-question">压缩后的工具输出，怎么找回？</h3><span class="meta">2026-12-10 · 智能体</span><a class="frame-link" href="2026-12-10.html#paper-ef7289f3d757">让长时程大语言模型智能体找回已压缩的上下文</a><p>先看工具输出被压缩后，智能体如何沿书签找回原始记录。</p></div></li><li data-topic="agents"><span class="frame-index" aria-hidden="true">2</span><div class="comic-frame"><h3 class="frame-question">没有书签，还能找到关键证据吗？</h3><span class="meta">2026-12-11 · 智能体</span><a class="frame-link" href="2026-12-11.html#paper-98d3b0525f06">SeaMem 用结构化证据检索支持智能体的长期记忆</a><p>换成没有现成书签的情形。对照 SeaMem 图 2，看不同检索路径能否找回同一道排期题的关键证据。</p></div></li><li data-topic="agents"><span class="frame-index" aria-hidden="true">3</span><div class="comic-frame"><h3 class="frame-question">找回了证据，下一步会做对吗？</h3><span class="meta">2026-12-11 · 智能体</span><a class="frame-link" href="2026-12-11.html#paper-da123ded36c5">CATCH 用反事实轨迹评测长程智能体如何保留可用于行动的上下文</a><p>最后用 CATCH 追问一步。修改历史中的一个事件后，智能体的后续动作是否也跟着改变？</p></div></li></ol></section><section><h2>从一张菜品照片，究竟能推断出什么？</h2><ol><li data-topic="food-ai"><span class="frame-index" aria-hidden="true">1</span><div class="comic-frame"><h3 class="frame-question">哪些食材影响了后续食谱？</h3><span class="meta">2026-12-10 · 食品 + AI</span><a class="frame-link" href="2026-12-10.html#paper-661bbad909ba">逆向烹饪：从成菜照片生成食谱（食品专题回读）</a><p>先从食材和食谱回推，看哪一种食材识别错误会传到后续烹饪步骤。</p></div></li><li data-topic="food-ai"><span class="frame-index" aria-hidden="true">2</span><div class="comic-frame"><h3 class="frame-question">换成营养估计，模型在看哪里？</h3><span class="meta">2026-12-11 · 食品 + AI</span><a class="frame-link" href="2026-12-11.html#paper-032c288fc580">Uni-Nutri 在以 RGB 为基础的任意模态组合下统一估计食物营养</a><p>再把目标换成质量和营养素估计。对照 Uni-Nutri 图 3，看看同一盘菜在不同预测任务下受到关注的部位。</p></div></li></ol></section></div>
+    <nav class="week-days" aria-label="本周日报">本周日报 <a href="2026-12-07.html">12-07</a><a href="2026-12-08.html">12-08</a><a href="2026-12-09.html">12-09</a><a href="2026-12-10.html">12-10</a><a href="2026-12-11.html">12-11</a></nav>
+    <div class="issue-layout">
+      <nav class="issue-nav" aria-label="本期目录">
+        <span class="eyebrow">本期目录</span>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="section-menu" hidden><span>本期栏目</span><b></b><span aria-hidden="true">▾</span></button>
+        <ul id="section-menu"><li><a data-topic="reconstruction" href="#reconstruction"><span aria-hidden="true">✦</span><b>超分重建</b><small>周回顾</small></a></li><li><a data-topic="detection-tracking" href="#detection-tracking"><span aria-hidden="true">◎</span><b>目标检测和追踪</b><small>周回顾</small></a></li><li><a data-topic="agents" href="#agents"><span aria-hidden="true">◇</span><b>智能体</b><small>周回顾</small></a></li><li><a data-topic="large-models" href="#large-models"><span aria-hidden="true">✧</span><b>大模型</b><small>周回顾</small></a></li><li><a data-topic="reinforcement-learning" href="#reinforcement-learning"><span aria-hidden="true">↻</span><b>强化学习（RL）</b><small>周回顾</small></a></li><li><a data-topic="food-ai" href="#food-ai"><span aria-hidden="true">◉</span><b>食品 + AI</b><small>周回顾</small></a></li><li><a data-topic="ai-astronomy" href="#ai-astronomy"><span aria-hidden="true">✷</span><b>AI + 天文</b><small>周回顾</small></a></li><li><a data-topic="highlights" href="#highlights"><span aria-hidden="true">✿</span><b>主流文章</b><small>周回顾</small></a></li><li><a data-topic="classics" href="#classics"><span aria-hidden="true">☾</span><b>经典文章</b><small>1 篇</small></a></li><li><a data-topic="conference" href="#conference"><span aria-hidden="true">☆</span><b>顶会 Oral / Best Paper</b><small>1 篇</small></a></li><li><a data-topic="sources" href="#sources"><span aria-hidden="true">↗</span><b>来源</b></a></li></ul>
+      </nav>
+      <div class="issue-content">
+        <details class="brief"><summary>本期导读与收录范围</summary><p><strong>本周范围</strong> 北京时间 2026-12-07（周一）至 2026-12-11（周五）五天均有归档，每天分别收录 2、10、7、13、21 篇。按 arXiv 编号（合并版本）和英文题名核对，共 53 篇独立论文。按原日报标记，其中 45 篇为当批新作，1 篇为近期补选，7 篇为往年回读。</p>
+<p><strong>栏目覆盖</strong> 超分重建 9 篇、目标检测和追踪 11 篇、智能体 10 篇、大模型 2 篇、强化学习 2 篇、食品 + AI 4 篇、AI + 天文 3 篇、主流文章 6 篇。另有改版前工作日已刊的经典和会议条目各 3 篇，均已计入 53 篇。大模型、强化学习和天文于周五独立设栏。</p>
+<p><strong>本期回读</strong> 周六新作 0 篇，另选 SORT 与 RAFT 两篇作方法对照。两篇此前见于 12 月 6 日归档，均在上述五天统计范围之外。可先沿页首的天文、智能体记忆或食品路线读原图，再按下列八个栏目回查实验条件。</p></details>
+        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button><a class="saved-nav" href="../library.html?saved=1">我的待读 ↗</a></div>
+
+    <section class="issue-section" data-topic="reconstruction" id="reconstruction" tabindex="-1" aria-labelledby="reconstruction-title">
+      <div class="section-banner">
+        <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
+        <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
+      <img src="../assets/previews/topics/reconstruction-360-1399aa3e1b86.webp" srcset="../assets/previews/topics/reconstruction-360-1399aa3e1b86.webp 360w, ../assets/previews/topics/reconstruction-720-1399aa3e1b86.webp 720w, ../assets/previews/topics/reconstruction-960-1399aa3e1b86.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>视频细节何时可信？</strong> 周三的时域滤波研究展示了一个容易误判的现象：错误纹理也能连续多帧保持一致。周五的 StreamST 把增强参考帧传给后续视频块，既要补纹理又要补中间帧。读它的速度图时，可把持续输出的吞吐、首帧等待和同一处纹理是否真实恢复分开记录。<a href="2026-12-09.html#paper-65299f74fded">周三的稳定纹理实验</a> · <a href="2026-12-11.html#paper-c1d7b7a65bf0">StreamST 的缓存与输出时间线</a></p>
+<p><strong>高光谱复原还要保住波段关系。</strong> 周五的 ADMM 工作让同一幅图像在迭代中产生的中间估计提供校正信号。图 1 在相同参数下对照重建结果，适合同时读空间质量与光谱角。图 3(a) 的对比尺允许在同一片地物上切换基线和本文方法。逐场景拟合的时间仍需计入部署成本。<a href="2026-12-11.html#paper-7e3bf52f41b2">高光谱复原的两次校正</a></p>
+
+    </section>
+
+    <section class="issue-section" data-topic="detection-tracking" id="detection-tracking" tabindex="-1" aria-labelledby="detection-tracking-title">
+      <div class="section-banner">
+        <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
+        <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
+      <img src="../assets/previews/topics/detection-tracking-360-76d0dd743532.webp" srcset="../assets/previews/topics/detection-tracking-360-76d0dd743532.webp 360w, ../assets/previews/topics/detection-tracking-720-76d0dd743532.webp 720w, ../assets/previews/topics/detection-tracking-960-76d0dd743532.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>一次遮挡会让两个相似目标的身份都变得合理。Ultralytics Tracker 从检测器特征图采四个点，将外观和运动不确定性用于重新关联。CoMem 则给不同身份解释保留独立的记忆，等后续观测出现再剪枝。前一篇的 HOTA、IDF1 与延迟图可以用来比较同一套预设，后一篇的图 1 可以用来追踪正确分支何时重新占优。改变低置信候选框的保留阈值、提前剪掉正确分支，都可能改变最后的身份结果。<a href="2026-12-11.html#paper-ccc227119812">Ultralytics Tracker</a> · <a href="2026-12-11.html#paper-38c41d239df4">CoMem 的竞争记忆</a></p>
+
+    </section>
+
+    <section class="issue-section" data-topic="agents" id="agents" tabindex="-1" aria-labelledby="agents-title">
+      <div class="section-banner">
+        <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
+        <div class="section-art art-motion" data-character="agents" aria-hidden="true">
+      <img src="../assets/previews/topics/agents-360-01c6047d9ae7.webp" srcset="../assets/previews/topics/agents-360-01c6047d9ae7.webp 360w, ../assets/previews/topics/agents-720-01c6047d9ae7.webp 720w, ../assets/previews/topics/agents-960-01c6047d9ae7.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>把记忆问题拆成三次检查。周四的上下文书签保存被压缩工具输出的指针，可以按原位置找回文件名和数值。周五的 SeaMem 让证据检索跨越记录组，图 2 展示了同一道排期题为何会读到不同历史。CATCH 再替换历史中的一个事件，观察后续动作是否随证据改变。读到记录、正确解释记录、依据记录执行，是这三套实验分别能检查的环节。<a href="2026-12-10.html#paper-ef7289f3d757">上下文书签</a> · <a href="2026-12-11.html#paper-98d3b0525f06">SeaMem</a> · <a href="2026-12-11.html#paper-da123ded36c5">CATCH</a></p>
+
+    </section>
+
+    <section class="issue-section" data-topic="large-models" id="large-models" tabindex="-1" aria-labelledby="large-models-title">
+      <div class="section-banner">
+        <h2 id="large-models-title"><span class="section-icon" aria-hidden="true">✧</span>大模型</h2>
+        <div class="section-art art-motion" data-character="large-models" aria-hidden="true">
+      <img src="../assets/previews/topics/large-models-360-15b0b13e3403.webp" srcset="../assets/previews/topics/large-models-360-15b0b13e3403.webp 360w, ../assets/previews/topics/large-models-720-15b0b13e3403.webp 720w, ../assets/previews/topics/large-models-960-15b0b13e3403.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>TESS 利用输出模板中可预先确定的片段提议草稿 token。对照图 1 和图 3，可以区分固定字段比例与每轮草稿长度的影响。论文在固定内容较少时观察到 EAGLE-3 更快。BiTonic 研究另一个瓶颈：四位 KV 缓存减少了访存量，H100 上的数据布局还要让反量化与 FP8 运算衔接。前者应按请求的模板比例分组，后者应同时核对内核耗时、并发度和端到端吞吐。<a href="2026-12-11.html#paper-269cd5a02601">TESS 的模板实验</a> · <a href="2026-12-11.html#paper-fed383f66797">BiTonic 的解码路径</a></p>
+
+    </section>
+
+    <section class="issue-section" data-topic="reinforcement-learning" id="reinforcement-learning" tabindex="-1" aria-labelledby="reinforcement-learning-title">
+      <div class="section-banner">
+        <h2 id="reinforcement-learning-title"><span class="section-icon" aria-hidden="true">↻</span>强化学习（RL）</h2>
+        <div class="section-art art-motion" data-character="reinforcement-learning" aria-hidden="true">
+      <img src="../assets/previews/topics/reinforcement-learning-360-1aab76c4dce6.webp" srcset="../assets/previews/topics/reinforcement-learning-360-1aab76c4dce6.webp 360w, ../assets/previews/topics/reinforcement-learning-720-1aab76c4dce6.webp 720w, ../assets/previews/topics/reinforcement-learning-960-1aab76c4dce6.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>训练预算固定时，策略可以在采样和更新两个环节改变学到的内容。PoG 在 Atari 中混合不同折扣率的策略，图 3 用固定折扣率的单策略作对照，检验结果能在多大程度上由挑中一个折扣率解释。VA-SPO 在视觉推理中观测序列策略比率的波动，再调整正、负优势样本的裁剪边界。读图 2 时可把奖励曲线与实际裁剪比例一起看。两篇的实验分别集中在 Atari 游戏和两个尺寸模型的视觉数学题，任务与样本预算决定了可比较的范围。<a href="2026-12-11.html#paper-86a352dcc352">PoG</a> · <a href="2026-12-11.html#paper-9ab4526b9c0a">VA-SPO</a></p>
+
+    </section>
+
+    <section class="issue-section" data-topic="food-ai" id="food-ai" tabindex="-1" aria-labelledby="food-ai-title">
+      <div class="section-banner">
+        <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
+        <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
+      <img src="../assets/previews/topics/food-ai-360-71f39f20768c.webp" srcset="../assets/previews/topics/food-ai-360-71f39f20768c.webp 360w, ../assets/previews/topics/food-ai-720-71f39f20768c.webp 720w, ../assets/previews/topics/food-ai-960-71f39f20768c.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>周三的 EPIC-VOSTRA 把问题放到烹饪过程中，追踪食材切碎、遮挡和混合之后去了哪里。周四的逆向烹饪从成菜照片出发，把食材作为预测步骤的中间结果。到周五的 Uni-Nutri，输出变成质量、热量与宏量营养素。图 3 可以比较同一餐盘在不同任务下的关注区域，这些图展示模型关注的位置，份量误差还要回到有重量标注的样本上检验。<a href="2026-12-09.html#paper-c6b35d50dcea">烹饪视频中的食材追踪</a> · <a href="2026-12-10.html#paper-661bbad909ba">逆向烹饪</a> · <a href="2026-12-11.html#paper-032c288fc580">Uni-Nutri</a></p>
+
+    </section>
+
+    <section class="issue-section" data-topic="ai-astronomy" id="ai-astronomy" tabindex="-1" aria-labelledby="ai-astronomy-title">
+      <div class="section-banner">
+        <h2 id="ai-astronomy-title"><span class="section-icon" aria-hidden="true">✷</span>AI + 天文</h2>
+        <div class="section-art art-motion" data-character="ai-astronomy" aria-hidden="true">
+      <img src="../assets/previews/topics/ai-astronomy-360-11eb358222a1.webp" srcset="../assets/previews/topics/ai-astronomy-360-11eb358222a1.webp 360w, ../assets/previews/topics/ai-astronomy-720-11eb358222a1.webp 720w, ../assets/previews/topics/ai-astronomy-960-11eb358222a1.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>本周三篇分别处理空间位置、随时间变化的亮度和光子能量。广视场恒星识别先给图像中的星点预测星表编号，再拟合天球坐标。图 3 可以同时核对解算耗时、像素残差与匹配成功率。Gaia 光变综述的图 2 和图 3 则分别给出一次微引力透镜增亮和周期星观测。判断是否存在周期时，先看采样间隔和空档。<a href="2026-12-11.html#paper-7dfd32d9ad12">广视场星表匹配</a> · <a href="2026-12-11.html#paper-06c7c4a65594">Gaia 光变曲线</a></p>
+<p>AEGIS 在已知真值的模拟天空上比较只保留光子计数与同时保留能量分箱两种输入。图 3 给出两个参数的联合可信区域。想判断能量信息增加了多少约束，需要同时看区域宽度和覆盖率，再考虑模拟背景与真实天空的差异。<a href="2026-12-11.html#paper-a5dc4d114200">弥散伽马射线背景的后验估计</a></p>
+
+    </section>
+
+    <section class="issue-section" data-topic="highlights" id="highlights" tabindex="-1" aria-labelledby="highlights-title">
+      <div class="section-banner">
+        <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
+        <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
+      <img src="../assets/previews/topics/highlights-360-97257b5d3a2e.webp" srcset="../assets/previews/topics/highlights-360-97257b5d3a2e.webp 360w, ../assets/previews/topics/highlights-720-97257b5d3a2e.webp 720w, ../assets/previews/topics/highlights-960-97257b5d3a2e.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>三维重建的输出能否支持后续判断？CropCode 从稀疏田间观测预测可编辑的植株参数，在玉米和高粱上对照先建点云、再估参数的路线。AgentReconArena 在 ScanNet++ 室内扫描上，把空间位置、物理稳定性等指标分开评测，并固定基础模型改变工具配置。前者可以检查叶片等结构是否恢复，后者可以追问渲染画面相似的场景是否也具有一致的几何与物理性质。换物种和换到室外场景，分别是两项实验仍待检验的条件。<a href="2026-12-11.html#paper-2867dc717fcb">CropCode</a> · <a href="2026-12-11.html#paper-806f5e861ab5">AgentReconArena</a></p>
+
+    </section>
+
+    <section class="issue-section" data-topic="classics" id="classics" tabindex="-1" aria-labelledby="classics-title">
+      <div class="section-banner">
+        <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
+        <div class="section-art art-motion" data-character="classics" aria-hidden="true">
+      <img src="../assets/previews/topics/classics-360-ccf454c7e13c.webp" srcset="../assets/previews/topics/classics-360-ccf454c7e13c.webp 360w, ../assets/previews/topics/classics-720-ccf454c7e13c.webp 720w, ../assets/previews/topics/classics-960-ccf454c7e13c.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>本周对读</strong> SORT 用预测框和检测框做关联，提供了一个可剥离外观分支的参照。与周五跟踪工作对读时，先固定检测器、候选框和置信度阈值，再比较重新关联的身份正确率。图 1 的 260 Hz 指跟踪更新环节。<a href="2026-12-11.html#detection-tracking">周五的检测与跟踪实验</a></p>
+      <article class="paper" id="paper-3a1e2e5ec229" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">☾</span> 经典文章</span>
+    <h3>SORT：简单的在线实时多目标跟踪</h3>
+    <p class="paper-title-en" lang="en">Simple Online and Realtime Tracking</p>
+    <p class="paper-takeaway">用检测框驱动状态预测、匹配及轨迹维护。</p>
+    <button type="button" class="save-button" data-save="2026-12-12.html#paper-3a1e2e5ec229" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/1602.00763v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：SORT 与多种跟踪器的精度和速度比较。">
+        <img src="../assets/previews/figures/1602.00763v1/fig-1-560-b6af5b84a338.webp" alt="SORT 与多种跟踪器的精度和速度比较。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> SORT 与多种跟踪器的精度和速度比较。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Alex Bewley<sup>[1]</sup></span> · <span class="credit-item">Zongyuan Ge<sup>[1]</sup></span> · <span class="credit-item">Lionel Ott<sup>[2]</sup></span> · <span class="credit-item">Fabio Ramos<sup>[2]</sup></span> · <span class="credit-item">Ben Upcroft<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 昆士兰科技大学</span> · <span class="credit-item"><sup>[2]</sup> 悉尼大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/1602.00763v1#page=1">论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">SORT 用卡尔曼滤波预测目标位置，以匈牙利算法关联观测。作者报告跟踪器更新频率 260 Hz，更换检测器可使跟踪表现提高最多 18.9%。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">SORT pairs Kalman filtering with Hungarian assignment. The authors report a 260 Hz tracker update rate and up to an 18.9% improvement in tracking performance when changing the detector.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">This paper explores a pragmatic approach to multiple object tracking where the main focus is to associate objects efficiently for online and realtime applications. To this end, detection quality is identified as a key factor influencing tracking performance, where changing the detector can improve tracking by up to 18.9%. Despite only using a rudimentary combination of familiar techniques such as the Kalman Filter and Hungarian algorithm for the tracking components, this approach achieves an accuracy comparable to state-of-the-art online trackers. Furthermore, due to the simplicity of our tracking method, the tracker updates at a rate of 260 Hz which is over 20x faster than other state-of-the-art trackers.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">本文研究一种务实的多目标跟踪方法，重点是为在线实时应用高效关联目标。作者将检测质量识别为影响跟踪表现的关键因素，更换检测器可带来最高 18.9% 的改善。尽管跟踪部分仅组合了卡尔曼滤波和匈牙利算法等基础技术，该方法仍能取得与当时先进在线跟踪器相当的精度。由于方法简洁，跟踪器更新频率达到 260 Hz，比其他先进跟踪器快 20 倍以上。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/1602.00763v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a></details>
+
+    <p class="figure-note">本文正文的编号插图止于 Fig. 1。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>将关联开销与检测质量的影响直接呈现，适合作为复现实验的起点。</dd></div>
+      <div><dt>局限</dt><dd>260 Hz 描述的是跟踪器更新环节。长时间遮挡后的身份恢复需要额外证据。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/1602.00763v1">官方摘要</a> · <a href="https://arxiv.org/pdf/1602.00763v1">论文 PDF</a> · <a href="https://arxiv.org/html/1602.00763v1">论文图注</a></p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="conference" id="conference" tabindex="-1" aria-labelledby="conference-title">
+      <div class="section-banner">
+        <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
+        <div class="section-art art-motion" data-character="conference" aria-hidden="true">
+      <img src="../assets/previews/topics/conference-360-c42c2376ade1.webp" srcset="../assets/previews/topics/conference-360-c42c2376ade1.webp 360w, ../assets/previews/topics/conference-720-c42c2376ade1.webp 720w, ../assets/previews/topics/conference-960-c42c2376ade1.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>本周对读</strong> ECCV 2020 最佳论文 RAFT 对两帧间每个像素估计位移。它的图 2 展示相关体怎样被反复查询。对读 StreamST，可以分别检查对应位置估得准不准，以及两个时刻之间生成的纹理是否可信。运动对应与中间帧重建各有自己的评测量。<a href="2026-12-11.html#paper-c1d7b7a65bf0">StreamST</a> · <a href="https://www.ecva.net/index.php#awards">ECVA 官方获奖名录</a></p>
+      <article class="paper" id="paper-faf1a9025cec" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">☆</span> 顶会 Oral / Best Paper</span>
+    <h3>RAFT：通过循环查询全像素对相关体估计光流</h3>
+    <p class="paper-title-en" lang="en">RAFT: Recurrent All-Pairs Field Transforms for Optical Flow</p>
+    <p class="paper-takeaway">估计连续两帧间每个像素的二维运动。</p>
+    <button type="button" class="save-button" data-save="2026-12-12.html#paper-faf1a9025cec" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2003.12039v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：四维相关体的构造及多尺度查询。">
+        <img src="../assets/previews/figures/2003.12039v1/fig-2-560-1775fe8acafa.webp" alt="四维相关体的构造及多尺度查询。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 四维相关体的构造及多尺度查询。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Zachary Teed</span> · <span class="credit-item">Jia Deng</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">普林斯顿大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2003.12039v1#page=1">论文首页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">RAFT 构建多尺度四维相关体，并用循环模块反复更新每个像素的位移场。论文获得 ECCV 2020 Best Paper。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">RAFT builds multi-scale 4D all-pairs correlations and recurrently updates a per-pixel flow field. It received an ECCV 2020 Best Paper Award.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">We introduce Recurrent All-Pairs Field Transforms (RAFT), a new deep network architecture for optical flow. RAFT extracts per-pixel features, builds multi-scale 4D correlation volumes for all pairs of pixels, and iteratively updates a flow field through a recurrent unit that performs lookups on the correlation volumes. RAFT achieves state-of-the-art performance, with strong cross-dataset generalization and high efficiency in inference time, training speed, and parameter count. Code is available \url{https://github.com/princeton-vl/RAFT}.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">作者提出用于光流估计的新网络架构 RAFT，即循环全像素对场变换。RAFT 提取逐像素特征，为所有像素对建立多尺度四维相关体，并由循环单元查询相关体，迭代更新光流场。RAFT 取得当时领先的表现，具有较强的跨数据集泛化能力，在推理时间、训练速度和参数数量方面也十分高效。代码见 https://github.com/princeton-vl/RAFT 。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2003.12039v1" target="_blank" rel="noopener">arXiv 英文摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2003.12039v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：特征提取、相关体和循环更新模块。">
+        <img src="../assets/previews/figures/2003.12039v1/fig-1-560-5704fc2ca988.webp" alt="特征提取、相关体和循环更新模块。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 特征提取、相关体和循环更新模块。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2003.12039v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：Sintel 上的预测光流可视化。">
+        <img src="../assets/previews/figures/2003.12039v1/fig-3-560-155bc2f5586e.webp" alt="Sintel 上的预测光流可视化。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> Sintel 上的预测光流可视化。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>先保存所有像素对的匹配信息，再反复查询当前位置附近的候选，避免每步重算全部对应关系。</dd></div>
+      <div><dt>局限</dt><dd>高分辨率输入下，全像素对相关体的显存开销需要专门评估。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2003.12039v1">官方摘要</a> · <a href="https://arxiv.org/pdf/2003.12039v1">论文 PDF</a> · <a href="https://arxiv.org/html/2003.12039v1">论文图注</a> · <a href="https://www.ecva.net/index.php#awards">ECCV 2020 最佳论文奖</a></p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="sources" id="sources" tabindex="-1" aria-labelledby="sources-title">
+      <div class="section-plain">
+        <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
+
+      </div>
+      <p>本期按北京时间归档的工作日原稿统计。各篇的论文版本、作者单位、官方摘要、原图和实验条件见对应论文卡。<a href="2026-12-07.html">12 月 7 日</a> · <a href="2026-12-08.html">12 月 8 日</a> · <a href="2026-12-09.html">12 月 9 日</a> · <a href="2026-12-10.html">12 月 10 日</a> · <a href="2026-12-11.html">12 月 11 日</a></p>
+
+    </section>
+        <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-11.html">← 上一期 2026-12-11</a></nav>
+      </div>
+    </div><p class="save-notice" role="status"></p><nav class="end-tools"><a href="../library.html?saved=1">我的待读</a><a href="../library.html">跨期检索</a></nav><script src="../library.js?v=b5a0721915f8" defer></script><script src="../reading.js?v=8ed7a2238955" defer></script></main>
+  <footer class="wrap footer">
+    <span>arXiv 日报 · 日期按北京时间记录</span>
+  </footer>
+  <script src="../reader-ui.js?v=51381b4547d8" defer></script>
+  <script src="../applause.js?v=3c4f3ecb93db" defer></script>
+  <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=6c51c5b6065f" defer></script>
+  <dialog class="figure-modal" aria-label="论文原图">
+    <form method="dialog"><button value="close" aria-label="关闭原图" autofocus>×</button></form>
+    <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+    <div class="gallery-controls"><button type="button" data-prev aria-label="上一张">←</button><span class="figure-position" aria-live="polite"></span><button type="button" data-next aria-label="下一张">→</button></div>
+    <a class="figure-open" target="_blank" rel="noopener">在新标签页打开原图 ↗</a>
+  </dialog><script src="../gallery.js?v=5c3702077051" defer></script>
+</body>
+</html>
