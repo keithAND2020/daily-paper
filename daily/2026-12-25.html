@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf5fa">
+  <title>2026-12-25 · arXiv 日报</title>
+  <script>try{const p=localStorage.getItem('arxiv-day:theme');document.documentElement.dataset.theme=(p==='dark'||p==='light')?p:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <link rel="stylesheet" href="../styles.css?v=9832f2436718">
+</head>
+<body>
+  <canvas class="particle-background" aria-hidden="true" hidden></canvas>
+  <canvas class="particle-sparkles" aria-hidden="true" hidden></canvas>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
+      <div class="masthead-actions">
+        <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
+        <details class="reader-settings" hidden><summary aria-label="阅读设置">设置</summary><div class="settings-panel"><label>阅读外观<select class="theme-choice"><option value="system">跟随系统</option><option value="light">日间</option><option value="dark">夜间</option></select></label><button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button></div></details>
+        <div class="like-widget">
+          <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
+            <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
+          </button>
+          <span class="like-status" role="status"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="issue-heading">
+      <div class="issue-heading-copy">
+        <p class="eyebrow">本期日报</p>
+        <h1><time datetime="2026-12-25">2026-12-25</time></h1>
+        <p class="meta issue-meta">星期五<span aria-hidden="true"> · </span>22 篇阅读条目</p>
+      </div>
+      <div class="issue-cover art-motion" data-character="cover" aria-hidden="true">
+        <img src="../assets/previews/cover-960-27d2c6e73673.webp" srcset="../assets/previews/cover-480-27d2c6e73673.webp 480w, ../assets/previews/cover-960-27d2c6e73673.webp 960w, ../assets/previews/cover-1536-27d2c6e73673.webp 1536w" sizes="(max-width: 640px) calc(100vw - 1.5rem), (max-width: 155rem) 56vw, 86.25rem" width="1536" height="1024" fetchpriority="high" decoding="async" alt="">
+      </div>
+    </div>
+    <div class="issue-layout">
+      <nav class="issue-nav" aria-label="本期目录">
+        <span class="eyebrow">本期目录</span>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="section-menu" hidden><span>本期栏目</span><b></b><span aria-hidden="true">▾</span></button>
+        <ul id="section-menu"><li><a data-topic="reconstruction" href="#reconstruction"><span aria-hidden="true">✦</span><b>超分重建</b><small>4 篇</small></a></li><li><a data-topic="detection-tracking" href="#detection-tracking"><span aria-hidden="true">◎</span><b>目标检测和追踪</b><small>4 篇</small></a></li><li><a data-topic="agents" href="#agents"><span aria-hidden="true">◇</span><b>智能体</b><small>3 篇</small></a></li><li><a data-topic="large-models" href="#large-models"><span aria-hidden="true">✧</span><b>大模型</b><small>3 篇</small></a></li><li><a data-topic="reinforcement-learning" href="#reinforcement-learning"><span aria-hidden="true">↻</span><b>强化学习（RL）</b><small>3 篇</small></a></li><li><a data-topic="food-ai" href="#food-ai"><span aria-hidden="true">◉</span><b>食品 + AI</b><small>0 篇</small></a></li><li><a data-topic="ai-astronomy" href="#ai-astronomy"><span aria-hidden="true">✷</span><b>AI + 天文</b><small>4 篇</small></a></li><li><a data-topic="highlights" href="#highlights"><span aria-hidden="true">✿</span><b>主流文章</b><small>1 篇</small></a></li><li><a data-topic="sources" href="#sources"><span aria-hidden="true">↗</span><b>来源</b></a></li></ul>
+      </nav>
+      <div class="issue-content">
+        <details class="brief"><summary>本期导读与收录范围</summary><p><strong>优先读</strong> 第 1377 帧，跟踪框从水里的大狗跳到了岸边的小狗，置信度却没有随之下降。先看 QIRTrack 图 3 的错误轨迹，再读深度研究智能体的图 1：如果评分表里有题目没问的要求，高分又说明什么？最后看引力波观测图 2，弄清这次实验允许哪段数据丢失。</p>
+<p><strong>本期范围</strong> 北京时间 12 月 25 日归档，收录 22 篇新作，回读 0 篇。超分重建 4 篇、目标检测和追踪 4 篇、智能体 3 篇、大模型 3 篇、强化学习 3 篇、食品 + AI 0 篇、AI + 天文 4 篇、主流文章 1 篇。各栏收录均为新作，回读均为 0。超分栏区分频谱估计和图像复原；天文栏包括自动光谱匹配这一非神经网络对照，也查了巡天图像、光变曲线和暂现源，未选到以光变或暂现源自动分类为主要贡献的合适新作。</p>
+<p><strong>批次核对</strong> arXiv 的 14 个主查列表均标注 2026-12-24（周四），对应美东 12 月 24 日 20:00 公告、北京时间 12 月 25 日 09:00。官方假日表列的是美东 12 月 25 日，本期取已公开的周四批次。主查列表剔除替换稿、合并交叉收录后有 750 个独立编号。另查信号处理等 5 个列表，从 eess.SP 补入 1 篇频谱超分论文。按编号和规范化题名与往期去重；每张卡的 UTC 时间是 v1 提交时间，不是公告时间。</p></details>
+        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button><a class="saved-nav" href="../library.html?saved=1">我的待读 ↗</a></div>
+
+    <section class="issue-section" data-topic="reconstruction" id="reconstruction" tabindex="-1" aria-labelledby="reconstruction-title">
+      <div class="section-banner">
+        <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
+        <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
+      <img src="../assets/previews/topics/reconstruction-360-1399aa3e1b86.webp" srcset="../assets/previews/topics/reconstruction-360-1399aa3e1b86.webp 360w, ../assets/previews/topics/reconstruction-720-1399aa3e1b86.webp 720w, ../assets/previews/topics/reconstruction-960-1399aa3e1b86.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper" id="paper-182855ad37ca" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✦</span> 超分重建</span>
+    <h3>通过低秩 Hankel–Toeplitz 矩阵分解实现快速且有理论保证的频谱超分辨率</h3>
+    <p class="paper-title-en" lang="en">Fast and Provable Spectral Super-Resolution via Low-Rank Hankel-Toeplitz Matrix Factorization</p>
+    <p class="paper-takeaway">从残缺的一维波形恢复谱线的位置和强度，区别于提升遥感影像的空间分辨率。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-182855ad37ca" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Xunmeng Wu</span> · <span class="credit-item">Zai Yang</span> · <span class="credit-item">Jian-Feng Cai</span> · <span class="credit-item">Zongben Xu</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">原文署名页未注明四位作者的单位</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.39089v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">从缺采样的叠加波形中分辨相近频率。HTGD 利用无阻尼结构减少计算，在非相干性和样本量满足条件时有收敛保证。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">HTGD uses undamped structure to resolve frequencies from incomplete samples, with a convergence guarantee under incoherence and sample-size conditions.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Spectral super-resolution aims to estimate the frequencies and amplitudes of a few complex sinusoids from a subset of equispaced samples of their superposition. Existing methods often suffer from high computational costs or fail to exploit the undamped structure of complex sinusoids. In this paper, we propose a low-rank factorization model for a positive semidefinite block matrix with Hankel and Toeplitz submatrices that fully exploits the underlying signal structure. To solve the resulting nonconvex optimization problem, we develop a fast projected gradient descent algorithm, termed HTGD, with a tailored initialization. Under incoherence and suitable sample size conditions, we prove that HTGD converges linearly to the true signal with high probability. Extensive numerical experiments demonstrate the effectiveness and computational efficiency of HTGD.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">频谱超分辨率旨在从少数复正弦波叠加信号的部分等间隔采样点中，估计这些正弦波的频率和振幅。现有方法往往计算代价高，或者没有利用复正弦波的无阻尼结构。本文针对含有 Hankel 和 Toeplitz 子矩阵的半正定分块矩阵，提出一种低秩分解模型，充分利用信号的内在结构。为求解由此产生的非凸优化问题，我们开发了采用专门初始化的快速投影梯度下降算法 HTGD。我们证明，在非相干性和适当样本量条件下，HTGD 以高概率线性收敛到真实信号。大量数值实验展示了 HTGD 的有效性与计算效率。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.39089v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.39089v1#page=13">Fig. 1 · 第 13 页</a> 频率有间隔时，白色成功区怎样随采样量变化。 <a href="https://arxiv.org/pdf/2612.39089v1#page=14">Fig. 2 · 第 14 页</a> 取消频率间隔限制后，比较各方法的恢复成功区。 <a href="https://arxiv.org/pdf/2612.39089v1#page=14">Fig. 3 · 第 14 页</a> 分别增加信号长度和稀疏度，比较运行时间。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>把两种结构约束放入同一个低秩模型，用专门的初值启动投影梯度下降。</dd></div>
+      <div><dt>局限</dt><dd>理论保证有信号结构与采样条件，不能直接外推到有衰减的振荡或任意噪声水平。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.39089v1">arXiv v1</a> · 提交 2026-12-23 13:30:56 UTC</p>
+    </details>
+  </article>
+<article class="paper" id="paper-2ca3ffbd4617" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✦</span> 超分重建</span>
+    <h3>TECU-Net：通过目标时刻事件条件与颜色解混重建曝光期间的图像</h3>
+    <p class="paper-title-en" lang="en">TECU-Net: Target-Time Event Conditioning and Color Unmixing for Intra-Exposure Image Reconstruction</p>
+    <p class="paper-takeaway">指定曝光期间的一个时刻，恢复那一刻的位置和颜色，尤其关注运动边界。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-2ca3ffbd4617" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Xingzhen Song</span> · <span class="credit-item">Chun Xie</span> · <span class="credit-item">Qingyu Wang</span> · <span class="credit-item">Kaihang Zhang</span> · <span class="credit-item">Masato Tsukada</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">筑波大学系统信息工程研究生院</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.39141v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">一张模糊照片加上事件流，重建曝光中的指定瞬间。246.5 万参数模型在 GoPro 和 HighREV 上分别达到 33.26 和 35.18 dB RGB PSNR。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Given a blurry frame and events, a 2.465M-parameter model recovers a chosen instant at 33.26 dB RGB PSNR on GoPro and 35.18 dB on HighREV.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Event-based intra-exposure image reconstruction aims to recover sharp RGB images at arbitrary times within the exposure interval from a single motion-blurred RGB image and its corresponding event stream. Existing methods use temporal information from events to model motion during exposure, but aggregating event features across time can obscure the spatial displacements between each temporal bin and the target time. Color mixing can also persist near motion boundaries in the reconstructed frames. To address these issues, we propose the Target-Time Event Conditioning and Unmixing Network (TECU-Net), which incorporates target-time event conditioning and motion-guided color unmixing. TECU-Net aligns event features from each temporal bin to the target time and encodes the corresponding sampling offsets. Together, the aligned features and encoded offsets form a motion context that captures both the scene structure at the target time and how it moves throughout the exposure. This context guides spatial and local frequency-domain processing to address spatially varying motion blur. The color unmixing module uses the same motion context to adaptively sample colors from the blurred image and recombine them using signed weights to suppress unwanted color contributions. With 2.465 M parameters, TECU-Net achieves RGB PSNRs of 33.26 dB on GoPro and 35.18 dB on HighREV. Our code repository is available at https://github.com/shigureyoumei/TECU-Net.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">基于事件的曝光内图像重建，旨在从一张运动模糊的 RGB 图及其对应事件流中，恢复曝光区间内任意时刻的清晰 RGB 图。已有方法利用事件的时间信息建模曝光期间的运动，但跨时间聚合事件特征可能掩盖每个时间分箱与目标时刻间的空间位移。重建帧的运动边界附近还可能残留混色。为解决这些问题，我们提出目标时刻事件条件与解混网络（TECU-Net），结合目标时刻事件条件和运动引导的颜色解混。TECU-Net 把每个时间分箱的事件特征对齐到目标时刻，并编码相应采样偏移。对齐后的特征与编码偏移共同构成运动上下文，既捕捉目标时刻的场景结构，也描述整个曝光期间的运动。该上下文引导空间域及局部频域处理，以应对随空间变化的运动模糊。颜色解混模块用同一运动上下文自适应地从模糊图像采样颜色，并用有正有负的权重重新组合，抑制不需要的颜色贡献。TECU-Net 有 246.5 万个参数，在 GoPro 和 HighREV 上的 RGB PSNR 分别为 33.26 dB 和 35.18 dB。代码仓库见 https://github.com/shigureyoumei/TECU-Net。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.39141v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.39141v1#page=1">Fig. 1 · 第 1 页</a> 同一次曝光内，事件如何帮助恢复多个时刻的图像。 <a href="https://arxiv.org/pdf/2612.39141v1#page=3">Fig. 2 · 第 3 页</a> 从模糊帧和事件到清晰输出的网络流程。 <a href="https://arxiv.org/pdf/2612.39141v1#page=4">Fig. 3 · 第 4 页</a> 目标时刻运动上下文编码与空间、频域处理模块。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>先对齐每个时间段的事件，再保留位移信息；解混时允许负权重抵消串入的颜色。</dd></div>
+      <div><dt>局限</dt><dd>需要时间同步的事件流。仅有普通 RGB 视频时，不能直接复现这一输入条件。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.39141v1">arXiv v1</a> · 提交 2026-12-23 13:59:32 UTC</p>
+    </details>
+  </article>
+<article class="paper" id="paper-47d235de5859" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✦</span> 超分重建</span>
+    <h3>DCSTD：以退化为条件，蒸馏跨尺度变化进行遥感图像去雾</h3>
+    <p class="paper-title-en" lang="en">DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing</p>
+    <p class="paper-takeaway">让轻量网络学会在去雾时保留不同尺度下的地物结构。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-47d235de5859" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Zitong Wang<sup>[1]</sup></span> · <span class="credit-item">Jiahui Li<sup>[2]</sup></span> · <span class="credit-item">Xiulai Li<sup>[1]</sup></span> · <span class="credit-item">Chengchao Wang<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 海南大学</span> · <span class="credit-item"><sup>[2]</sup> 海南科技职业大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38717v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">学生网络学习相邻尺度间的响应差异。浓雾 DHID 与薄雾 LHID 上的 PSNR 分别为 22.45 和 25.63 dB。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">A student learns changes between adjacent feature scales, reaching 22.45 dB PSNR on dense-haze DHID and 25.63 dB on light-haze LHID.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Remote sensing images acquired under hazy atmospheric conditions often exhibit reduced contrast, color distortion, and weakened spatial details. Compact dehazing networks are attractive for deployment, but their reduced capacity can limit the preservation of structural information. This paper presents Degradation-Conditioned Scale-Transition Distillation (DCSTD), a teacher-student framework for remote sensing image dehazing. A Res2Net-based teacher guides a lightweight encoder-decoder student through normalized transitions between adjacent feature scales. Specifically, each feature tensor is converted into a channel-aggregated activation-energy map, spatially standardized, and differenced from the upsampled map at the adjacent coarser scale. To improve robustness to varying haze strengths, a stochastic atmospheric-scattering-inspired generator creates multiple degraded views from the same clear training image, and a cross-view consistency objective regularizes the student&#39;s scale-transition descriptors. The student is jointly optimized using paired reconstruction, cross-scale transition distillation, and multi-degradation consistency losses. Experimental results on both DHID and LHID demonstrate encouraging performance.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">有雾时采集的遥感图像常出现对比度降低、颜色失真与空间细节减弱。紧凑型去雾网络便于部署，但容量降低可能限制结构信息的保留。本文提出退化条件尺度过渡蒸馏（DCSTD），一个用于遥感图像去雾的师生框架。基于 Res2Net 的教师通过相邻特征尺度之间的归一化变化，指导轻量编码器－解码器学生。具体而言，将每个特征张量沿通道聚合成激活能量图，在空间上标准化，再与相邻较粗尺度上采样后的图作差。为提高对不同雾浓度的鲁棒性，受大气散射启发的随机生成器从同一张清晰训练图生成多个退化视图，跨视图一致性目标对学生的尺度过渡描述符施加正则约束。学生通过配对重建、跨尺度过渡蒸馏和多退化一致性损失联合优化。DHID 和 LHID 上的实验均取得了令人鼓舞的结果。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38717v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.38717v1#page=5">Fig. 1 · 第 5 页</a> 教师、轻量学生和深度卷积残差单元。 <a href="https://arxiv.org/pdf/2612.38717v1#page=10">Fig. 2 · 第 10 页</a> 在 DHID 浓雾样本上对照去雾输出与真值。 <a href="https://arxiv.org/pdf/2612.38717v1#page=11">Fig. 3 · 第 11 页</a> 在 LHID 薄雾样本上对照色彩与纹理。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>不直接复制教师全部特征，而是比较粗细两层的能量差，再用同一场景的不同雾浓度约束结果。</dd></div>
+      <div><dt>局限</dt><dd>表 1 中两个数据集上的 LPIPS 都不及 R2R，像素保真度提高并不意味着感知指标同步提升。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38717v1">arXiv v1</a> · 提交 2026-12-23 09:43:50 UTC</p>
+    </details>
+  </article>
+<article class="paper" id="paper-6c7493a675ca" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✦</span> 超分重建</span>
+    <h3>基于总深度变分的变分成像：用于逆问题的通用正则项</h3>
+    <p class="paper-title-en" lang="en">Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems</p>
+    <p class="paper-takeaway">把图像先验与测量过程分开，换设备时可以保留同一个能量模型。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-6c7493a675ca" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Johannes Hertrich<sup>[1]</sup></span> · <span class="credit-item">Erich Kobler<sup>[2,3]</sup></span> · <span class="credit-item">Lisa Krimbacher<sup>[2]</sup></span> · <span class="credit-item">Sebastian Neumayer<sup>[4]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 哥廷根大学计算机科学研究所</span> · <span class="credit-item"><sup>[2]</sup> 林茨约翰内斯·开普勒大学机器学习研究所</span> · <span class="credit-item"><sup>[3]</sup> 该校 LIT AI Lab、虚拟形态学系、Medical AI 临床研究所</span> · <span class="credit-item"><sup>[4]</sup> 开姆尼茨工业大学数学系</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.39524v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">只用去噪训练 100 万至 200 万参数的显式先验，替换数据项即可用于 MRI、CT 和非线性成像。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">A 1–2M-parameter explicit prior learned on denoising transfers to MRI, CT and nonlinear imaging by changing the data term and tuning two scalars.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Recent reconstruction foundation models such as RAM solve many inverse problems with one feed-forward network, but their objective is implicit and tied to the training operators. Explicit learned regularizers work with any forward model but have lagged behind in performance. We close this gap by extending total deep variation (TDV) to a noise-conditioned smooth energy model and train it on denoising alone with a bilevel scheme. It can be applied to any inverse problem by plugging in the corresponding data term and fitting two scalar hyperparameters, namely the noise level $σ$ and the regularization strength $λ$. With just 1-2M parameters, it is competitive on image restoration tasks, and clearly outperforms recent plug-and-play and end-to-end models on MRI, CT and non-linear problems. Moreover, fine-tuning on noisy measurements with a SURE-based loss improves performance further.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">RAM 等近期重建基础模型用一个前馈网络求解许多逆问题，但其目标函数是隐式的，并与训练算子绑定。显式学习的正则项能配合任意前向模型，却一直在性能上落后。我们将总深度变分（TDV）扩展为以噪声为条件的平滑能量模型，用双层方案仅在去噪任务上训练，从而弥合这一差距。只需插入相应数据项并拟合噪声水平 σ 与正则化强度 λ 两个标量超参数，就可应用到任意逆问题。模型仅有 100 万至 200 万参数，在图像复原任务上具有竞争力，在 MRI、CT 和非线性问题上明显优于近期即插即用及端到端模型。此外，用基于 SURE 的损失在含噪测量上微调能进一步提升性能。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.39524v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.39524v1#page=1">Fig. 1 · 第 1 页</a> 去噪训练的 TDV 与大模型 RAM 跨任务比较。 <a href="https://arxiv.org/pdf/2612.39524v1#page=7">Fig. 2 · 第 7 页</a> 线性逆问题的重建细节、局部放大与 PSNR。 <a href="https://arxiv.org/pdf/2612.39524v1#page=8">Fig. 3 · 第 8 页</a> 非线性叠层成像中复图像的振幅和相位。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>只训练去噪，重建时再把相应成像方程放进显式优化目标。</dd></div>
+      <div><dt>局限</dt><dd>需要知道前向模型并选择两个超参数；参数量小不等于迭代求解比一次前馈快。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.39524v1">arXiv v1</a> · 提交 2026-12-23 17:07:48 UTC</p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="detection-tracking" id="detection-tracking" tabindex="-1" aria-labelledby="detection-tracking-title">
+      <div class="section-banner">
+        <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
+        <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
+      <img src="../assets/previews/topics/detection-tracking-360-76d0dd743532.webp" srcset="../assets/previews/topics/detection-tracking-360-76d0dd743532.webp 360w, ../assets/previews/topics/detection-tracking-720-76d0dd743532.webp 720w, ../assets/previews/topics/detection-tracking-960-76d0dd743532.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper" id="paper-04e146b4ccde" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◎</span> 目标检测和追踪</span>
+    <h3>QIRTrack：单目标跟踪中的质量与身份分路决策</h3>
+    <p class="paper-title-en" lang="en">QIRTrack: Quality-Identity Routing for Single Object Tracking</p>
+    <p class="paper-takeaway">处理框稳稳套在物体上、却早已跟错对象的情形。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-04e146b4ccde" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38290v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：高置信漂移被发现并纠正前后的框与信号。">
+        <img src="../assets/previews/figures/2612.38290v1/fig-3-560-81e70d7ea805.webp" alt="高置信漂移被发现并纠正前后的框与信号。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 高置信漂移被发现并纠正前后的框与信号。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yuanxi Dong</span> · <span class="credit-item">Chujie Wang</span> · <span class="credit-item">Shenghua Fan</span> · <span class="credit-item">Xi Chen</span> · <span class="credit-item">Chu He</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">武汉大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38290v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">把框的位置质量与目标身份分开判断。在 LaSOT 的固定高置信漂移事件中，ARTrackV2-B256 的错误帧数减少 18.22%。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Separating box quality from identity cuts erroneous frames by 18.22% within fixed confident-drift events on LaSOT with ARTrackV2-B256.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Single object tracking localises a specified target throughout a video. Yet trackers can remain confident during persistent localisation errors, termed confident drift. Existing vision language trackers may trigger semantic intervention too late. Moreover, combining localisation quality and identity evidence into a single confidence score can conceal their informative agreement and conflict. To address these issues, we propose QIRTrack, a selective external verification and recovery framework for mitigating confident drift. It comprises two complementary components: a Bounding Box Quality Predictor (BQP), which estimates localisation quality from visual features, causal trajectories and box geometry to determine when semantic verification is needed; and a Quadrant-based Intervention Controller (QIC), which organises quality estimates and multimodal large language model identity judgements into four quadrants, exploiting their agreement and conflict to guide recovery. Candidate verification guards state updates, while a protected identity codebook maintains reliable historical references for future checks. Experiments across three benchmarks and three trackers show improved tracking accuracy and reduced confident drift, with 18.22% fewer error frames within fixed confident drift events on LaSOT with ARTrackV2-B256.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">单目标跟踪需要在整段视频中定位指定目标。然而，跟踪器在持续定位错误时仍可能保持自信，这称为高置信漂移。现有视觉语言跟踪器可能太晚才触发语义干预。此外，把定位质量和身份线索合成单个置信分数，会掩盖二者一致或冲突所提供的信息。为解决这些问题，我们提出 QIRTrack，一套用于减轻高置信漂移的选择性外部核验与恢复框架。它包含两个互补组件：边界框质量预测器（BQP）根据视觉特征、截至当前的轨迹与框的几何信息估计定位质量，决定何时需要语义核验；象限干预控制器（QIC）将质量估计与多模态大语言模型的身份判断组成四个象限，利用二者的一致和冲突引导恢复。候选核验为状态更新把关，受保护的身份码本为未来检查保留可靠的历史参照。在三个基准和三种跟踪器上的实验显示，跟踪精度提高、高置信漂移减少。在 LaSOT 上配合 ARTrackV2-B256 时，固定高置信漂移事件内的错误帧减少 18.22%。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38290v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38290v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：不同跟踪器何时介入语义判断。">
+        <img src="../assets/previews/figures/2612.38290v1/fig-1-560-149c1e14b998.webp" alt="不同跟踪器何时介入语义判断。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 不同跟踪器何时介入语义判断。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38290v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：四个象限如何决定细调、恢复和复核。">
+        <img src="../assets/previews/figures/2612.38290v1/fig-2-560-62072acd20e6.webp" alt="四个象限如何决定细调、恢复和复核。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 四个象限如何决定细调、恢复和复核。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>把何时调用大模型和核验后如何恢复分开处理，未经确认的候选不直接写入历史。</dd></div>
+      <div><dt>局限</dt><dd>18.22% 是特定漂移事件中的错误帧降幅，不是全视频准确率增幅；还需计入多模态核验的延迟。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38290v1">arXiv v1</a> · 提交 2026-12-23 04:20:37 UTC · <a href="https://arxiv.org/pdf/2612.38290v1#page=2">Fig. 1 · 第 2 页</a> · <a href="https://arxiv.org/pdf/2612.38290v1#page=3">Fig. 2 · 第 3 页</a> · <a href="https://arxiv.org/pdf/2612.38290v1#page=8">Fig. 3 · 第 8 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </details>
+  </article>
+<article class="paper" id="paper-52868b74fe64" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◎</span> 目标检测和追踪</span>
+    <h3>STS-CD：无人机跟踪中的时空语义因果去混杂</h3>
+    <p class="paper-title-en" lang="en">STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking</p>
+    <p class="paper-takeaway">区分眼前的相似物体和过去写错的跟踪记录，避免同一错误不断延续。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-52868b74fe64" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38222v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：相似干扰出现后，视觉相关性与语义判断如何失效。">
+        <img src="../assets/previews/figures/2612.38222v1/fig-1-560-c7d14b92baee.webp" alt="相似干扰出现后，视觉相关性与语义判断如何失效。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 相似干扰出现后，视觉相关性与语义判断如何失效。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Rui Yao<sup>[1,2,3]</sup></span> · <span class="credit-item">Qiuli Fan<sup>[1,2,3]</sup></span> · <span class="credit-item">Hancheng Zhu<sup>[1,2,3]</sup></span> · <span class="credit-item">Kunyang Sun<sup>[1,2,3]</sup></span> · <span class="credit-item">Xixi Li<sup>[1,2,3]</sup></span> · <span class="credit-item">Jiaqi Zhao<sup>[1,2,3]</sup></span> · <span class="credit-item">Yong Zhou<sup>[1,2,3]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 中国矿业大学计算机科学与技术学院／人工智能学院</span> · <span class="credit-item"><sup>[2]</sup> 矿山数字化教育部工程研究中心</span> · <span class="credit-item"><sup>[3]</sup> 江苏省地下空间智能感知与应急物联网产业技术工程中心</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38222v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">当前帧用空间校准排除同类干扰，历史状态用解耦提示抑制错误累积。在 DTB70、UAVDT、VisDrone 和 UAV123 上平均精度为 89.3%，平均成功率为 68.6%。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Spatial calibration addresses current distractors while decoupled prompts limit error accumulation in memory. Average precision and success are 89.3% and 68.6% across DTB70, UAVDT, VisDrone and UAV123.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">In Unmanned Aerial Vehicle (UAV) object tracking, similar distractors, complex backgrounds, and target appearance variations can cause models to produce semantically correct but identity-incorrect matches, leading to target switching and persistent drift. Existing methods primarily rely on visual correlations between templates and search regions for target matching, making it difficult to consistently preserve target instance identity when visual evidence is weak and similar candidates are present. This paper revisits identity confusion in UAV tracking from a causal perspective and proposes a Spatio-Temporal Semantic Causal Deconfounding framework (STS-CD). We construct a causal graph to characterize how current-frame confounders affect target identity preservation and analyze the temporal propagation of residual non-target information in historical states. Based on this analysis, we propose a Spatially Calibrated Semantic Module (SCSM), which constructs a spatially calibrated semantic mediator to reduce the influence of non-target information. We also design a Causal Decoupling Prompt Generator (CDPG) to mitigate the accumulation of residual non-target information in historical representations. Experiments on multiple UAV tracking benchmarks demonstrate that STS-CD achieves competitive performance and improves robustness to similar distractors.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">在无人机目标跟踪中，相似干扰物、复杂背景与目标外观变化会让模型产生语义正确但身份错误的匹配，导致目标切换和持续漂移。现有方法主要依靠模板与搜索区域之间的视觉相关性匹配目标，视觉证据薄弱且存在相似候选时，很难持续保持目标实例身份。本文从因果角度重新审视无人机跟踪的身份混淆问题，提出时空语义因果去混杂框架（STS-CD）。我们构建因果图，描述当前帧混杂因素如何影响目标身份保持，并分析历史状态中残留非目标信息的时间传播。基于该分析，我们提出空间校准语义模块（SCSM），构造经空间校准的语义中介，以减轻非目标信息的影响。我们还设计了因果解耦提示生成器（CDPG），减少历史表示中残余非目标信息的累积。多个无人机跟踪基准的实验表明，STS-CD 性能具有竞争力，对相似干扰物的鲁棒性有所提高。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38222v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38222v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：单帧匹配的混杂因素和目标身份因果图。">
+        <img src="../assets/previews/figures/2612.38222v1/fig-2-560-2eaf2441ca82.webp" alt="单帧匹配的混杂因素和目标身份因果图。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 单帧匹配的混杂因素和目标身份因果图。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38222v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：空间校准与历史提示如何接入跟踪器。">
+        <img src="../assets/previews/figures/2612.38222v1/fig-3-560-6a723da4340c.webp" alt="空间校准与历史提示如何接入跟踪器。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 空间校准与历史提示如何接入跟踪器。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>把当前帧的空间校准和历史提示的更新分别建模，针对两类干扰设置不同模块。</dd></div>
+      <div><dt>局限</dt><dd>因果图依赖对混杂路径的假设。基准精度的变化还不足以单独验证每条因果路径。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38222v1">arXiv v1</a> · 提交 2026-12-23 03:10:14 UTC · <a href="https://arxiv.org/pdf/2612.38222v1#page=1">Fig. 1 · 第 1 页</a> · <a href="https://arxiv.org/pdf/2612.38222v1#page=2">Fig. 2 · 第 2 页</a> · <a href="https://arxiv.org/pdf/2612.38222v1#page=3">Fig. 3 · 第 3 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </details>
+  </article>
+<article class="paper" id="paper-3cc7cccc7fe0" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◎</span> 目标检测和追踪</span>
+    <h3>CoastWM：面向可见光与热红外跟踪的跨模态中断感知时空世界模型</h3>
+    <p class="paper-title-en" lang="en">CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking</p>
+    <p class="paper-takeaway">在两台相机都看不见目标时估计其可能位置，画面恢复后重新搜索。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-3cc7cccc7fe0" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Hongrui Liang<sup>[1]</sup></span> · <span class="credit-item">Yunfeng Yan<sup>[2]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 浙江大学控制科学与工程学院</span> · <span class="credit-item"><sup>[2]</sup> 浙江大学电气工程学院</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.39117v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">可见光和热红外同时中断时，用此前短序列外推运动。作者在 LasHeR、零样本 VTUAV 和真实无人机片段上测试重新锁定能力。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">CoastWM predicts motion through simultaneous visible and thermal outages, tested on LasHeR, zero-shot VTUAV and real UAV clips.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Dual-modality tracking over visible and thermal infrared imagery relies on current-frame appearance matching and therefore loses targets during prolonged simultaneous outages. To bridge such outages, we propose CoastWM, a 17.69M-parameter Cross-Modal Outage-Aware Spatiotemporal World Model pairing a frozen dual-modality observer with a learnable dynamics module. From a short observation history, CoastWM sequentially predicts optical flow, warps observer features via forward splatting to estimate relative 3D point maps, and generates future latent features. Differential template readout decodes these latent features into multi-step motion priors, followed by damped velocity extrapolation beyond the rollout horizon. During online inference, pixel-level self-detection, on-demand rollout, and anti-deadlock gating coordinate tracking, coasting, and relocking without external outage flags. Evaluations on LasHeR, zero-shot VTUAV sequences, and real-world unmanned aerial vehicle clips show that CoastWM outperforms larger Transformer trackers under dual-modality outages while preserving clean-sequence accuracy at low rollout overhead. The project page, code, and pretrained models are available at https://liang208263769-bit.github.io/CoastWM.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">可见光与热红外双模态跟踪依赖当前帧的外观匹配，因而会在两路同时长时间中断时丢失目标。为跨过这类中断，我们提出 CoastWM，一个含 1769 万参数的跨模态中断感知时空世界模型，将冻结的双模态观测器与可学习的动力学模块配对。从一段短观测历史出发，CoastWM 依次预测光流，通过前向投射变换观测器特征以估计相对三维点图，再生成未来潜特征。差分模板读出将这些潜特征解码为多步运动先验，超过推演时域后改用阻尼速度外推。在线推理时，像素级自检测、按需推演与防死锁门控共同协调跟踪、惯性滑行和重新锁定，不需要外部中断标记。在 LasHeR、零样本 VTUAV 序列和真实无人机视频片段上的评估表明，双模态中断时 CoastWM 优于更大的 Transformer 跟踪器，同时以较小推演开销保持正常序列的精度。项目页、代码和预训练模型见 https://liang208263769-bit.github.io/CoastWM。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.39117v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.39117v1#page=1">Fig. 1 · 第 1 页</a> 强光、暗光与遮挡等情形下双模态跟踪失效的例子。 <a href="https://arxiv.org/pdf/2612.39117v1#page=3">Fig. 2 · 第 3 页</a> 冻结观测器与可训练动力学模型如何衔接。 <a href="https://arxiv.org/pdf/2612.39117v1#page=4">Fig. 3 · 第 4 页</a> 门控在跟踪、预测和重新锁定间的切换时间线。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>按需切换视觉匹配与动力学预测，不要求设备额外提供中断标记。</dd></div>
+      <div><dt>局限</dt><dd>超出学习到的预测时域后依赖速度外推；目标恰在遮挡中急转时，历史轨迹提供的线索可能不足。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.39117v1">arXiv v1</a> · 提交 2026-12-23 13:48:40 UTC</p>
+    </details>
+  </article>
+<article class="paper" id="paper-8d582ff97b18" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◎</span> 目标检测和追踪</span>
+    <h3>AlignDet：用于高交并比目标检测的自适应几何对齐</h3>
+    <p class="paper-title-en" lang="en">AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection</p>
+    <p class="paper-takeaway">重点修正已经检出、但边界不够贴合物体的框。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-8d582ff97b18" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yihao Yang<sup>[1,2]</sup></span> · <span class="credit-item">Shuxiao Li<sup>[1,2]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 中国科学院自动化研究所</span> · <span class="credit-item"><sup>[2]</sup> 中国科学院大学人工智能学院</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.39426v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">按候选框的尺度和几何形状分配回归专家。COCO val2017 的 AP75 从 41.4% 升到 48.1%，大目标收益尤其明显。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Routing proposals to specialized regressors lifts COCO val2017 AP75 from 41.4% to 48.1%, with particularly strong gains for large objects.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">High-precision object localization remains challenging for two-stage detectors: on MS COCO, a 12-epoch Cascade R-CNN baseline reaches 57.0% AP50 but only 41.4% AP75, reflecting a persistent gap under strict localization criteria. We attribute this bottleneck to two structural limitations: (i) cross-scale feature misalignment in the detection neck, where element-wise fusion cannot reconcile mismatched semantic abstraction and spatial localization demands across object scales; and (ii) scale-insensitive cascade heads that apply a single regression pathway to all proposals regardless of scale or geometry. To address these limitations, we propose AlignDet, a two-stage detector coupling an attention-enhanced feature pyramid with a scale-adaptive cascade head. An adaptive parallel attention network (APAN) integrates parallel channel-spatial attention to recalibrate cross-scale feature fusion, enhancing spatial localization fidelity while preserving semantic richness. A cascade experts refinement head (CERHead) replaces the final-stage regressor with a dynamic mixture-of-experts module, where a lightweight gating network routes each proposal to a specialized expert branch for scale-adaptive bounding-box refinement, and a mean-probability load-balancing loss prevents expert collapse. Experiments on MS COCO, PASCAL VOC, and DIOR show consistent gains under the 12-epoch (1x) schedule: on COCO val2017, AlignDet achieves 43.6% AP and 48.1% AP75, outperforming the baseline (38.2% AP, 41.4% AP75) by +5.4 AP and +6.7 AP75, with +11.3 APL; it also improves PASCAL VOC mAP from 77.5% to 80.5% and DIOR AP50 from 77.8% to 82.3%. Ablations, including a capacity-matched control and scale-wise error analysis, indicate these gains stem from scale-adaptive feature alignment and localization refinement rather than increased model capacity alone.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">高精度目标定位对两阶段检测器仍是挑战：在 MS COCO 上，训练 12 轮的 Cascade R-CNN 基线 AP50 达 57.0%，AP75 却只有 41.4%，反映了严格定位标准下持续存在的差距。我们把瓶颈归于两个结构性限制：（一）检测颈部跨尺度特征错位，逐元素融合无法协调不同尺度目标对语义抽象和空间定位的不同要求；（二）不感知尺度的级联头对所有候选框使用同一条回归路径，不考虑尺度或几何形状。为此，我们提出两阶段检测器 AlignDet，将注意力增强的特征金字塔与尺度自适应级联头结合。自适应并行注意力网络（APAN）整合并行通道和空间注意力，重新校准跨尺度特征融合，在保留丰富语义的同时改善空间定位保真度。级联专家细化头（CERHead）以动态混合专家模块替换末阶段回归器，由轻量门控网络将每个候选框分配给专门的专家分支，进行尺度自适应框细化，并以平均概率负载均衡损失防止专家坍缩。在 MS COCO、PASCAL VOC 和 DIOR 上，12 轮（1×）训练都带来稳定收益：COCO val2017 上的 AP 和 AP75 分别为 43.6% 和 48.1%，比基线的 38.2% 和 41.4% 高 5.4 和 6.7 个百分点，大目标 AP 提高 11.3 个百分点；PASCAL VOC mAP 从 77.5% 提升到 80.5%，DIOR AP50 从 77.8% 提升到 82.3%。包括容量匹配对照和按尺度误差分析在内的消融研究表明，这些收益来自尺度自适应特征对齐及定位细化，而不只是模型容量增加。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.39426v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.39426v1#page=2">Fig. 1 · 第 2 页</a> 逐渐收紧 IoU 门槛后各检测器的 AP 差距。 <a href="https://arxiv.org/pdf/2612.39426v1#page=5">Fig. 2 · 第 5 页</a> 从骨干网络到专家回归头的整体流程。 <a href="https://arxiv.org/pdf/2612.39426v1#page=6">Fig. 3 · 第 6 页</a> 并行通道与空间注意力如何校准特征金字塔。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>融合特征时校准空间和通道响应，回归时再依候选几何分配专家，并设置等容量对照。</dd></div>
+      <div><dt>局限</dt><dd>大目标 AP 的增幅不能代表密集小目标表现，短训练日程下的优势也需要更长训练对照。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.39426v1">arXiv v1</a> · 提交 2026-12-23 16:11:00 UTC</p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="agents" id="agents" tabindex="-1" aria-labelledby="agents-title">
+      <div class="section-banner">
+        <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
+        <div class="section-art art-motion" data-character="agents" aria-hidden="true">
+      <img src="../assets/previews/topics/agents-360-01c6047d9ae7.webp" srcset="../assets/previews/topics/agents-360-01c6047d9ae7.webp 360w, ../assets/previews/topics/agents-720-01c6047d9ae7.webp 720w, ../assets/previews/topics/agents-960-01c6047d9ae7.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper" id="paper-985a99ec42c9" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◇</span> 智能体</span>
+    <h3>SMASH：从智能体会话超图构建结构化记忆</h3>
+    <p class="paper-title-en" lang="en">SMASH: Structured Memory from Agent Session Hypergraphs</p>
+    <p class="paper-takeaway">让智能体找得到旧证据，又能在前提失效时停止照旧操作。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-985a99ec42c9" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38062v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：从共享来源追溯会话，并隐去前提已失效的结论。">
+        <img src="../assets/previews/figures/2612.38062v1/fig-1-560-e4aa9df73633.webp" alt="从共享来源追溯会话，并隐去前提已失效的结论。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 从共享来源追溯会话，并隐去前提已失效的结论。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yi Lin<sup>[1,2]</sup></span> · <span class="credit-item">Guanye Li<sup>[1,3]</sup></span> · <span class="credit-item">Hanyuan Zhu<sup>[1]</sup></span> · <span class="credit-item">Kuai Fang<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> GauzMem</span> · <span class="credit-item"><sup>[2]</sup> 西安电子科技大学</span> · <span class="credit-item"><sup>[3]</sup> 中山大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38062v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">沿工具调用关系找回压缩前的证据，再根据跨会话依赖限制写入。模拟代码定位 F1 从 34.83% 提高到 47.39%。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Tracing tool dependencies recovers compressed evidence and guards later writes. Simulated code-localization F1 rises from 34.83% to 47.39%.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interaction logs offer a natural structure for both challenges. We introduce SMASH (Structured Memory from Agent Session Hypergraphs), layering intra-session execution hyperedges and cross-session dependency links directly above unmodified session logs without external embeddings. Within sessions, SMASH traces invocation hyperedges backward across compaction checkpoints to recover decision-relevant observations while distinguishing prior observations from concurrently issued tool calls. Across sessions, SMASH separates read-time disclosure from task-scoped write authorization, withholding unsupported conclusions and blocking writes linked to invalidated procedures regardless of tool-call order -- a guarantee mechanized in Lean 4 under fixed dependencies and call attribution. We evaluate both mechanisms separately across benchmarks and jointly in controlled simulations, as existing benchmarks rarely combine context compaction during tool execution with cross-session state changes. On simulated compacted code-localization sessions (Repo-Compacted-SWE), execution-hyperedge traversal raises localization F1 by 12.56 percentage points over a checkpointed dataflow graph (47.39% vs. 34.83%). In dependency enforcement, closure withholding raises MEME v1.1 accuracy from 50.73% with row-level storage to 88.45%, task-scoped guarding cuts unsafe writes from 25/48 under call-scoped guarding to 0/48 in controlled replanning with gold dependencies (11-14/48 under frozen automated extraction), and the coupled system reaches 91.7% conformance (88/96) with zero unsafe writes on simulated Diary-Compacted-Guard.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">大语言模型（LLM）智能体日益依靠过去的经验指导当前决策，但关键的既往观测可能难以找回，后续变化也可能使先前条件失效。智能体交互日志为应对这两个问题提供了天然结构。我们提出 SMASH（从智能体会话超图构建结构化记忆），直接在未经修改的会话日志上叠加会话内执行超边与跨会话依赖链接，无需外部嵌入。在会话内，SMASH 跨越压缩检查点反向追溯调用超边，找回与决策有关的观测，并区分先前观测与同时发起的工具调用。在会话间，SMASH 将读取时披露的信息与任务范围内的写入授权分开，隐去缺乏支持的结论，无论调用顺序如何都阻止与失效流程相关的写入。在依赖和调用归属固定的条件下，这一保证已在 Lean 4 中形式化验证。由于现有基准很少同时包含工具执行期间的上下文压缩与跨会话状态变化，我们分别在多个基准上评估两种机制，并在受控模拟中联合评估。在模拟的压缩代码定位会话 Repo-Compacted-SWE 上，遍历执行超边使定位 F1 比带检查点的数据流图高 12.56 个百分点（47.39% 对 34.83%）。在依赖约束方面，按依赖闭包隐去信息将 MEME v1.1 准确率从逐行存储时的 50.73% 提升至 88.45%；在使用金标准依赖的受控重规划中，任务级防护将调用级防护下的 25/48 次不安全写入降至 0/48（使用冻结的自动提取器则为 11–14/48）。联合系统在模拟 Diary-Compacted-Guard 上合规率为 91.7%（88/96），没有不安全写入。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38062v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38062v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：日志、执行超边和跨会话依赖如何参与操作。">
+        <img src="../assets/previews/figures/2612.38062v1/fig-2-560-e8109ab8c416.webp" alt="日志、执行超边和跨会话依赖如何参与操作。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 日志、执行超边和跨会话依赖如何参与操作。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38062v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：对照写入时丢信息、无约束两两连接和超图构建。">
+        <img src="../assets/previews/figures/2612.38062v1/fig-3-560-adf0e06a58db.webp" alt="对照写入时丢信息、无约束两两连接和超图构建。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 对照写入时丢信息、无约束两两连接和超图构建。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>用执行超边区分同时发出的请求和已有的返回值，按整个任务而非单次调用决定能否写入。</dd></div>
+      <div><dt>局限</dt><dd>给定正确依赖时的零错误写入不能外推到自动提取依赖，后者仍有 11–14 次不安全写入。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38062v1">arXiv v1</a> · 提交 2026-12-22 23:44:50 UTC · <a href="https://arxiv.org/pdf/2612.38062v1#page=3">Fig. 1 · 第 3 页</a> · <a href="https://arxiv.org/pdf/2612.38062v1#page=6">Fig. 2 · 第 6 页</a> · <a href="https://arxiv.org/pdf/2612.38062v1#page=9">Fig. 3 · 第 9 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </details>
+  </article>
+<article class="paper" id="paper-da07e3daba68" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◇</span> 智能体</span>
+    <h3>有用的经验何时悄然失效：变化环境中智能体记忆的适用边界与选择性调整</h3>
+    <p class="paper-title-en" lang="en">When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments</p>
+    <p class="paper-takeaway">把规则确实变了的任务与仍沿用原规则的任务分开打分，检查智能体何时应该重新查证。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-da07e3daba68" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yunhao Liang<sup>[1,2]</sup></span> · <span class="credit-item">Li Meng<sup>[3]</sup></span> · <span class="credit-item">Shiwen Ni<sup>[4]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 中国科学院成都计算机应用研究所</span> · <span class="credit-item"><sup>[2]</sup> 中国科学院大学</span> · <span class="credit-item"><sup>[3]</sup> 四川农业大学</span> · <span class="credit-item"><sup>[4]</sup> 深圳理工大学人工智能研究机构（原文 Artificial Intelligence Research Institute）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38409v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">只改动一条规则，旧记忆就可能让智能体跳过查证。两个 RuleArena 测试组的变化目标均为 0/48，粗放改写又会破坏原本正确的条款。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">A local rule change drives stale-memory accuracy to 0/48 on changed targets in each RuleArena panel. Broad revisions can damage still-valid clauses.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">External memory cards help language model agents reuse verified domain rules and tool conventions without repeatedly inspecting large environments. Evolving deployments rarely stay stationary or reset completely; instead, they undergo local drift, where a specific policy clause, column coverage rule, or API argument contract shifts while neighboring rules stay valid. Across five controlled local drift panels spanning policy manuals (RuleArena-Tax, RuleArena-Airline-v2), SQL exploration (CLBench), and stateful enterprise APIs ($Δτ$-Bench) alongside four model families, we trace how a calibrated memory card becomes a silent liability. Reusing an unmodified card drops accuracy on changed targets to 0/48 on both RuleArena panels while suppressing manual checks, and yields plausible responses that corrupt persisted backend state in $Δτ$-Bench; unscoped edits swing to the opposite extreme, collapsing unaffected sibling and multi-clause slices to 0/36. Probing boundary discovery and automated updates exposes two core failure modes: coarse warnings either go ignored or waste hundreds of reads under unbroken memory compliance, while automated revisions from single episodes collapse into delta patches that drop stable clauses. Clause-bound triggers, coverage evidence, attributed feedback, complete scoped updates, and cards pairing explicit preconditions with concrete call signatures isolate drift cleanly across substrates and model scales.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">外部记忆卡帮助语言模型智能体复用已核实的领域规则和工具约定，而不必反复检查大型环境。持续演变的部署环境很少一直不变或完全重置，更常发生局部漂移：特定政策条款、列覆盖规则或 API 参数约定改变，而相邻规则仍有效。我们通过五组受控局部漂移实验和四个模型家族，追踪校准过的记忆卡如何悄然变成负担。实验覆盖政策手册（RuleArena-Tax、RuleArena-Airline-v2）、SQL 探索（CLBench）与有状态企业 API（Δτ-Bench）。复用未修改的卡片会减少手册核查，并让两个 RuleArena 组中已变化目标的准确率均降至 0/48；在 Δτ-Bench 中则生成看似合理、实际破坏后端持久状态的响应。不限定范围的修改走向另一极端，使未受影响的相邻规则和多条款子集成绩跌至 0/36。对边界发现和自动更新的探查揭示两种核心失效模式：粗粒度警告要么被忽略，要么浪费数百次读取而模型仍照搬记忆；从单次经历自动修订又容易退化成丢弃稳定条款的增量补丁。将触发条件绑定到具体条款、提供覆盖证据和可归因反馈、完整更新限定区域，以及在卡片中把明确前提与具体调用签名配对，可以在不同环境和模型规模上清晰隔离漂移。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38409v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.38409v1#page=2">Fig. 1 · 第 2 页</a> 以航空规则为例说明局部变化如何使旧卡失效。 <a href="https://arxiv.org/pdf/2612.38409v1#page=6">Fig. 2 · 第 6 页</a> 不同提醒方式对手册核查次数与边界发现的影响。 <a href="https://arxiv.org/pdf/2612.38409v1#page=7">Fig. 3 · 第 7 页</a> 从一次纠错经历更新记忆后，在留出任务上的迁移结果。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>同时测试更新不足和误改未变条款两类代价，把规则适用前提写到具体调用旁边。</dd></div>
+      <div><dt>局限</dt><dd>受控实验能定位单条规则变化的后果，多条政策同时变更时能否可靠归因仍待检验。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38409v1">arXiv v1</a> · 提交 2026-12-23 06:13:19 UTC</p>
+    </details>
+  </article>
+<article class="paper" id="paper-f97b769730d6" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">◇</span> 智能体</span>
+    <h3>IC²：用世界模型进行想象、比较与纠正，实现无人机目标图像导航</h3>
+    <p class="paper-title-en" lang="en">IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation</p>
+    <p class="paper-takeaway">从一张目的地照片规划飞行路径，让每次模拟都给出下一步修正方向。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-f97b769730d6" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Hong Hong<sup>[1,2]</sup></span> · <span class="credit-item">Feiyu Liao<sup>[1,2]</sup></span> · <span class="credit-item">Haitao Wang<sup>[1,2]</sup></span> · <span class="credit-item">Guowei Zou<sup>[1,2]</sup></span> · <span class="credit-item">Yukun Qian<sup>[1,2]</sup></span> · <span class="credit-item">Hejun Wu<sup>[1,2]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 中山大学计算机学院</span> · <span class="credit-item"><sup>[2]</sup> 广东省大数据分析与处理重点实验室</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38689v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">让无人机从预测终点画面和目标照片的差异中判断该往哪儿转。仿真中世界模型推演次数减少一个数量级以上。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">A drone infers directional corrections from the predicted and target views. Simulations require over an order of magnitude fewer world-model rollouts.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Aerial image-goal navigation requires a drone to fly to the location where a single goal image was taken. Existing world-model-based methods imagine the future views of many candidate trajectories, score each one against the goal image, and select the best. However, this score compresses the visual discrepancy between the imagined view and the goal image into a scalar, discarding the direction in which the trajectory should be corrected. As a result, these methods must evaluate many candidates to compensate, which leads to heavy computation and high planning latency. To address this limitation, we propose Imagine-Compare-Correct (IC$^2$), which reformulates trajectory planning as discrepancy-guided trajectory correction. Specifically, IC$^2$ imagines a trajectory&#39;s endpoint view with a frozen world model, and a lightweight comparator predicts a position and heading correction from its discrepancy with the goal image. This lets IC$^2$ directly use the directional information in the visual discrepancy to correct the trajectory, with very few world-model rollouts. Extensive offline and closed-loop simulation experiments show that IC$^2$ outperforms state-of-the-art methods, improving navigation performance substantially while using more than an order of magnitude fewer world-model rollouts.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">空中目标图像导航要求无人机飞到一张目标图像的拍摄位置。现有基于世界模型的方法想象许多候选轨迹的未来视图，分别对照目标图像打分并选出最优者。然而，这个分数把想象视图与目标图像的视觉差异压缩成一个标量，丢失了轨迹应该往哪个方向修正的信息。因此，这些方法必须评估许多候选来弥补，计算负担重，规划延迟高。为解决该限制，我们提出想象－比较－纠正（IC²），将轨迹规划重新表述为差异引导的轨迹校正。具体地，IC² 使用冻结的世界模型想象一条轨迹的终点视图，再由轻量比较器根据它与目标图像的差异预测位置和航向修正量。这使 IC² 能直接利用视觉差异中的方向信息纠正轨迹，只需极少次数的世界模型推演。大量离线与闭环仿真实验表明，IC² 超过了先进方法，在世界模型推演次数减少一个数量级以上的同时大幅提升导航表现。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38689v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.38689v1#page=1">Fig. 1 · 第 1 页</a> 选出得分最好的路径与直接修正方向有何不同。 <a href="https://arxiv.org/pdf/2612.38689v1#page=4">Fig. 2 · 第 4 页</a> 冻结的世界模型与轻量比较器如何循环工作。 <a href="https://arxiv.org/pdf/2612.38689v1#page=5">Fig. 3 · 第 5 页</a> 两段需要大角度转弯的闭环飞行轨迹。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>用位置和航向修正向量代替单一相似度分数，减少反复试飞候选路线的计算。</dd></div>
+      <div><dt>局限</dt><dd>证据以离线和闭环仿真为主，真实飞行中的视觉偏移和安全避障需要另外检验。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38689v1">arXiv v1</a> · 提交 2026-12-23 09:26:15 UTC</p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="large-models" id="large-models" tabindex="-1" aria-labelledby="large-models-title">
+      <div class="section-banner">
+        <h2 id="large-models-title"><span class="section-icon" aria-hidden="true">✧</span>大模型</h2>
+        <div class="section-art art-motion" data-character="large-models" aria-hidden="true">
+      <img src="../assets/previews/topics/large-models-360-15b0b13e3403.webp" srcset="../assets/previews/topics/large-models-360-15b0b13e3403.webp 360w, ../assets/previews/topics/large-models-720-15b0b13e3403.webp 720w, ../assets/previews/topics/large-models-960-15b0b13e3403.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper" id="paper-b7adae89ab3b" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✧</span> 大模型</span>
+    <h3>超越固定预算：用自适应 Top-p 高效淘汰 KV 缓存</h3>
+    <p class="paper-title-en" lang="en">Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)</p>
+    <p class="paper-takeaway">同一个服务上限下，让每条请求和每一层决定实际要留多少历史。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-b7adae89ab3b" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38937v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：RULER 128K 上节省缓存和损失准确率的关系。">
+        <img src="../assets/previews/figures/2612.38937v1/fig-3-560-10f7bc5fda19.webp" alt="RULER 128K 上节省缓存和损失准确率的关系。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> RULER 128K 上节省缓存和损失准确率的关系。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yael Baron</span> · <span class="credit-item">Eran Shachar</span> · <span class="credit-item">Shai Rozenberg</span> · <span class="credit-item">Ran Zilberstein</span> · <span class="credit-item">Yonatan Geifman</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">NVIDIA</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38937v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">允许最多保留一半 KV 缓存，ATP 实际只用约四分之一。在 Qwen3-30B-A3B 的 128K RULER 测试中准确率下降 0.25 个百分点。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">With a 50% cap, ATP keeps about 25% of the KV cache, losing 0.25 accuracy points on 128K RULER with Qwen3-30B-A3B.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Large language models accept contexts of hundreds of thousands of tokens, but serving them at that length remains costly: the key-value (KV) cache grows linearly with the input, so memory, not model quality, is often what bounds the context a deployment can afford. KV cache eviction reduces that cost by retaining only part of the cache, but most methods fix the retained budget, or a cumulative-attention target, before the prompt is seen. We propose using attention statistics produced during prefill as runtime signals for deciding how much each layer should retain. We introduce Adaptive Top-p (ATP), a training-free method that sets a cumulative-mass target for each layer and prompt from two prefill statistics, attention concentration and adjacent-layer stability, and retains tokens up to that target under a hard per-layer capacity cap. Retained cache size thus becomes an output of the prompt. Under a 50% KV cache budget cap, ATP keeps only about 25% of the full KV cache, at an accuracy cost of 0.25 points on RULER at 128K context length on Qwen3-30B-A3B, and on LongBench it stays within one point of full-cache accuracy on all four models evaluated. Its benefit is input-adaptive sizing under a fixed provisioning ceiling: memory a fixed budget would reserve is left unallocated.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">大语言模型可接受数十万词元的上下文，但在此长度下提供服务依然昂贵：键值（KV）缓存随输入线性增长，因此部署能够承担的上下文长度往往受内存而非模型质量限制。KV 缓存淘汰通过仅保留部分缓存降低成本，但大多数方法在看到提示之前就固定了保留预算或累积注意力目标。我们提出把预填充期间产生的注意力统计量作为运行时信号，决定每层保留多少。我们引入无需训练的自适应 Top-p（ATP），根据注意力集中度和相邻层稳定性这两个预填充统计量，为每层、每个提示设定累积权重目标，在每层容量硬上限内保留词元直至达到目标。因此，保留缓存的大小由提示决定。在 50% 的 KV 缓存预算上限下，ATP 仅保留完整 KV 缓存的约 25%，在 Qwen3-30B-A3B 的 128K 上下文 RULER 评测中准确率损失为 0.25 个百分点；在 LongBench 上，所评估四个模型与完整缓存的准确率差距都在一个百分点以内。其优点是能在固定资源配置上限下根据输入调整大小，不必分配固定预算本会预留的内存。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38937v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38937v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：三种长文本任务中各层注意力集中度与稳定性。">
+        <img src="../assets/previews/figures/2612.38937v1/fig-1-560-959760c608e5.webp" alt="三种长文本任务中各层注意力集中度与稳定性。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 三种长文本任务中各层注意力集中度与稳定性。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38937v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：逐层决定哪些键值写入持久缓存。">
+        <img src="../assets/previews/figures/2612.38937v1/fig-2-560-63a37501f003.webp" alt="逐层决定哪些键值写入持久缓存。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 逐层决定哪些键值写入持久缓存。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>同时观察注意力有多集中、相邻层的选择有多稳定，不强制填满预留容量。</dd></div>
+      <div><dt>局限</dt><dd>减少的是 KV 缓存，不是总显存；实际吞吐还取决于分配器能否复用释放的空间。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38937v1">arXiv v1</a> · 提交 2026-12-23 12:01:04 UTC · <a href="https://arxiv.org/pdf/2612.38937v1#page=3">Fig. 1 · 第 3 页</a> · <a href="https://arxiv.org/pdf/2612.38937v1#page=5">Fig. 2 · 第 5 页</a> · <a href="https://arxiv.org/pdf/2612.38937v1#page=7">Fig. 3 · 第 7 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </details>
+  </article>
+<article class="paper" id="paper-702469f1a4aa" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✧</span> 大模型</span>
+    <h3>面向长上下文编辑的编辑路径缓存修复</h3>
+    <p class="paper-title-en" lang="en">Edit-Path Cache Repair for Long-Context Editing</p>
+    <p class="paper-takeaway">排查文档明明已经改好，模型却还在引用旧事实的原因。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-702469f1a4aa" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Hanling Tian<sup>[1]</sup></span> · <span class="credit-item">Xuehao Cui<sup>[1]</sup></span> · <span class="credit-item">Kaishen Wang<sup>[1]</sup></span> · <span class="credit-item">Xiaolin Huang<sup>[2]</sup></span> · <span class="credit-item">Heng Huang<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 马里兰大学帕克分校</span> · <span class="credit-item"><sup>[2]</sup> 上海交通大学</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38268v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">修改长文中的事实后，沿依赖路径重算缓存。在 MQuAKE 上与完整重算的回答平均一致率为 94%，更新速度为完整重算的 4.4–6.6 倍。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Replaying dependencies after an edit yields 94% average agreement with full recomputation on MQuAKE and 4.4–6.6× faster cache updates.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Long-context inference reuses a prefetched key-value (KV) cache, yet the context is often edited after the cache is built. We study edited-cache repair, which updates the cache after an in-place edit so that generation matches full recomputation. Position repair realigns the reused states with their new positions, but they still encode the pre-edit prefix. We call this failure residual causal staleness. When the edited fact is consumed far downstream, generation returns the pre-edit answer. The staleness travels along an edit path from the entry right after the edit, through the states that consume the edited fact, to the question that reads them. We show that it enters a state through attention to the edited text and reaches generation through the attention paid to that state. We propose Edit-Path Cache Repair (EPCR), a training-free method that replays the entry and then the downstream windows that the edit reaches and generation reads, in causal order. On two public multi-hop editing benchmarks, EPCR outperforms position repair and selective recomputation for insertion, deletion, and replacement, averaging 94% agreement with full recomputation on MQuAKE. It holds at 31k tokens, is the only method strong for both near and far dependencies, and updates the cache 4.4-6.6x faster than full recomputation.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">长上下文推理会复用预先获取的键值（KV）缓存，但缓存建好之后上下文往往还会被编辑。我们研究编辑后的缓存修复，即在原位编辑之后更新缓存，使生成与完全重算一致。位置修复把复用状态重新对齐到新位置，但它们仍编码着编辑前的前缀。我们把这种故障称为残余因果陈旧性。当修改过的事实在很远的下游被使用时，生成仍会返回编辑前的答案。陈旧信息沿一条编辑路径传播，从编辑点紧后的入口，经由使用该事实的状态，传到读取这些状态的问题。我们表明，它通过对编辑文本的注意力进入某个状态，再经由施加给该状态的注意力影响生成。我们提出无需训练的编辑路径缓存修复（EPCR），按因果顺序先重放入口，再重放编辑能影响且生成会读取的下游窗口。在两个公开多跳编辑基准的插入、删除和替换任务中，EPCR 优于位置修复和选择性重算，在 MQuAKE 上与完整重算平均一致率为 94%。在 3.1 万词元时效果依然保持，也是唯一同时擅长远近依赖的方法，缓存更新速度为完整重算的 4.4–6.6 倍。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38268v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.38268v1#page=2">Fig. 1 · 第 2 页</a> 一个事实如何通过中间状态影响远处问题。 <a href="https://arxiv.org/pdf/2612.38268v1#page=5">Fig. 2 · 第 5 页</a> 位置修复后按顺序重放入口和下游窗口。 <a href="https://arxiv.org/pdf/2612.38268v1#page=18">Fig. 3 · 第 18 页</a> Qwen2.5-7B 在 MQuAKE 替换任务上的一致性和更新速度。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>除了修正位置编码，还寻找既受修改影响、又会被问题读取的窗口，按先后次序重算。</dd></div>
+      <div><dt>局限</dt><dd>与完全重算一致不代表答案符合事实；94% 也意味着仍有一部分输出不一致。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38268v1">arXiv v1</a> · 提交 2026-12-23 03:57:48 UTC</p>
+    </details>
+  </article>
+<article class="paper" id="paper-eee9de11d648" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✧</span> 大模型</span>
+    <h3>PASTree：用成对评分为块并行草稿模型构造树式推测解码</h3>
+    <p class="paper-title-en" lang="en">PASTree: Pairwise-Scored Tree-Based Speculative Decoding for Block-Parallel Drafters</p>
+    <p class="paper-takeaway">在并行草拟后选择值得验证的分支，并减少验证候选树的实际耗时。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-eee9de11d648" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Soohyun Cha</span> · <span class="credit-item">Joonseok Oh</span> · <span class="credit-item">Jungwon Lee</span> · <span class="credit-item">Eunji Jeong</span> · <span class="credit-item">Jijoong Moon</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">三星电子 Samsung Research</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38485v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">利用相邻词元的联合信息选树节点，同时降低验证开销。在 SGLang 主实验中，相对链式和树式基线的平均加速分别为 1.17 倍和 1.14 倍。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Adjacent-token scores and cheaper verification deliver average speedups of 1.17× over chain and 1.14× over tree baselines in the main SGLang evaluation.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Block diffusion drafters have emerged as the state of the art for speculative decoding due to their low drafting overhead, but extending them to tree-structured candidates is non-trivial. Unlike autoregressive drafters, they predict a block of tokens in parallel rather than conditioning each token on the preceding one. Existing work thus builds trees using marginal probabilities, which we find suboptimal, since the ranking of candidates at each position remains the same regardless of the preceding token. We observe that recent block diffusion drafters include modules that score adjacent token pairs, and these scores can serve as a first-order approximate conditional probability that ranks candidates more accurately. Based on this observation, we propose PASTree, a training-free, pairwise-scored tree-based speculative decoding framework that scores tree nodes with this approximate probability. On the system side, we find that higher acceptance lengths do not directly translate into speedup in production serving frameworks due to non-negligible tree verification overhead. PASTree therefore also optimizes the two key verification operations, attention and gated delta net, by exploiting the tree topology. We implement PASTree in SGLang and evaluate it across various models, datasets, and hardware platforms. In our main evaluation, it achieves 1.17x and 1.14x average speedup over the state-of-the-art chain- and tree-based baselines, respectively, by both improving acceptance length and reducing verification overhead with tree-aware kernels.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">块扩散草稿模型因草拟开销低，已成为推测解码的先进方案，但将其扩展到树结构候选并不简单。与自回归草稿模型不同，它们并行预测一组词元，而不让每个词元以前一个为条件。因此现有工作使用边缘概率建树。我们发现这不是最优选择，因为无论前一个词元是什么，每个位置的候选排名都不变。我们观察到近期块扩散草稿模型包含对相邻词元对评分的模块，这些分数可以充当一阶近似条件概率，更准确地排列候选。基于这一观察，我们提出 PASTree，一种无需训练、按词元对评分的树式推测解码框架，利用该近似概率给树节点打分。在系统层面，我们发现由于树验证开销不可忽略，接受长度增加并不会直接转化为生产推理框架中的加速。因此 PASTree 还利用树拓扑优化注意力和门控 Delta 网络这两项关键验证操作。我们在 SGLang 中实现 PASTree，并在多种模型、数据集和硬件平台上评估。在主要评测中，通过增加接受长度和用感知树结构的计算内核降低验证开销，相对先进的链式和树式基线平均分别实现 1.17 倍和 1.14 倍加速。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38485v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.38485v1#page=2">Fig. 1 · 第 2 页</a> 同为八个节点预算，两种算法怎样选择分支。 <a href="https://arxiv.org/pdf/2612.38485v1#page=4">Fig. 2 · 第 4 页</a> 扩大候选树对 DDTree 接受长度的影响。 <a href="https://arxiv.org/pdf/2612.38485v1#page=4">Fig. 3 · 第 4 页</a> 输入词元数变化时矩阵乘法的相对用时。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>让前一个词元改变下一位置的排序，同时测量候选接受长度和端到端速度。</dd></div>
+      <div><dt>局限</dt><dd>依赖可提供相邻词元评分的草稿模型和适配内核；仅移植建树规则未必能复现加速。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38485v1">arXiv v1</a> · 提交 2026-12-23 07:25:04 UTC</p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="reinforcement-learning" id="reinforcement-learning" tabindex="-1" aria-labelledby="reinforcement-learning-title">
+      <div class="section-banner">
+        <h2 id="reinforcement-learning-title"><span class="section-icon" aria-hidden="true">↻</span>强化学习（RL）</h2>
+        <div class="section-art art-motion" data-character="reinforcement-learning" aria-hidden="true">
+      <img src="../assets/previews/topics/reinforcement-learning-360-1aab76c4dce6.webp" srcset="../assets/previews/topics/reinforcement-learning-360-1aab76c4dce6.webp 360w, ../assets/previews/topics/reinforcement-learning-720-1aab76c4dce6.webp 720w, ../assets/previews/topics/reinforcement-learning-960-1aab76c4dce6.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper" id="paper-b68fe3ec4175" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">↻</span> 强化学习（RL）</span>
+    <h3>在能力边界学习：面向深度研究智能体的针对性强化学习</h3>
+    <p class="paper-title-en" lang="en">Learning at the Frontier: Targeted Reinforcement Learning for Deep Research Agents</p>
+    <p class="paper-takeaway">当组内回答几乎同分时，提高任务难度，但不让评分表暗藏题目里没说的条件。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-b68fe3ec4175" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39101v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：用组内平均通过率判断任务进入哪条训练路径。">
+        <img src="../assets/previews/figures/2612.39101v1/fig-1-560-37a411b0c868.webp" alt="用组内平均通过率判断任务进入哪条训练路径。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 用组内平均通过率判断任务进入哪条训练路径。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Can Wang<sup>[1,2,3]</sup></span> · <span class="credit-item">Haoran Chen<sup>[2]</sup></span> · <span class="credit-item">Yicheng Liu<sup>[1]</sup></span> · <span class="credit-item">Ding Hao<sup>[4]</sup></span> · <span class="credit-item">Hongzhan Lin<sup>[3]</sup></span> · <span class="credit-item">Zhaoyang Liu<sup>[2]</sup></span> · <span class="credit-item">Zhiying Tu<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 山东省数字化服务计算技术与系统重点实验室</span> · <span class="credit-item"><sup>[2]</sup> Alibaba Token Hub</span> · <span class="credit-item"><sup>[3]</sup> 新加坡国立大学</span> · <span class="credit-item"><sup>[4]</sup> 香港理工大学电机及电子工程系</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.39101v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">智能体已经掌握一道开放题后，从检索到但没用过的证据里提取新要求，同时更新题面和评分细则。Qwen3-8B 在六个数据集上均优于监督微调。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">After mastery, unused evidence informs joint revisions of the query and rubric. Qwen3-8B improves over supervised fine-tuning on all six datasets.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">A deep research agent receives an open-ended task, that is, the pairing of a query and a rubric, retrieves multi-source evidence, and writes a long answer that can be checked. Training commonly uses the rubric-item pass rate as the trajectory reward. After the dataset is fixed, once a task is mastered, the scores of trajectories on that task pack together, and the relative update in the group becomes weak. Existing methods mostly rewrite only the rubric items while keeping the original query, to recover discrimination, and they therefore easily turn facts that the query does not state into new scoring conditions. After a task is mastered, this paper rewrites the whole task with unused items from the trajectories: the new facts are taken from evidence that has already been retrieved, that the query and the rubric have not yet used, and that is logically connected to the old requirements, and the query and the rubric items are then rewritten together. On Qwen3-8B, the pipeline improves all six datasets over supervised fine-tuning, and reaches the current best among same-size deep research agents on a wide range of datasets, with more stable training than rewriting only the rubric items.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">深度研究智能体接收开放式任务，即一个问题与一套评分细则的组合，检索多来源证据，并写出可核查的长回答。训练通常将评分条目的通过率作为轨迹奖励。数据集固定后，一旦掌握某个任务，该任务的轨迹得分便聚集在一起，组内相对更新就会变弱。现有方法为了恢复区分度，大多保留原问题而只改写评分条目，因此很容易将问题没有说明的事实变成新的评分条件。本文在任务已掌握后，利用轨迹中的未用信息改写整个任务：新事实取自已经检索到、问题和评分细则尚未用过且与原要求有逻辑联系的证据，再同时改写问题与评分条目。在 Qwen3-8B 上，这一流程在全部六个数据集上都超过监督微调，并在多个数据集上达到同等规模深度研究智能体中的当前最佳水平，训练也比只改评分条目更稳定。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.39101v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39101v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：四种方案的奖励、得分离散度、熵、轮数与回答长度。">
+        <img src="../assets/previews/figures/2612.39101v1/fig-2-560-3ba4f509c6be.webp" alt="四种方案的奖励、得分离散度、熵、轮数与回答长度。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 四种方案的奖励、得分离散度、熵、轮数与回答长度。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39101v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：深度搜索与研究任务的验证准确率如何随训练变化。">
+        <img src="../assets/previews/figures/2612.39101v1/fig-3-560-c84657735ab9.webp" alt="深度搜索与研究任务的验证准确率如何随训练变化。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 深度搜索与研究任务的验证准确率如何随训练变化。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>只从已有证据中挑选相关的新事实，把考核内容同步写进题面与评分表，恢复组内差异。</dd></div>
+      <div><dt>局限</dt><dd>新任务的范围受原检索轨迹限制，漏掉的证据不会自动补上；跨模型规模的收益也需另测。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.39101v1">arXiv v1</a> · 提交 2026-12-23 13:36:52 UTC · <a href="https://arxiv.org/pdf/2612.39101v1#page=2">Fig. 1 · 第 2 页</a> · <a href="https://arxiv.org/pdf/2612.39101v1#page=7">Fig. 2 · 第 7 页</a> · <a href="https://arxiv.org/pdf/2612.39101v1#page=8">Fig. 3 · 第 8 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </details>
+  </article>
+<article class="paper" id="paper-2aa31a0b1d3b" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">↻</span> 强化学习（RL）</span>
+    <h3>通过信息投影在可验证奖励强化学习中保留多样性</h3>
+    <p class="paper-title-en" lang="en">Diversity-Preserving RLVR via Information Projection</p>
+    <p class="paper-takeaway">提高答对概率时，尽量别把所有采样都挤到同一种解法上。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-2aa31a0b1d3b" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38168v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：对照终点概率分布，看高奖励区域是否仍然多样。">
+        <img src="../assets/previews/figures/2612.38168v1/fig-3-560-6ab99ddbc19c.webp" alt="对照终点概率分布，看高奖励区域是否仍然多样。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 对照终点概率分布，看高奖励区域是否仍然多样。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yunlong Hou<sup>[1]</sup></span> · <span class="credit-item">Xintian Pan<sup>[2]</sup></span> · <span class="credit-item">Fengzhuo Zhang<sup>[2]</sup></span> · <span class="credit-item">Jiachun Pan<sup>[1]</sup></span> · <span class="credit-item">Zhichao Hou<sup>[3]</sup></span> · <span class="credit-item">Dirk Bergemann<sup>[2]</sup></span> · <span class="credit-item">Zhuoran Yang<sup>[2,4]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 新加坡国立大学</span> · <span class="credit-item"><sup>[2]</sup> 耶鲁大学</span> · <span class="credit-item"><sup>[3]</sup> 北卡罗来纳州立大学</span> · <span class="credit-item"><sup>[4]</sup> Cisco Foundation AI</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38168v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">在给定奖励下尽量接近基础策略。数学推理实验中，βBPO 保持单次作答竞争力，并在大采样预算下提高多次尝试成功率。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">βBPO stays close to the base policy at a target reward, preserving competitive Pass@1 and improving Pass@k at large sampling budgets in math reasoning.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generative models. Although GRPO improves reasoning accuracy, it can also over-sharpen model output distributions, suppressing alternative correct responses and reducing solution diversity. We mitigate this issue through information projection, seeking the policy that best preserves the response diversity of the base model at a target expected reward. Divergence from the base policy serves as a proxy for diversity loss. To this end, we propose $β$-Bregman Policy Optimization ($β$BPO), a family of representation-based policy updates derived from information-projection dynamics under $β$-Bregman divergences. In a tabular model, we characterize the resulting projection flow and prove that it minimizes the corresponding divergence from the base policy at every attained reward level. Experiments on the Hyper-Grid task and HypoSpace benchmark illustrate that $β$BPO attains a reward-maximizing policy while preserving diversity among high-reward actions. Extensive experiments on mathematical reasoning further show that $β$BPO maintains competitive Pass@1 while improving Pass@$k$ at large sampling budgets, and achieves the $KL$-divergence-accuracy Pareto frontier, supporting information projection as a principled framework for mitigating over-sharpening during RLVR.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">以组相对策略优化（GRPO）为代表的可验证奖励强化学习（RLVR），广泛用于现代生成模型的后训练。GRPO 虽能提高推理准确率，却也可能使模型输出分布过度尖锐，抑制其他正确回答并降低解法多样性。我们通过信息投影减轻该问题，在给定目标期望奖励时寻求最能保持基础模型回答多样性的策略。用相对于基础策略的散度作为多样性损失的代理量。为此，我们提出 β-Bregman 策略优化（βBPO），这是一族从 β-Bregman 散度下的信息投影动力学导出的、基于表示的策略更新方法。在表格模型中，我们刻画了相应的投影流，并证明在每个达到的奖励水平上，它都使相对基础策略的对应散度最小。Hyper-Grid 任务与 HypoSpace 基准实验显示，βBPO 在达到奖励最大化策略的同时保留了高奖励动作间的多样性。大量数学推理实验进一步表明，βBPO 保持了有竞争力的 Pass@1，在大采样预算下提高了 Pass@k，并达到 KL 散度与准确率的帕累托前沿，支持将信息投影视作缓解 RLVR 过度尖锐化的有原则框架。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38168v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38168v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：相同准确率下 β 取 1 时，观察表格策略的概率变化。">
+        <img src="../assets/previews/figures/2612.38168v1/fig-1-560-b2c968fd230d.webp" alt="相同准确率下 β 取 1 时，观察表格策略的概率变化。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 相同准确率下 β 取 1 时，观察表格策略的概率变化。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38168v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：Hyper-Grid 训练中的奖励与 KL 散度。">
+        <img src="../assets/previews/figures/2612.38168v1/fig-2-560-87d93e99982c.webp" alt="Hyper-Grid 训练中的奖励与 KL 散度。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> Hyper-Grid 训练中的奖励与 KL 散度。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>在奖励相当时比较策略偏离程度，再分别检验单次与多次采样的收益。</dd></div>
+      <div><dt>局限</dt><dd>表格策略的证明不直接覆盖大模型，分布散度也不能完全替代对语义上不同解法的统计。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38168v1">arXiv v1</a> · 提交 2026-12-23 02:08:22 UTC · <a href="https://arxiv.org/pdf/2612.38168v1#page=2">Fig. 1 · 第 2 页</a> · <a href="https://arxiv.org/pdf/2612.38168v1#page=9">Fig. 2 · 第 9 页</a> · <a href="https://arxiv.org/pdf/2612.38168v1#page=10">Fig. 3 · 第 10 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </details>
+  </article>
+<article class="paper" id="paper-2acede012412" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">↻</span> 强化学习（RL）</span>
+    <h3>用像素空间未来预测引导显著性感知的视觉强化学习</h3>
+    <p class="paper-title-en" lang="en">Leveraging Pixel-Space Future Prediction for Saliency-Guided Visual Reinforcement Learning</p>
+    <p class="paper-takeaway">让策略关注真正影响动作价值的区域，在改变背景后仍能平衡或控制物体。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-2acede012412" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Yoshiki Kato</span> · <span class="credit-item">Koma Torii</span> · <span class="credit-item">Yuji Yamauchi</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">日本中部大学人工智能与机器人学系</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38739v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">训练时检查背景变化会不会干扰价值判断。三个控制任务中预测两帧的平均回报最高，预测九帧反而有两项落后于基线。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Training penalizes sensitivity to background changes. Two predicted frames give the highest mean return on all three tasks, while nine underperform the baseline on two.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">In visual reinforcement learning, a critic can learn to evaluate the current action using value estimates from predicted images. Background features unrelated to the task can influence these estimates. To reduce this sensitivity, we apply saliency guidance to both observed and predicted images. We use DeepLIFT to estimate each pixel&#39;s contribution to the action value (Q-value) and form binary masks by thresholding the scores and applying morphological closing. During training, we penalize changes in Q-values when pixels outside the masks are replaced. Mask prediction serves as an auxiliary task for the shared encoder. The trained policy selects actions directly from observations without predicting future frames or computing saliency maps. We trained policies with standard backgrounds and evaluated them with video backgrounds. At 50,000 steps, we compared mean returns across three runs per condition, one per training seed. With prediction horizons of two and four frames, our method achieved higher mean returns than Saliency-Guided Q-Networks (SGQN) on all three continuous control tasks. Of the three horizons tested, two frames yielded the highest mean on each task. With nine frames, mean returns fell below those of SGQN on two tasks. On Cartpole Balance with two predicted frames, mean returns were 795.6 with saliency guidance and 226.7 without it.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">视觉强化学习中，评价器可以学习借助预测图像的价值估计来评估当前动作。与任务无关的背景特征可能影响这些估计。为降低这种敏感性，我们对观测图像和预测图像都施加显著性引导。使用 DeepLIFT 估算每个像素对动作价值（Q 值）的贡献，通过对得分设阈值并执行形态学闭运算生成二值掩码。训练时，替换掩码外像素后若 Q 值发生变化，就施加惩罚。掩码预测作为共享编码器的辅助任务。训练后的策略直接根据观测选择动作，不必预测未来帧或计算显著图。我们在标准背景下训练，在视频背景下评估。在 5 万步时，比较每种条件下三次运行的平均回报，每次使用一个训练种子。预测两帧或四帧时，所提方法在三个连续控制任务上的平均回报均高于显著性引导 Q 网络（SGQN）。在测试的三种时域中，两帧在每个任务上的均值都最高。预测九帧时，有两个任务的平均回报低于 SGQN。在 Cartpole Balance 中预测两帧时，使用和不使用显著性引导的平均回报分别为 795.6 和 226.7。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38739v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看论文原页：<a href="https://arxiv.org/pdf/2612.38739v1#page=2">Fig. 1 · 第 2 页</a> 不同显著性掩码各自保留了画面的哪些区域。 <a href="https://arxiv.org/pdf/2612.38739v1#page=5">Fig. 2 · 第 5 页</a> 观测与预测两条路径如何约束价值学习。 <a href="https://arxiv.org/pdf/2612.38739v1#page=8">Fig. 3 · 第 8 页</a> 逐任务对照训练时标准背景与测试时视频背景。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>对真实和预测画面一起做背景替换训练，执行策略时不再计算显著图或未来帧。</dd></div>
+      <div><dt>局限</dt><dd>每种条件只运行三个训练种子，任务数也有限；长预测时域的退化表明并非预测越远越好。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38739v1">arXiv v1</a> · 提交 2026-12-23 09:54:06 UTC</p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="food-ai" id="food-ai" tabindex="-1" aria-labelledby="food-ai-title">
+      <div class="section-banner">
+        <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
+        <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
+      <img src="../assets/previews/topics/food-ai-360-71f39f20768c.webp" srcset="../assets/previews/topics/food-ai-360-71f39f20768c.webp 360w, ../assets/previews/topics/food-ai-720-71f39f20768c.webp 720w, ../assets/previews/topics/food-ai-960-71f39f20768c.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p>本期收录 0 篇，新作 0 篇，回读 0 篇。主查列表和补查列表均未找到直接评测食材识别、营养估计、食品质检或配方建模的合适论文。FiT-QA 评测的是作物历文档问答，不是食品识别或质检，因此没有纳入。</p>
+
+    </section>
+
+    <section class="issue-section" data-topic="ai-astronomy" id="ai-astronomy" tabindex="-1" aria-labelledby="ai-astronomy-title">
+      <div class="section-banner">
+        <h2 id="ai-astronomy-title"><span class="section-icon" aria-hidden="true">✷</span>AI + 天文</h2>
+        <div class="section-art art-motion" data-character="ai-astronomy" aria-hidden="true">
+      <img src="../assets/previews/topics/ai-astronomy-360-11eb358222a1.webp" srcset="../assets/previews/topics/ai-astronomy-360-11eb358222a1.webp 360w, ../assets/previews/topics/ai-astronomy-720-11eb358222a1.webp 720w, ../assets/previews/topics/ai-astronomy-960-11eb358222a1.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper" id="paper-45b6fe5a4584" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✷</span> AI + 天文</span>
+    <h3>GFMPFE：从有缺口的空间探测器模拟数据推断超大质量黑洞双星参数</h3>
+    <p class="paper-title-en" lang="en">GFMPFE: inferring supermassive black hole binary parameters from simulated space-based detector data with gaps</p>
+    <p class="paper-takeaway">模拟观测在信号途中中断的情形，检验估计区间能否以标称比例覆盖真实参数。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-45b6fe5a4584" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38481v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：计划和意外中断落在何处，信噪比如何随频率积累。">
+        <img src="../assets/previews/figures/2612.38481v1/fig-2-560-220c71e5f63f.webp" alt="计划和意外中断落在何处，信噪比如何随频率积累。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 计划和意外中断落在何处，信噪比如何随频率积累。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Kai Kuang<sup>[1]</sup></span> · <span class="credit-item">Bo Liang<sup>[2,3,4,5]</sup></span> · <span class="credit-item">Minghui Du<sup>[3,5]</sup></span> · <span class="credit-item">Wei Bian<sup>[1]</sup></span> · <span class="credit-item">Peng Xu<sup>[2,3,5]</sup></span> · <span class="credit-item">Ziren Luo<sup>[2,3,5]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 中国科学院大学杭州高等研究院物理与光电工程学院</span> · <span class="credit-item"><sup>[2]</sup> 中国科学院大学杭州高等研究院基础物理与数学科学学院</span> · <span class="credit-item"><sup>[3]</sup> 中国科学院力学研究所国家微重力实验室引力波实验中心</span> · <span class="credit-item"><sup>[4]</sup> 中国科学院上海光学精密机械研究所</span> · <span class="credit-item"><sup>[5]</sup> 中国科学院大学太极引力波宇宙实验室（北京／杭州）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38481v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">在模拟训练中随机改变观测缺口，检验 1000 个事件的 11 个参数后验覆盖率。个例中质量比约束更紧，啁啾质量却由 MCMC 约束得更好。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Random observing gaps enter training, with posterior coverage tested for 11 parameters over 1,000 simulated events. One case favors flow matching for mass ratio but MCMC for chirp mass.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">The gravitational-wave signal of a supermassive black hole binary (SMBHB) stays in the band of space-based detectors for days to months, whereas scheduled maintenance and unscheduled outages are expected every few days, so it will often contain gaps. SMBHBs are the loudest sources in this band: their masses and spins trace black-hole formation and growth, their sky positions and distances enable host-galaxy identification and standard-siren cosmology, and their mergers test strong-field gravity. This science requires reliable inference from gapped data, yet standard Markov chain Monte Carlo (MCMC) analyses applied directly to such data can give inaccurate or even biased parameters. We present gap-aware flow matching posterior estimation (GFMPE), trained on simulations with a protected merger whose observations each carry a random noise realization and a random observing window, so the network learns how varying gap patterns affect the data. For a Taiji-like constellation, probability–probability tests over 1000 simulated events confirm correct posterior coverage for all eleven parameters, with Kolmogorov–Smirnov p-values of 0.21–0.85. For a binary at z ≈ 7.5 with a signal-to-noise ratio of 547, we compare full-band GFMPE, including merger and ringdown, with a standard MCMC using a gap-agnostic Whittle likelihood on every eighth frequency bin below 5 mHz. Both recover all eleven parameters within two standard deviations; GFMPE constrains the mass ratio and ecliptic latitude 4.9 and 2.4 times more tightly and, in this realization, lies closer to the injected coalescence time, distance, and sky position, while the MCMC better constrains the chirp mass. GFMPE thus serves gravitational-wave astrophysics and electromagnetic follow-up: the mass ratio traces black-hole growth, and the coalescence time and localization point to the host galaxy. As the window enters only through the simulator, the approach extends to inference from other gapped time series, such as other gravitational-wave sources, pulsar timing arrays, and time-domain astronomy.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">超大质量黑洞双星（SMBHB）的引力波信号在空间探测器频带内停留数天至数月，而计划维护与意外停机预计每隔几天就会发生，因此信号常有缺口。SMBHB 是该频带中最响亮的源：其质量和自旋示踪黑洞的形成与增长，天区位置和距离使宿主星系识别与标准汽笛宇宙学成为可能，并合则能检验强场引力。这些科学研究需要从有缺口的数据中可靠推断，但直接对这类数据应用标准马尔可夫链蒙特卡洛（MCMC）分析，可能得到不准确甚至有偏的参数。我们提出感知缺口的流匹配后验估计（GFMPE），使用保护并合时段的模拟进行训练，每条观测均带有随机噪声实现和随机观测窗口，让网络学习不同缺口模式如何影响数据。对类似太极的卫星编队，在 1000 个模拟事件上进行的概率－概率检验确认了全部 11 个参数的后验覆盖率正确，Kolmogorov–Smirnov 检验的 p 值为 0.21–0.85。对红移约 7.5、信噪比 547 的一组双星，我们把包含并合与振铃的全频段 GFMPE 与标准 MCMC 比较，后者在 5 mHz 以下每八个频点取一个，使用不考虑缺口的 Whittle 似然。两者都在两个标准差内恢复了全部 11 个参数；GFMPE 对质量比和黄纬的约束分别紧 4.9 倍和 2.4 倍，在本次实现中也更接近注入的并合时间、距离与天区位置，但 MCMC 更好地约束了啁啾质量。因此 GFMPE 可服务于引力波天体物理和电磁跟进观测：质量比示踪黑洞增长，并合时间与定位指向宿主星系。由于窗口仅通过模拟器引入，该方法可扩展到其他有缺口的时间序列推断，如其他引力波源、脉冲星计时阵列和时域天文学。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/pdf/2612.38481v1#page=1" target="_blank" rel="noopener">v1 论文首页完整摘要 · CC BY 4.0 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38481v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：从观测窗口模拟、流匹配训练到后验采样。">
+        <img src="../assets/previews/figures/2612.38481v1/fig-1-560-0045f2119347.webp" alt="从观测窗口模拟、流匹配训练到后验采样。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 从观测窗口模拟、流匹配训练到后验采样。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38481v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：参数、流时间和频域观测如何输入速度网络。">
+        <img src="../assets/previews/figures/2612.38481v1/fig-3-560-76a28a2738cc.webp" alt="参数、流时间和频域观测如何输入速度网络。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 参数、流时间和频域观测如何输入速度网络。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>模拟观测在信号途中中断的情形，检验估计区间能否以标称比例覆盖真实参数。条目题名沿用 arXiv 的 GFMPFE，v1 论文首页写作 GFMPE，完整摘要按首页呈现。</dd></div>
+      <div><dt>改进点</dt><dd>把缺口模式和噪声一起纳入模拟，并用 1000 个事件检查覆盖率，不只展示一个高信噪比案例。</dd></div>
+      <div><dt>局限</dt><dd>并合时段被保护，且个例中两种方法使用的频段与采样密度不同，不能把约束变紧全部归因于推断算法。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38481v1">arXiv v1</a> · 提交 2026-12-23 07:22:47 UTC · <a href="https://arxiv.org/pdf/2612.38481v1#page=2">Fig. 1 · 第 2 页</a> · <a href="https://arxiv.org/pdf/2612.38481v1#page=6">Fig. 2 · 第 6 页</a> · <a href="https://arxiv.org/pdf/2612.38481v1#page=9">Fig. 3 · 第 9 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </details>
+  </article>
+<article class="paper" id="paper-4a56b6ecdf64" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✷</span> AI + 天文</span>
+    <h3>在 Euclid DR1-Foundation 中搜寻晚型褐矮星：首次快速数据发布研究的后续工作</h3>
+    <p class="paper-title-en" lang="en">A Search for Late-type Brown Dwarfs in Euclid DR1-Foundation: A Follow-up to the Quick Data Release 1 Study</p>
+    <p class="paper-takeaway">用自动光谱匹配缩小巡天候选范围，再由人检查。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-4a56b6ecdf64" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39478v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：按天体对齐 Q1 与 DR1 红端光谱，合并展示原文第 8、9 页的 15 个候选。">
+        <img src="../assets/previews/figures/2612.39478v1/fig-3-560-349c2debb8e0.webp" alt="按天体对齐 Q1 与 DR1 红端光谱，合并展示原文第 8、9 页的 15 个候选。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 按天体对齐 Q1 与 DR1 红端光谱，合并展示原文第 8、9 页的 15 个候选。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Frank Kiwy</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">The Ultracool Surveys（卢森堡）</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.39478v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">自动模板匹配配合目视检查，从 Euclid 光谱筛出 319 个可信的 T 型候选。38 个重点晚 T 型候选中有 21 个尚未发现既有报告，仍待确认。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Template matching and visual checks yield 319 plausible T dwarfs. Of 38 promising late-T candidates, 21 lack prior reports in the searches and remain unconfirmed.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">The photometric and spectroscopic search for mid-to-late T dwarfs conducted by Kiwy et al. using the Euclid Quick Data Release 1 (Q1) is extended to the DR1-Foundation Wide and Deep surveys. The original near-infrared color selection is retained, while the refined photometric and morphological criteria are adapted to the DR1-Foundation data. From 100,527 Wide and 3,376 Deep sources, 94,334 and 3,116 Near-Infrared Spectrometer and Photometer red-grism spectra were obtained, respectively. Automated template matching followed by visual inspection yielded 319 plausible T-dwarf candidates and 80 sources with inconclusive spectra after accounting for three Wide-Deep duplicates. Among the plausible candidates, 87 have provisional adopted spectral types of T6-T9. A subset of 38 particularly promising late-T candidates was identified. For 21 of the 38, no previous brown-dwarf report was identified in the literature and proper-motion searches. Both the proposed associations with known objects and the potential novelty of these 21 candidates require verification. The available Q1 and DR1 spectra of the 15 published Q1 candidates are compared using the same fitting procedure, and 16 combined blue- and red-grism spectra are examined. Photometric distances are estimated for 316 plausible candidates using the Euclid $J_{\rm E}$-band absolute magnitude-spectral type relation. Six have nominal distances below 20 pc, while the promising late-T sample spans approximately 24-140 pc. All spectral classifications and photometric distances are preliminary. A candidate catalog and spectral and image atlases facilitate independent follow-up.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">Kiwy 等人利用 Euclid 首次快速数据发布（Q1）开展的中晚 T 型矮星测光与光谱搜寻，现已扩展到 DR1-Foundation 宽场和深场巡天。研究保留了原有近红外颜色筛选，并调整细化后的测光和形态判据以适配 DR1-Foundation 数据。从宽场 100,527 个源和深场 3,376 个源中，分别取得近红外光谱测光仪的 94,334 条和 3,116 条红端棱栅光谱。考虑宽深场之间 3 个重复源后，自动模板匹配再经目视检查，得到 319 个可信的 T 型矮星候选以及 80 个光谱无法定论的源。在可信候选中，87 个暂定为 T6–T9 型。研究挑出 38 个尤其值得关注的晚 T 型候选，其中 21 个在文献及自行检索中未发现既往褐矮星报告。与已知天体的拟议关联和这 21 个候选可能具有的新颖性均需验证。研究使用相同的拟合程序，比较已发表的 15 个 Q1 候选可用的 Q1 和 DR1 光谱，并检查了 16 条蓝端与红端棱栅组合光谱。利用 Euclid J_E 波段绝对星等与光谱型的关系，为 316 个可信候选估算测光距离。其中 6 个的名义距离不足 20 秒差距，重点晚 T 型样本约在 24–140 秒差距之间。所有光谱分类和测光距离均为初步结果。研究提供候选星表、光谱及图像图集，方便独立跟进。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.39478v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39478v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：319 个候选的近红外双色图及合成测光对照。">
+        <img src="../assets/previews/figures/2612.39478v1/fig-1-560-b32b05137252.webp" alt="319 个候选的近红外双色图及合成测光对照。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 319 个候选的近红外双色图及合成测光对照。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39478v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：宽场与深场中各暂定光谱亚型的数量。">
+        <img src="../assets/figures/2612.39478v1/fig-2.webp" alt="宽场与深场中各暂定光谱亚型的数量。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 宽场与深场中各暂定光谱亚型的数量。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>做什么</dt><dd>用自动光谱匹配缩小巡天候选范围，再由人检查。这是天体识别的传统方法对照，并非训练新神经网络。</dd></div>
+      <div><dt>改进点</dt><dd>统一拟合两个数据发布版本的光谱，把跨版本重复观测变成可逐个检查的证据。</dd></div>
+      <div><dt>局限</dt><dd>未检索到既往记录并不等于首次发现，候选身份和测光距离仍需独立验证。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.39478v1">arXiv v1</a> · 提交 2026-12-23 16:40:34 UTC · <a href="https://arxiv.org/pdf/2612.39478v1#page=5">Fig. 1 · 第 5 页</a> · <a href="https://arxiv.org/pdf/2612.39478v1#page=5">Fig. 2 · 第 5 页</a> · <a href="https://arxiv.org/pdf/2612.39478v1#page=8">Fig. 3 · 第 8 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://arxiv.org/pdf/2612.39478v1#page=9">Fig. 3 续图 · 第 9 页</a>，两页图版上下拼接</p>
+    </details>
+  </article>
+<article class="paper" id="paper-41c963536227" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✷</span> AI + 天文</span>
+    <h3>用量子机器学习搜寻强引力透镜：图像编码方式研究</h3>
+    <p class="paper-title-en" lang="en">Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings</p>
+    <p class="paper-takeaway">固定分类器后单独更换编码，检验影响强透镜识别的到底是像素还原还是类别可分性。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-41c963536227" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39224v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：增大 MPS 键维度时，编码保真度上升但分类准确率几乎不变。">
+        <img src="../assets/previews/figures/2612.39224v1/fig-3-560-45e8ab84efe9.webp" alt="增大 MPS 键维度时，编码保真度上升但分类准确率几乎不变。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> 增大 MPS 键维度时，编码保真度上升但分类准确率几乎不变。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Farida Farsian<sup>[1]</sup></span> · <span class="credit-item">Francesco Schillirò<sup>[1]</sup></span> · <span class="credit-item">Andrea Bulgarelli<sup>[2]</sup></span> · <span class="credit-item">Carlo Burigana<sup>[3]</sup></span> · <span class="credit-item">Vincenzo Cardone<sup>[4]</sup></span> · <span class="credit-item">Massimo Meneghetti<sup>[2]</sup></span> · <span class="credit-item">Giuseppe Murante<sup>[5]</sup></span> · <span class="credit-item">Nicolò Parmiggiani<sup>[2]</sup></span> · <span class="credit-item">Alessandro Rizzo<sup>[1]</sup></span> · <span class="credit-item">Giuseppe Sarracino<sup>[4]</sup></span> · <span class="credit-item">Roberto Scaramella<sup>[4]</sup></span> · <span class="credit-item">Vincenzo Testa<sup>[4]</sup></span> · <span class="credit-item">Tiziana Trombetti<sup>[3]</sup></span> · <span class="credit-item">Fabio Roberto Vitello<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 意大利国家天体物理研究所（INAF）OACT，卡塔尼亚</span> · <span class="credit-item"><sup>[2]</sup> INAF OAS，博洛尼亚</span> · <span class="credit-item"><sup>[3]</sup> INAF IRA，博洛尼亚</span> · <span class="credit-item"><sup>[4]</sup> INAF OAR，罗马</span> · <span class="credit-item"><sup>[5]</sup> INAF OATs，的里雅斯特</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.39224v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">在 1100 幅模拟切图上比较不同编码。学习特征上的量子分类器测试准确率为 92.7%，Inception 为 92.1%，像素复原越精确未必越容易认出透镜弧。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">On 1,100 simulated cutouts, a quantum classifier on learned features reaches 92.7% test accuracy versus 92.1% for Inception. Better pixel reconstruction need not improve lens recognition.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Quantum machine learning (QML) is frequently proposed for image classification, yet on realistic scientific imagery quantum models rarely match convolutional neural networks (CNNs). This work is, to our knowledge, the first to apply QML to image classification in the field of strong gravitational lens finding which is the binary classification of survey cutouts as lens or non-lens dataset. Because the way a classical image is mapped into a quantum state (the encoding) is the decisive design choice on near-term hardware, we carry out a systematic study of image encodings for this task. Holding a variational quantum classifier (VQC) fixed, we vary only the encoding across five strategies: amplitude encoding, matrix product state (MPS) encoding, raw-pixel principal-component encoding with data re-uploading, a wavelet encoding with supervised coefficient selection, and a quanvolutional layer with integrated encoding, and compare against classical CNN baselines and a quantum transfer-learning model. We find that performance is governed not by how faithfully an encoding reproduces the image, but by whether it exposes class-discriminative structure: high-fidelity reconstructions of the raw pixels classify no better than coarse ones. We introduce a cheap, cross-validated separability probe that ranks encodings without any circuit training and correctly predicts end-to-end behavior; guided by it, a VQC operating on learned features reaches 92.7% test accuracy, matching a strong Inception CNN 92.1% with only 240 trainable quantum parameters. We intend these results, and the public pipeline behind them, as a starting point for quantum lens finding in forthcoming surveys.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">量子机器学习（QML）常被提议用于图像分类，但在逼真的科学图像上，量子模型很少能与卷积神经网络（CNN）匹敌。据我们所知，本工作首次将 QML 应用于强引力透镜搜寻中的图像分类，即把巡天切图二分为透镜或非透镜。由于将经典图像映射成量子态的方式（编码）是近期硬件上的决定性设计选择，我们对该任务的图像编码开展了系统研究。我们固定变分量子分类器（VQC），仅改变编码，比较五种策略：振幅编码、矩阵乘积态（MPS）编码、带数据重上传的原始像素主成分编码、以监督方式选择系数的小波编码，以及集成编码的量子卷积层，并与经典 CNN 基线和量子迁移学习模型比较。我们发现，性能不取决于编码多忠实地重现图像，而取决于能否显露区分类别的结构：原始像素的高保真重建在分类上并不优于粗略重建。我们提出一种成本低、经交叉验证的可分性探针，无需训练电路即可为编码排序，并正确预测端到端表现。在它的指导下，使用学习特征的 VQC 仅有 240 个可训练量子参数，测试准确率达到 92.7%，与强 Inception CNN 的 92.1% 相当。我们希望这些结果及背后的公开流程能成为今后巡天中量子透镜搜寻的起点。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.39224v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39224v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：中心星系旁的微弱弧或环与非透镜样本对照。">
+        <img src="../assets/previews/figures/2612.39224v1/fig-1-560-901ed06f04ea.webp" alt="中心星系旁的微弱弧或环与非透镜样本对照。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 中心星系旁的微弱弧或环与非透镜样本对照。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39224v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：量子、经典与迁移学习分类器的测试准确率。">
+        <img src="../assets/figures/2612.39224v1/fig-2.webp" alt="量子、经典与迁移学习分类器的测试准确率。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 量子、经典与迁移学习分类器的测试准确率。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>训练量子电路前先筛查特征，图 3 直接展示编码保真度和分类准确率的分离。</dd></div>
+      <div><dt>局限</dt><dd>测试只有 165 幅模拟切图，电路也在无噪声条件下模拟；0.6 个百分点的差距仅约一张图，不能证明实机优势。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.39224v1">arXiv v1</a> · 提交 2026-12-23 14:41:44 UTC · <a href="https://arxiv.org/pdf/2612.39224v1#page=3">Fig. 1 · 第 3 页</a> · <a href="https://arxiv.org/pdf/2612.39224v1#page=5">Fig. 2 · 第 5 页</a> · <a href="https://arxiv.org/pdf/2612.39224v1#page=5">Fig. 3 · 第 5 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </details>
+  </article>
+<article class="paper" id="paper-07d9a3941afc" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✷</span> AI + 天文</span>
+    <h3>超越标注者一致性：结合局部裁剪细化与校准的三类网络集成分割太阳暗条</h3>
+    <p class="paper-title-en" lang="en">Beyond Annotator Agreement: A Calibrated Three-Family Ensemble with Crop Refinement for Solar Filaments</p>
+    <p class="paper-takeaway">从全日面图中识别细长且分叉的暗条，再单独修整每个候选轮廓。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-07d9a3941afc" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39455v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：按 PQ 第 90、50、10 百分位对照人工轮廓与预测结果。">
+        <img src="../assets/previews/figures/2612.39455v1/fig-2-560-0ebc57def282.webp" alt="按 PQ 第 90、50、10 百分位对照人工轮廓与预测结果。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 按 PQ 第 90、50、10 百分位对照人工轮廓与预测结果。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Vedran Hrabar</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">萨格勒布大学电气工程与计算学院</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.39455v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">在 GONG Hα 图像上先找暗条再局部重绘。1154 条标注记录的折外全景质量为 0.4668，公开榜为 0.40。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">A proposal-and-refinement pipeline segments solar filaments in GONG Hα images, reaching 0.4668 out-of-fold panoptic quality on 1,154 annotation records and 0.40 on the public leaderboard.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">This report describes the third-place solution to the Solar Filament Segmentation Challenge 2026, an IEEE BigData Cup competition on automatic segmentation of solar filaments in GONG H-alpha observations. On the training labels, one annotator scored against another reaches a Panoptic Quality (PQ) of only 0.34. Post-processing is calibrated on pooled out-of-fold maps, apart from one cut set by leaderboard probes, and each change is compared against a matching control. In the $\texttt{final}$ variant, four networks from three encoder families (ResNet34, MiT-B2 and HRNet-W32, the last also at twice the input resolution) produce a probability map. A crop refiner then redraws and scores every proposal, and barbs are grown from the observation without labels. The variant reaches an out-of-fold PQ of 0.4668 over 1154 annotation records and 0.40 on the public leaderboard. Four released variants span 0.4508 to 0.4668 PQ at 1.2 to 10.8s per observation.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">本报告介绍 2026 年太阳暗条分割挑战赛的第三名方案。该 IEEE BigData Cup 竞赛针对 GONG Hα 观测中的太阳暗条自动分割。在训练标签上，用一名标注者的结果对照另一名标注者，全景质量（PQ）仅为 0.34。除一个分界值由排行榜试探确定外，后处理均在汇总的折外图上校准，每项改变都与匹配的对照比较。最终版本使用来自三个编码器家族的四个网络生成概率图，分别为 ResNet34、MiT-B2 和 HRNet-W32，后者还以两倍输入分辨率运行。随后，局部裁剪细化器重新勾画每个候选并评分，再从观测中无标签地生长出暗条侧枝。该版本在 1154 条标注记录上的折外 PQ 达 0.4668，公开排行榜上为 0.40。发布的四个版本 PQ 在 0.4508 至 0.4668 之间，每次观测耗时 1.2 至 10.8 秒。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.39455v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.39455v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：四路网络、候选生成、局部重绘与侧枝处理的顺序。">
+        <img src="../assets/previews/figures/2612.39455v1/fig-1-560-ddb73d2b312f.webp" alt="四路网络、候选生成、局部重绘与侧枝处理的顺序。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 四路网络、候选生成、局部重绘与侧枝处理的顺序。</figcaption>
+    </figure></div></div>
+    <p class="figure-note">v1 仅有 Fig. 1–2，未列 Fig. 3。<a href="https://arxiv.org/pdf/2612.39455v1#page=4">核对论文原文</a></p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>先合并多尺度概率图，再在裁剪区域重描边界；按观测得分分位数展示成功与失败情形。</dd></div>
+      <div><dt>局限</dt><dd>标注者之间本就有较大差异，且一个阈值参考了公开榜，折外分数不能代替独立盲测。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.39455v1">arXiv v1</a> · 提交 2026-12-23 16:25:38 UTC · <a href="https://arxiv.org/pdf/2612.39455v1#page=2">Fig. 1 · 第 2 页</a> · <a href="https://arxiv.org/pdf/2612.39455v1#page=4">Fig. 2 · 第 4 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="highlights" id="highlights" tabindex="-1" aria-labelledby="highlights-title">
+      <div class="section-banner">
+        <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
+        <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
+      <img src="../assets/previews/topics/highlights-360-97257b5d3a2e.webp" srcset="../assets/previews/topics/highlights-360-97257b5d3a2e.webp 360w, ../assets/previews/topics/highlights-720-97257b5d3a2e.webp 720w, ../assets/previews/topics/highlights-960-97257b5d3a2e.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+
+      <article class="paper" id="paper-5012061b8dcc" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">✿</span> 主流文章</span>
+    <h3>控制信号迟到也能用：通过推测相机条件与迟到校正实现低延迟视频世界模型</h3>
+    <p class="paper-title-en" lang="en">Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction</p>
+    <p class="paper-takeaway">让交互视频更快响应视角改变，把等待控制信号的时间用于提前生成。</p>
+    <button type="button" class="save-button" data-save="2026-12-25.html#paper-5012061b8dcc" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38546v1/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：同一左转指令发出后，第几步能看到相应潜帧。">
+        <img src="../assets/previews/figures/2612.38546v1/fig-1-560-ce54d775d8ae.webp" alt="同一左转指令发出后，第几步能看到相应潜帧。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> 同一左转指令发出后，第几步能看到相应潜帧。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Haolin Lu<sup>[1,2]</sup></span> · <span class="credit-item">Yanni Zhang<sup>[2]</sup></span> · <span class="credit-item">Jinxu Xiang<sup>[2]</sup></span> · <span class="credit-item">Hanlei Guo<sup>[2]</sup></span> · <span class="credit-item">Haodong Li<sup>[1]</sup></span> · <span class="credit-item">Alan Zhao<sup>[2]</sup></span> · <span class="credit-item">Ran Zhang<sup>[2]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 加利福尼亚大学（署名页未细分校区）</span> · <span class="credit-item"><sup>[2]</sup> 腾讯</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2612.38546v1#page=1">核对 v1 署名页</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">预测镜头控制，先去噪后校正。单卡上两种流水线的输入到潜帧响应分别加速 1.65 倍和 6.01 倍，帧率略降。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Starting denoising with predicted controls and correcting later gives 1.65× and 6.01× input-to-latent speedups on one GPU, with slightly lower frame rates.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Recent video world models can generate realistic videos at real-time frame rates. However, high throughput does not necessarily mean low response latency. We reveal that existing generation pipelines introduce substantial input-waiting latency beyond the cost of denoising itself. To address this, we propose a latency-hiding approach that begins denoising with predicted camera controls and corrects intermediate latents as actual inputs arrive. Specifically, we combine infinite-homography warping with modified DMD post-training to enable joint camera correction and denoising. Our method integrates with both Self-Forcing and Rolling-Forcing, achieving $1.65\times$ and $6.01\times$ input-to-latent latency speedups on an single GPU, respectively, with only $5.6\%$ and $4.9\%$ lower FPS while maintaining comparable camera accuracy and visual quality.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">近期视频世界模型已经可以实时帧率生成逼真视频。然而，高吞吐量不一定意味着低响应延迟。我们揭示，除去噪本身的成本外，现有生成流水线还会引入可观的输入等待延迟。为此，我们提出一种隐藏延迟的方法：先用预测的相机控制开始去噪，实际输入到达后再修正中间潜变量。具体而言，我们把无穷远单应变换与修改后的 DMD 后训练结合，使相机校正和去噪能共同进行。该方法可同时接入 Self-Forcing 和 Rolling-Forcing。在单个 GPU 上，两者从输入到潜帧的响应分别加速 1.65 倍和 6.01 倍，帧率分别仅下降 5.6% 和 4.9%，同时保持相近的相机精度和视觉质量。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2612.38546v1" target="_blank" rel="noopener">arXiv v1 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38546v1/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：自回归分块生成时等待输入造成的延迟。">
+        <img src="../assets/figures/2612.38546v1/fig-2.webp" alt="自回归分块生成时等待输入造成的延迟。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 自回归分块生成时等待输入造成的延迟。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2612.38546v1/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：Self-Forcing 在去噪的不同阶段收到相机控制信号。">
+        <img src="../assets/previews/figures/2612.38546v1/fig-3-560-3ac1ffa5a52d.webp" alt="Self-Forcing 在去噪的不同阶段收到相机控制信号。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> Self-Forcing 在去噪的不同阶段收到相机控制信号。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>用同一条转向轨迹比较控制信号进入系统到对应潜帧产生的时间，区别于只测每秒生成多少帧。</dd></div>
+      <div><dt>局限</dt><dd>终点是潜帧，还未涵盖解码、传输和显示；不能直接把加速倍数当作用户端延迟改善。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2612.38546v1">arXiv v1</a> · 提交 2026-12-23 08:17:02 UTC · <a href="https://arxiv.org/pdf/2612.38546v1#page=1">Fig. 1 · 第 1 页</a> · <a href="https://arxiv.org/pdf/2612.38546v1#page=2">Fig. 2 · 第 2 页</a> · <a href="https://arxiv.org/pdf/2612.38546v1#page=2">Fig. 3 · 第 2 页</a> · 图面节选自作者 PDF，裁切转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="sources" id="sources" tabindex="-1" aria-labelledby="sources-title">
+      <div class="section-plain">
+        <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
+
+      </div>
+      <p><a href="https://info.arxiv.org/help/availability.html">arXiv 公告日程与假日</a> · <a href="https://info.arxiv.org/help/api/">官方元数据 API</a></p>
+<p><a href="https://arxiv.org/list/cs.CV/2026-12?show=2000">cs.CV 月度列表</a> · <a href="https://arxiv.org/list/astro-ph/2026-12?show=2000">astro-ph 月度列表</a> · <a href="https://arxiv.org/list/eess.IV/2026-12?show=2000">eess.IV 月度列表</a> · <a href="https://arxiv.org/list/cs.AI/2026-12?show=2000">cs.AI 月度列表</a> · <a href="https://arxiv.org/list/cs.LG/2026-12?show=2000">cs.LG 月度列表</a> · <a href="https://arxiv.org/list/cs.RO/2026-12?show=2000">cs.RO 月度列表</a> · <a href="https://arxiv.org/list/cs.CL/2026-12?show=2000">cs.CL 月度列表</a> · <a href="https://arxiv.org/list/cs.IR/2026-12?show=2000">cs.IR 月度列表</a> · <a href="https://arxiv.org/list/astro-ph.IM/2026-12?show=2000">astro-ph.IM 月度列表</a> · <a href="https://arxiv.org/list/astro-ph.GA/2026-12?show=2000">astro-ph.GA 月度列表</a> · <a href="https://arxiv.org/list/astro-ph.CO/2026-12?show=2000">astro-ph.CO 月度列表</a> · <a href="https://arxiv.org/list/astro-ph.EP/2026-12?show=2000">astro-ph.EP 月度列表</a> · <a href="https://arxiv.org/list/astro-ph.HE/2026-12?show=2000">astro-ph.HE 月度列表</a> · <a href="https://arxiv.org/list/astro-ph.SR/2026-12?show=2000">astro-ph.SR 月度列表</a> · <a href="https://arxiv.org/list/eess.SP/2026-12?show=2000">eess.SP 月度列表</a> · <a href="https://arxiv.org/list/q-bio/2026-12?show=2000">q-bio 月度列表</a> · <a href="https://arxiv.org/list/cs.MM/2026-12?show=2000">cs.MM 月度列表</a> · <a href="https://arxiv.org/list/stat.AP/2026-12?show=2000">stat.AP 月度列表</a> · <a href="https://arxiv.org/list/physics.app-ph/2026-12?show=2000">physics.app-ph 月度列表</a></p>
+
+    </section>
+        <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-24.html">← 上一期 2026-12-24</a></nav>
+      </div>
+    </div><p class="save-notice" role="status"></p><nav class="end-tools"><a href="../library.html?saved=1">我的待读</a><a href="../library.html">跨期检索</a></nav><script src="../library.js?v=b5a0721915f8" defer></script><script src="../reading.js?v=8ed7a2238955" defer></script></main>
+  <footer class="wrap footer">
+    <span>arXiv 日报 · 日期按北京时间记录</span>
+  </footer>
+  <script src="../reader-ui.js?v=51381b4547d8" defer></script>
+  <script src="../applause.js?v=3c4f3ecb93db" defer></script>
+  <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=6c51c5b6065f" defer></script>
+  <dialog class="figure-modal" aria-label="论文原图">
+    <form method="dialog"><button value="close" aria-label="关闭原图" autofocus>×</button></form>
+    <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+    <div class="gallery-controls"><button type="button" data-prev aria-label="上一张">←</button><span class="figure-position" aria-live="polite"></span><button type="button" data-next aria-label="下一张">→</button></div>
+    <a class="figure-open" target="_blank" rel="noopener">在新标签页打开原图 ↗</a>
+  </dialog><script src="../gallery.js?v=5c3702077051" defer></script>
+</body>
+</html>
