@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf5fa">
+  <title>2026-12-26 · arXiv 周报</title>
+  <script>try{const p=localStorage.getItem('arxiv-day:theme');document.documentElement.dataset.theme=(p==='dark'||p==='light')?p:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <link rel="stylesheet" href="../styles.css?v=9832f2436718">
+</head>
+<body>
+  <canvas class="particle-background" aria-hidden="true" hidden></canvas>
+  <canvas class="particle-sparkles" aria-hidden="true" hidden></canvas>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✦</span> arXiv 日报</a>
+      <div class="masthead-actions">
+        <a class="quiet-link" href="../index.html#archive">日期归档 ↗</a>
+        <details class="reader-settings" hidden><summary aria-label="阅读设置">设置</summary><div class="settings-panel"><label>阅读外观<select class="theme-choice"><option value="system">跟随系统</option><option value="light">日间</option><option value="dark">夜间</option></select></label><button type="button" class="particle-toggle" aria-pressed="true" hidden>动态效果</button></div></details>
+        <div class="like-widget">
+          <button type="button" class="like-button" aria-label="为日报点赞" title="点赞 +1" hidden>
+            <span class="like-heart" aria-hidden="true">♥</span><span>点赞</span><span class="like-count">—</span>
+          </button>
+          <span class="like-status" role="status"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <header class="weekly-cover"><div class="weekly-copy"><p class="weekly-label">本期周报</p>
+    <h1>2026-12-26 · arXiv 周报</h1><p>工作日归档 2026-12-21 — 2026-12-25</p>
+    </div><img class="weekly-art" src="../assets/previews/topics/ai-astronomy-720-11eb358222a1.webp" srcset="../assets/previews/topics/ai-astronomy-360-11eb358222a1.webp 360w, ../assets/previews/topics/ai-astronomy-720-11eb358222a1.webp 720w, ../assets/previews/topics/ai-astronomy-960-11eb358222a1.webp 960w" sizes="(max-width: 640px) 100vw, 42vw" width="960" height="640" decoding="async" alt=""></header>
+    <div class="weekly-routes comic-routes"><section><h2>AI + 天文：从识别天体到检验物理推断</h2><ol><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">1</span><div class="comic-frame"><h3 class="frame-question">亮点是行星状星云吗？</h3><span class="meta">2026-12-21 · AI + 天文</span><a class="frame-link" href="2026-12-21.html#paper-72ab0cbdc1ae">从哈勃图像中用深度学习找到 M33 的两颗明亮行星状星云</a><p>先看 M33 图 3 的发射线比值，再看长缝光谱如何确认候选。把检测器的排序和独立观测给出的分类分开。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">2</span><div class="comic-frame"><h3 class="frame-question">发现新成员后，怎样判断它属于哪个家族？</h3><span class="meta">2026-12-21 · AI + 天文</span><a class="frame-link" href="2026-12-21.html#paper-ca8a702daa87">用人工神经网络判定主带内侧低反照率小行星的家族归属</a><p>把星云的光谱确认换成小行星的颜色和反照率。对照图 1 和图 3，留意哪些证据已经用于训练，不能简单当成独立验证。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">3</span><div class="comic-frame"><h3 class="frame-question">模拟图像反推出的黑洞自旋有多准？</h3><span class="meta">2026-12-21 · AI + 天文</span><a class="frame-link" href="2026-12-21.html#paper-4d83e9d4ca22">用 E(2) 等变可转向卷积网络从图像推断黑洞自旋与倾角</a><p>上一站用观测属性识别家族，这里用已知参数合成影像。对照图 1 和图 3，区分给定吸积盘模型的预测误差与更换模型后的误差。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">4</span><div class="comic-frame"><h3 class="frame-question">平均误差下降，每个参数都受益吗？</h3><span class="meta">2026-12-21 · AI + 天文</span><a class="frame-link" href="2026-12-21.html#paper-fac76ab4a4d7">谱线强度映射的模拟推断：从汇总统计到整幅场分析</a><p>同样用模拟图做验证，这次比较整张图与统计量。看图 3 的 σ₈ 和 Ωₘ，再检查后验是否校准。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">5</span><div class="comic-frame"><h3 class="frame-question">如果目标是整张暗物质场，而非几个参数呢？</h3><span class="meta">2026-12-22 · AI + 天文</span><a class="frame-link" href="2026-12-22.html#paper-bc85c6e480c0">从星系点云数据概率重建宇宙场</a><p>上一站比较参数的后验，这里从稀疏星系坐标反推整张初始场。对照图 2 的重新演化和图 3 的单点分布，想想后者能否发现空间错位。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">6</span><div class="comic-frame"><h3 class="frame-question">输入星表在找峰时已经漏掉了多少源？</h3><span class="meta">2026-12-22 · AI + 天文</span><a class="frame-link" href="2026-12-22.html#paper-b49620505e63">Roman 空间望远镜模拟数据中的暂现源探测：机器学习方法比较</a><p>从星表反推物理量之前，先看一个选择效应的实例。对照 Roman 图 2 和图 3：提高候选分类精度，能否救回没被找峰器报出的暗源？</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">7</span><div class="comic-frame"><h3 class="frame-question">从模拟注入换到真实巡天，哪些弧会被漏掉？</h3><span class="meta">2026-12-23 · AI + 天文</span><a class="frame-link" href="2026-12-23.html#paper-b9ab2e86d49c">Roman 空间望远镜调试期图像中的星系尺度强引力透镜候选体</a><p>上一站知道注入了多少个点源，这次只能用独立天区交叉核对。看图 1 的 A 级候选，再查 COSMOS 里 20 个可见透镜特征的目标找回了几个。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">8</span><div class="comic-frame"><h3 class="frame-question">模拟图像应保留哪些真实的形态差异？</h3><span class="meta">2026-12-24 · AI + 天文</span><a class="frame-link" href="2026-12-24.html#paper-54b689aa4713">用条件生成对抗网络为 Roman 空间望远镜联合预测 Hα 发射线图与连续谱图</a><p>上一站往实拍星系中加入模拟透镜弧做筛选。这次同时生成发射线和连续谱图。看图 2 的同条件样本，再看图 3 的物理量，区分视觉多样性与参数保真。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">9</span><div class="comic-frame"><h3 class="frame-question">给星系分组后，哪些光谱差异会被平均掉？</h3><span class="meta">2026-12-24 · AI + 天文</span><a class="frame-link" href="2026-12-24.html#paper-92021f706bb3">ASTRAS：用改进的叠加技术重新审视天文光谱分析</a><p>接着上一站的形态多样性问题，换成光谱叠加。比较图 2 的组内样本数和图 3 的物理量离散度，检查等样本量是否也意味着相似的恒星形成史。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">10</span><div class="comic-frame"><h3 class="frame-question">光谱叠加之外，单个候选能经得起复查吗？</h3><span class="meta">2026-12-25 · AI + 天文</span><a class="frame-link" href="2026-12-25.html#paper-4a56b6ecdf64">在 Euclid DR1-Foundation 中搜寻晚型褐矮星：首次快速数据发布研究的后续工作</a><p>上一站按性质分组后叠加光谱以提高信噪比，这一站把每个目标单独拿出来。对照图 3 的两次观测，看看为何自动匹配之后还要人工复查。</p></div></li><li data-topic="ai-astronomy"><span class="frame-index" aria-hidden="true">11</span><div class="comic-frame"><h3 class="frame-question">观测中间断了一段，参数区间还可信吗？</h3><span class="meta">2026-12-25 · AI + 天文</span><a class="frame-link" href="2026-12-25.html#paper-45b6fe5a4584">GFMPFE：从有缺口的空间探测器模拟数据推断超大质量黑洞双星参数</a><p>上一站有两次观测可供互查，这一站改用已知真值的模拟事件检验覆盖率。先读图 2，找出并合时段受到保护的部分，再判断结论适用于哪些缺口。</p></div></li></ol></section><section><h2>遥感影像：有限像素该用在哪里？</h2><ol><li data-topic="reconstruction"><span class="frame-index" aria-hidden="true">1</span><div class="comic-frame"><h3 class="frame-question">放大后，屋顶的边线落对了吗？</h3><span class="meta">2026-12-21 · 超分重建</span><a class="frame-link" href="2026-12-21.html#paper-59193320d7fa">用细节先验引导潜空间扩散，实现遥感影像连续倍率超分</a><p>先看图 1 屋顶边缘的差分残差，再到图 2 追踪同一先验进入两个分支的路径。</p></div></li><li data-topic="reconstruction"><span class="frame-index" aria-hidden="true">2</span><div class="comic-frame"><h3 class="frame-question">多一幅全色影像，哪些尺度需要融合？</h3><span class="meta">2026-12-21 · 超分重建</span><a class="frame-link" href="2026-12-21.html#paper-87c715cf473c">SC-KAN：选择性注入跨模态信息的全色锐化网络</a><p>与上一站从单幅图预测细节对比，这次有实测空间信息。图 2 和图 3 展示为何在粗层注入条件、细层保留卷积。</p></div></li><li data-topic="detection-tracking"><span class="frame-index" aria-hidden="true">3</span><div class="comic-frame"><h3 class="frame-question">视频里怎样把计算留给运动目标？</h3><span class="meta">2026-12-21 · 目标检测和追踪</span><a class="frame-link" href="2026-12-21.html#paper-6ed23d1955e8">SGNet：先扫描再凝视，高效检测卫星视频中的运动目标</a><p>从图像网格的尺度分配转到视频的区域选择。沿图 3 追踪扫描后留下的区域，思考目标在第一步被筛掉时会发生什么。</p></div></li><li data-topic="detection-tracking"><span class="frame-index" aria-hidden="true">4</span><div class="comic-frame"><h3 class="frame-question">模型没找到，还是数据集根本没标？</h3><span class="meta">2026-12-22 · 目标检测和追踪</span><a class="frame-link" href="2026-12-22.html#paper-d9d7f5541f9b">Geo-DINO：用一致性处理遥感开放词汇旋转检测中的漏标</a><p>前一步关注哪些区域被筛掉，这一步检查保留下来的目标是否被当成背景。沿 Geo-DINO 图 3 区分跨层暂停负监督和跨轮补框。</p></div></li><li data-topic="detection-tracking"><span class="frame-index" aria-hidden="true">5</span><div class="comic-frame"><h3 class="frame-question">目标在变换位置，怎样判断同一块区域仍有信号？</h3><span class="meta">2026-12-23 · 目标检测和追踪</span><a class="frame-link" href="2026-12-23.html#paper-c43612c8f277">哪种线索不随运动方向改变？事件相机微小目标检测的共享时序建模</a><p>上一站用跨层一致性补遥感漏标，这次改看跨时间的一致性。对照图 1 和图 2，判断无人机每次触发不同像素时，多大的邻域才不会把背景也算进来。</p></div></li><li data-topic="detection-tracking"><span class="frame-index" aria-hidden="true">6</span><div class="comic-frame"><h3 class="frame-question">画面中明明有车，评测为什么没算？</h3><span class="meta">2026-12-24 · 目标检测和追踪</span><a class="frame-link" href="2026-12-24.html#paper-54780fd44289">FoVDet3D：无需预设三维输出区域的无人机多相机三维目标检测</a><p>上一站看无人机怎样跨越像素，这次换到无人机视角。先在图 1 找到标注范围外的车，再看图 2 如何摆脱固定三维边界，分清输出限制与缺标。</p></div></li><li data-topic="reconstruction"><span class="frame-index" aria-hidden="true">7</span><div class="comic-frame"><h3 class="frame-question">去掉雾之后，图上的地物更容易识别了吗？</h3><span class="meta">2026-12-25 · 超分重建</span><a class="frame-link" href="2026-12-25.html#paper-47d235de5859">DCSTD：以退化为条件，蒸馏跨尺度变化进行遥感图像去雾</a><p>上一站关注无人机的标注范围，这次检查一个更早的环节：输入是否看得清。对照图 2、3 的浓雾和薄雾，再查表 1，区分像素误差、感知质量和仍需单独测试的检测效果。</p></div></li></ol></section></div>
+    <nav class="week-days" aria-label="本周日报">本周日报 <a href="2026-12-21.html">12-21</a><a href="2026-12-22.html">12-22</a><a href="2026-12-23.html">12-23</a><a href="2026-12-24.html">12-24</a><a href="2026-12-25.html">12-25</a></nav>
+    <div class="issue-layout">
+      <nav class="issue-nav" aria-label="本期目录">
+        <span class="eyebrow">本期目录</span>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="section-menu" hidden><span>本期栏目</span><b></b><span aria-hidden="true">▾</span></button>
+        <ul id="section-menu"><li><a data-topic="reconstruction" href="#reconstruction"><span aria-hidden="true">✦</span><b>超分重建</b><small>周回顾</small></a></li><li><a data-topic="detection-tracking" href="#detection-tracking"><span aria-hidden="true">◎</span><b>目标检测和追踪</b><small>周回顾</small></a></li><li><a data-topic="agents" href="#agents"><span aria-hidden="true">◇</span><b>智能体</b><small>周回顾</small></a></li><li><a data-topic="large-models" href="#large-models"><span aria-hidden="true">✧</span><b>大模型</b><small>周回顾</small></a></li><li><a data-topic="reinforcement-learning" href="#reinforcement-learning"><span aria-hidden="true">↻</span><b>强化学习（RL）</b><small>周回顾</small></a></li><li><a data-topic="food-ai" href="#food-ai"><span aria-hidden="true">◉</span><b>食品 + AI</b><small>周回顾</small></a></li><li><a data-topic="ai-astronomy" href="#ai-astronomy"><span aria-hidden="true">✷</span><b>AI + 天文</b><small>周回顾</small></a></li><li><a data-topic="highlights" href="#highlights"><span aria-hidden="true">✿</span><b>主流文章</b><small>周回顾</small></a></li><li><a data-topic="classics" href="#classics"><span aria-hidden="true">☾</span><b>经典文章</b><small>1 篇</small></a></li><li><a data-topic="conference" href="#conference"><span aria-hidden="true">☆</span><b>顶会 Oral / Best Paper</b><small>1 篇</small></a></li><li><a data-topic="sources" href="#sources"><span aria-hidden="true">↗</span><b>来源</b></a></li></ul>
+      </nav>
+      <div class="issue-content">
+        <details class="brief"><summary>本期导读与收录范围</summary><p><strong>本周范围</strong> 北京时间 2026-12-21（周一）至 2026-12-25（周五），实际覆盖 5 天。五期日报依次收录 23、23、23、23、22 篇。按 arXiv 编号合并版本并核对英文题名，共 114 篇独立论文，均为日报新作，日报回读 0 篇。</p>
+<p><strong>栏目覆盖</strong> 超分重建 16 篇、目标检测和追踪 19 篇、智能体 15 篇、大模型 15 篇、强化学习（RL） 15 篇、食品 + AI 5 篇、AI + 天文 24 篇、主流文章 5 篇。</p>
+<p><strong>本期回读</strong> 周六新作 0 篇，周刊回读 2 篇：经典论文 FlashAttention 和 ICCV 2021 最佳论文 Swin Transformer。下文提到的工作日论文均计入原日报，不重复计数。</p>
+<p><strong>本周先读</strong> 在模拟图像里放进 2,231 个暂现源，第一步找峰就漏掉了约四分之一。此后即使分类器判断全对，也找不回这些源。沿天文路线看漏检怎样影响物理推断，沿遥感路线看哪些目标连标注都没得到。做开放式研究任务的读者，也可以直接读强化学习栏：题面没有提出的要求，能不能拿来扣分？</p></details>
+        <div class="reading-mode" role="group" aria-label="整期阅读模式" hidden><span>阅读模式</span><button type="button" data-depth="skim" aria-pressed="true">速览</button><button type="button" data-depth="deep" aria-pressed="false">精读</button><a class="saved-nav" href="../library.html?saved=1">我的待读 ↗</a></div>
+
+    <section class="issue-section" data-topic="reconstruction" id="reconstruction" tabindex="-1" aria-labelledby="reconstruction-title">
+      <div class="section-banner">
+        <h2 id="reconstruction-title"><span class="section-icon" aria-hidden="true">✦</span>超分重建</h2>
+        <div class="section-art art-motion" data-character="reconstruction" aria-hidden="true">
+      <img src="../assets/previews/topics/reconstruction-360-1399aa3e1b86.webp" srcset="../assets/previews/topics/reconstruction-360-1399aa3e1b86.webp 360w, ../assets/previews/topics/reconstruction-720-1399aa3e1b86.webp 720w, ../assets/previews/topics/reconstruction-960-1399aa3e1b86.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>放大后的屋顶，边线还在原地吗？</strong> <a href="2026-12-21.html#paper-59193320d7fa">HFPLD</a>让同一份细节预测同时引导潜空间扩散和最终重建。AID 数据集上放大 8 倍时，相对 LDCSR，感知距离 LPIPS 从 0.408 降到 0.359。<a href="2026-12-21.html#paper-87c715cf473c">SC-KAN</a>多了一幅实测全色图，可以按波段控制注入的空间细节。在三组卫星数据上，把样条模块集中在低分辨率交互和通道校准，比各尺度都替换卷积更有效。</p>
+<p>两组结果不能直接排高下：前者要防止生成看似合理却错位的边缘，后者要防止两幅输入配准不准造成颜色错位。<a href="2026-12-23.html#paper-3a89e65a5708">盲超分评测</a>还发现，同一套 Urban100 换一种下采样实现，PSNR 与 LPIPS 的比较就会改变。复现实验时，可以先锁定退化流程，再对照地物边界偏差和逐波段误差。</p>
+
+    </section>
+
+    <section class="issue-section" data-topic="detection-tracking" id="detection-tracking" tabindex="-1" aria-labelledby="detection-tracking-title">
+      <div class="section-banner">
+        <h2 id="detection-tracking-title"><span class="section-icon" aria-hidden="true">◎</span>目标检测和追踪</h2>
+        <div class="section-art art-motion" data-character="detection-tracking" aria-hidden="true">
+      <img src="../assets/previews/topics/detection-tracking-360-76d0dd743532.webp" srcset="../assets/previews/topics/detection-tracking-360-76d0dd743532.webp 360w, ../assets/previews/topics/detection-tracking-720-76d0dd743532.webp 720w, ../assets/previews/topics/detection-tracking-960-76d0dd743532.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>跟丢一秒，档案会错多久？</strong> <a href="2026-12-25.html#paper-04e146b4ccde">QIRTrack</a>图 3 里，第 1377 帧的跟踪框跳到岸边的小狗身上。它把定位质量和身份判断分开，先检查是否需要语义核验，再决定是否更新历史。在 LaSOT 的固定高置信漂移事件中，ARTrackV2-B256 的错误帧减少 18.22%，这个降幅只针对已选出的漂移事件。</p>
+<p><a href="2026-12-22.html#paper-344b8cde2caa">牛群长期跟踪</a>把纠错推迟到档案层：每三分钟重新识别一次，允许暂时不给轨迹命名。五个测试日中，持续超过一分钟的两次错标都被标记待查。样本只有四头牛、一台相机。若<a href="2026-12-25.html#paper-3cc7cccc7fe0">可见光和热红外同时中断</a>，甚至连核验画面都没有；此时可像 CoastWM 那样短时外推运动，但急转后仍需重新锁定。建议把跟错几帧、何时找回和是否写错档案分别记录。</p>
+
+    </section>
+
+    <section class="issue-section" data-topic="agents" id="agents" tabindex="-1" aria-labelledby="agents-title">
+      <div class="section-banner">
+        <h2 id="agents-title"><span class="section-icon" aria-hidden="true">◇</span>智能体</h2>
+        <div class="section-art art-motion" data-character="agents" aria-hidden="true">
+      <img src="../assets/previews/topics/agents-360-01c6047d9ae7.webp" srcset="../assets/previews/topics/agents-360-01c6047d9ae7.webp 360w, ../assets/previews/topics/agents-720-01c6047d9ae7.webp 720w, ../assets/previews/topics/agents-960-01c6047d9ae7.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>忘掉一个来源，是否也要删掉结论？</strong> <a href="2026-12-21.html#paper-5bfd5b69675b">双来源撤回实验</a>在十种情境中构造 40 个案例。撤回其中一个来源后，Graphiti 有时仍保留已撤回内容，Mem0 则会丢掉仍有其他依据的信息。<a href="2026-12-23.html#paper-8aca5b1f9a60">AgentForgetBench</a>进一步发现，即使删除策略不变，把删除单位从事实换成消息或一组记录，也可能改变策略排名。</p>
+<p><a href="2026-12-25.html#paper-985a99ec42c9">SMASH</a>把执行日志中的工具调用串成依赖关系，分开决定哪些旧证据可以读、哪些动作还允许写入。受控重规划中，给定正确依赖时，不安全写入从 25/48 降至 0/48；自动提取依赖时仍有 11–14/48 次。测试记忆系统时，可以让同一条更正触发两次检查：旧说法还会不会被引用，旧流程还会不会被执行。</p>
+
+    </section>
+
+    <section class="issue-section" data-topic="large-models" id="large-models" tabindex="-1" aria-labelledby="large-models-title">
+      <div class="section-banner">
+        <h2 id="large-models-title"><span class="section-icon" aria-hidden="true">✧</span>大模型</h2>
+        <div class="section-art art-motion" data-character="large-models" aria-hidden="true">
+      <img src="../assets/previews/topics/large-models-360-15b0b13e3403.webp" srcset="../assets/previews/topics/large-models-360-15b0b13e3403.webp 360w, ../assets/previews/topics/large-models-720-15b0b13e3403.webp 720w, ../assets/previews/topics/large-models-960-15b0b13e3403.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>缓存有限，先决定留多少，再决定留什么。</strong> <a href="2026-12-25.html#paper-b7adae89ab3b">ATP</a>根据预填充时的注意力集中度和相邻层稳定性决定每层用量。在 50% 的容量上限下，实际只留约 25% 的 KV 缓存，Qwen3-30B-A3B 在 128K RULER 上的准确率下降 0.25 个百分点。<a href="2026-12-24.html#paper-ced31599449f">BridgeChain</a>则固定保留数量，换回问题本身没直接提到的中间证据。16K 五跳实体召回平均提高 9.66 个百分点，代价是首词延迟增加 3.30%。</p>
+<p>文档改动后，留下来的内容也可能过时。<a href="2026-12-25.html#paper-702469f1a4aa">EPCR</a>先修正位置，再沿编辑影响到、回答又会读取的窗口重算。在 MQuAKE 上，更新速度为完整重算的 4.4–6.6 倍，回答平均一致率为 94%。这个数字衡量复用是否忠实于重算；即使二者给出同一个错误答案，也会计为一致。</p>
+
+    </section>
+
+    <section class="issue-section" data-topic="reinforcement-learning" id="reinforcement-learning" tabindex="-1" aria-labelledby="reinforcement-learning-title">
+      <div class="section-banner">
+        <h2 id="reinforcement-learning-title"><span class="section-icon" aria-hidden="true">↻</span>强化学习（RL）</h2>
+        <div class="section-art art-motion" data-character="reinforcement-learning" aria-hidden="true">
+      <img src="../assets/previews/topics/reinforcement-learning-360-1aab76c4dce6.webp" srcset="../assets/previews/topics/reinforcement-learning-360-1aab76c4dce6.webp 360w, ../assets/previews/topics/reinforcement-learning-720-1aab76c4dce6.webp 720w, ../assets/previews/topics/reinforcement-learning-960-1aab76c4dce6.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>给开放题增加难度，能不能只改评分表？</strong> <a href="2026-12-21.html#paper-95a10748d5d6">代码奖励实验</a>每题仍只用三个测试，优先选能区分候选程序的用例。pass@1 从 9.5% 升到 11.0%，pass@20 却只变动 0.4 个百分点。对同一条约束重复打分，未必提供新的训练信号。</p>
+<p><a href="2026-12-25.html#paper-b68fe3ec4175">深度研究智能体实验</a>遇到的是另一种同分：模型已经掌握旧任务。作者从检索轨迹中找出尚未使用的相关证据，同步更新题面和评分细则。Qwen3-8B 在六个数据集上均超过监督微调，训练比只改评分表更稳定。这种方式仍受原检索范围限制。做开放式天文题时，可要求每个评分项都指向题面中的一句要求，并记录可复核的观测或计算结果；超出原题的探索性发现另列。</p>
+
+    </section>
+
+    <section class="issue-section" data-topic="food-ai" id="food-ai" tabindex="-1" aria-labelledby="food-ai-title">
+      <div class="section-banner">
+        <h2 id="food-ai-title"><span class="section-icon" aria-hidden="true">◉</span>食品 + AI</h2>
+        <div class="section-art art-motion" data-character="food-ai" aria-hidden="true">
+      <img src="../assets/previews/topics/food-ai-360-71f39f20768c.webp" srcset="../assets/previews/topics/food-ai-360-71f39f20768c.webp 360w, ../assets/previews/topics/food-ai-720-71f39f20768c.webp 720w, ../assets/previews/topics/food-ai-960-71f39f20768c.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>6.4 万张图，能算多少个独立样本？</strong> <a href="2026-12-24.html#paper-3fffba38012a">MuSFF</a>的图像来自 100 个芒果。模型融合八个波段的相位与纹理特征，按果实划分训练集和测试集，重复十次，平均准确率和 F1 均为 95.45%。这里识别的是同一品种的催熟方式，不能据此推断残留物浓度。</p>
+<p><a href="2026-12-22.html#paper-f453512c4df0">苹果硬度预测</a>换了一个划分单位：每种测试条件重复测量 180 次，独立测试条件仍只有五种。仅凭训练集选中的普通最小二乘回归，测试平均绝对误差为 0.1373 kg；看到测试结果后才知道岭回归可达到 0.1166 kg。要评估跨仓库泛化，应先锁定选模规则，再留出整批未见过的储藏环境。</p>
+<p><a href="2026-12-23.html#paper-e559b1ec511f">Potato-Glow</a>补上了生产线最关心的代价：颜色异常召回率为 0.855，精确率却只有 0.343。若把每个报警都当成剔除指令，约三分之二被剔除的样本会是误报。</p>
+
+    </section>
+
+    <section class="issue-section" data-topic="ai-astronomy" id="ai-astronomy" tabindex="-1" aria-labelledby="ai-astronomy-title">
+      <div class="section-banner">
+        <h2 id="ai-astronomy-title"><span class="section-icon" aria-hidden="true">✷</span>AI + 天文</h2>
+        <div class="section-art art-motion" data-character="ai-astronomy" aria-hidden="true">
+      <img src="../assets/previews/topics/ai-astronomy-360-11eb358222a1.webp" srcset="../assets/previews/topics/ai-astronomy-360-11eb358222a1.webp 360w, ../assets/previews/topics/ai-astronomy-720-11eb358222a1.webp 720w, ../assets/previews/topics/ai-astronomy-960-11eb358222a1.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>从发现到确认，分母换了几次？</strong> 在<a href="2026-12-22.html#paper-b49620505e63">Roman 暂现源模拟</a>中，注入的 2,231 个源有 74.5% 通过找峰。后续分类器只能在这些候选上工作。换到<a href="2026-12-23.html#paper-b9ab2e86d49c">Roman 调试期强透镜搜寻</a>，模型给约 92 万个星系排序，人工检查后留下 728 个候选，其中 34 个为 A 级。独立核查 COSMOS 天区时，20 个能看见透镜特征的已知对象只找回了 10 个。两项研究的任务和分母不同，不能直接拿这两个比例给模型排名。</p>
+<p>要看确认需要什么证据，回到<a href="2026-12-21.html#paper-72ab0cbdc1ae">M33 行星状星云</a>。在 M31 上训练的检测器提出候选，长缝光谱在 M33 的速度处测到双电离氧双线，两颗源的 [O III]/Hβ 都超过 11。这个结果支持两颗源的身份，却不回答还有多少颗被漏掉。<a href="2026-12-25.html#paper-4a56b6ecdf64">Euclid 褐矮星搜寻</a>也明确把 21 个查不到既往报告的目标保留为待验证候选。</p>
+<p><strong>到了参数推断，平均误差也会隐藏分歧。</strong> <a href="2026-12-21.html#paper-fac76ab4a4d7">LIMference</a>在 8,000 张模拟 [C II] 强度图上比较整图和汇总统计。整图 ResNet 使后验均值的平均绝对误差下降 36%，σ₈ 的误差减半，Ωₘ 却仍是组合统计量略优，斜率参数也有校准偏差。<a href="2026-12-25.html#paper-45b6fe5a4584">引力波缺口实验</a>则用 1,000 个模拟事件逐项检验 11 个参数的后验覆盖率。读图 2 时要注意，并合时段受到保护，结论不能直接用于最强信号也恰好缺失的情况。</p>
+
+    </section>
+
+    <section class="issue-section" data-topic="highlights" id="highlights" tabindex="-1" aria-labelledby="highlights-title">
+      <div class="section-banner">
+        <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">✿</span>主流文章</h2>
+        <div class="section-art art-motion" data-character="highlights" aria-hidden="true">
+      <img src="../assets/previews/topics/highlights-360-97257b5d3a2e.webp" srcset="../assets/previews/topics/highlights-360-97257b5d3a2e.webp 360w, ../assets/previews/topics/highlights-720-97257b5d3a2e.webp 720w, ../assets/previews/topics/highlights-960-97257b5d3a2e.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>每秒生成得快，转动镜头就会立即响应吗？</strong> <a href="2026-12-22.html#paper-0d57b2a19468">FlowState</a>在两轮更新间只保留当前位移，六类解码器的跨轮状态缩到原来的 1/33 至 1/65。这个比例不包括特征提取等环节，也不是整机加速倍数。</p>
+<p><a href="2026-12-25.html#paper-5012061b8dcc">低延迟视频世界模型</a>直接测量控制输入到对应潜帧出现的时间。模型先按预测镜头去噪，真实控制到达后再纠正。单卡上 Self-Forcing 和 Rolling-Forcing 分别加速 1.65 倍和 6.01 倍，帧率反而下降 5.6% 和 4.9%。如果关心用户手感，还须把潜帧解码、网络传输和显示时间加回来。</p>
+
+    </section>
+
+    <section class="issue-section" data-topic="classics" id="classics" tabindex="-1" aria-labelledby="classics-title">
+      <div class="section-banner">
+        <h2 id="classics-title"><span class="section-icon" aria-hidden="true">☾</span>经典文章</h2>
+        <div class="section-art art-motion" data-character="classics" aria-hidden="true">
+      <img src="../assets/previews/topics/classics-360-ccf454c7e13c.webp" srcset="../assets/previews/topics/classics-360-ccf454c7e13c.webp 360w, ../assets/previews/topics/classics-720-ccf454c7e13c.webp 720w, ../assets/previews/topics/classics-960-ccf454c7e13c.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>本周对读</strong> <a href="2026-12-23.html#paper-51f05848ef16">StrideKV</a>让一整批请求每两步才从 CPU 检索一次 KV，其他步骤复用 GPU 上的工作集。在 60K–244K 上下文中，A100 上的解码吞吐比 ShadowKV 高 34.4%–66.0%。回看 FlashAttention 图 1，数据搬运发生在另一处：GPU 的高带宽显存与片上存储之间。一个改变检索频率，一个改变精确注意力的计算顺序。两者的加速比不能相乘，尤其要先区分同步批量解码和训练。</p>
+      <article class="paper" id="paper-edadbde98b08" tabindex="-1">
+    <div class="paper-overview"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">☾</span> 经典文章</span>
+    <h3>FlashAttention：减少显存读写的快速、节省内存的精确注意力</h3>
+    <p class="paper-title-en" lang="en">FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness</p>
+    <p class="paper-takeaway">不改变稠密注意力的数学结果，减少为保存和重新读取中间矩阵而花费的时间。</p>
+    <button type="button" class="save-button" data-save="2026-12-26.html#paper-edadbde98b08" aria-pressed="false" hidden>＋ 加入待读</button></div></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Tri Dao<sup>[1]</sup></span> · <span class="credit-item">Daniel Y. Fu<sup>[1]</sup></span> · <span class="credit-item">Stefano Ermon<sup>[1]</sup></span> · <span class="credit-item">Atri Rudra<sup>[2]</sup></span> · <span class="credit-item">Christopher Ré<sup>[1]</sup></span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item"><sup>[1]</sup> 斯坦福大学计算机科学系</span> · <span class="credit-item"><sup>[2]</sup> 纽约州立大学布法罗分校计算机科学与工程系</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2205.14135v2#page=1">v2 论文首页及署名脚注</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">FlashAttention 把注意力分块计算，避免把完整分数矩阵写入显存。论文在序列长度 1K 的 GPT-2 训练中报告 3 倍加速。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">FlashAttention tiles exact attention to avoid writing the full score matrix to GPU memory. The paper reports a 3× speedup for GPT-2 training at sequence length 1K.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">Transformers are slow and memory-hungry on long sequences, since the time and memory complexity of self-attention are quadratic in sequence length. Approximate attention methods have attempted to address this problem by trading off model quality to reduce the compute complexity, but often do not achieve wall-clock speedup. We argue that a missing principle is making attention algorithms IO-aware -- accounting for reads and writes between levels of GPU memory. We propose FlashAttention, an IO-aware exact attention algorithm that uses tiling to reduce the number of memory reads/writes between GPU high bandwidth memory (HBM) and GPU on-chip SRAM. We analyze the IO complexity of FlashAttention, showing that it requires fewer HBM accesses than standard attention, and is optimal for a range of SRAM sizes. We also extend FlashAttention to block-sparse attention, yielding an approximate attention algorithm that is faster than any existing approximate attention method. FlashAttention trains Transformers faster than existing baselines: 15% end-to-end wall-clock speedup on BERT-large (seq. length 512) compared to the MLPerf 1.1 training speed record, 3$\times$ speedup on GPT-2 (seq. length 1K), and 2.4$\times$ speedup on long-range arena (seq. length 1K-4K). FlashAttention and block-sparse FlashAttention enable longer context in Transformers, yielding higher quality models (0.7 better perplexity on GPT-2 and 6.4 points of lift on long-document classification) and entirely new capabilities: the first Transformers to achieve better-than-chance performance on the Path-X challenge (seq. length 16K, 61.4% accuracy) and Path-256 (seq. length 64K, 63.1% accuracy).</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">由于自注意力的时间和内存复杂度均随序列长度呈二次增长，Transformer 处理长序列时速度慢、内存需求大。近似注意力方法尝试牺牲部分模型质量来降低计算复杂度，却往往未能缩短实际运行时间。我们认为，缺失的一项原则是让注意力算法感知输入输出开销，即把 GPU 不同存储层级间的读写纳入考虑。我们提出 FlashAttention，一种感知输入输出开销的精确注意力算法，采用分块方式减少 GPU 高带宽显存（HBM）与 GPU 片上静态随机存取存储器（SRAM）之间的读写次数。我们分析了 FlashAttention 的输入输出复杂度，表明它对 HBM 的访问少于标准注意力，并且在一定的 SRAM 容量范围内达到最优。我们还将 FlashAttention 扩展到块稀疏注意力，得到一种比当时已有的近似注意力方法都快的近似算法。FlashAttention 训练 Transformer 的速度超过已有基线：在 BERT-large（序列长度 512）上，相比 MLPerf 1.1 训练速度纪录，端到端实际运行速度提高 15%；在 GPT-2（序列长度 1K）上加速 3 倍，在 Long Range Arena（序列长度 1K–4K）上加速 2.4 倍。FlashAttention 和块稀疏 FlashAttention 使 Transformer 能使用更长上下文，从而提高模型质量（GPT-2 困惑度改善 0.7，长文档分类提高 6.4 分），还带来了全新的能力：首次有 Transformer 在 Path-X 挑战（序列长度 16K，准确率 61.4%）与 Path-256（序列长度 64K，准确率 63.1%）上取得高于随机猜测的表现。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2205.14135v2" target="_blank" rel="noopener">arXiv v2 官方摘要 ↗</a></details>
+
+    <p class="figure-note">本页不转载图版，点图号查看 v2 论文原页：<a href="https://arxiv.org/pdf/2205.14135v2#page=2">Fig. 1 · 第 2 页</a> 存储层级、分块读写顺序与 GPT-2 注意力耗时分解。 <a href="https://arxiv.org/pdf/2205.14135v2#page=6">Fig. 2 · 第 6 页</a> A100 上读写量与实际耗时的关系，以及块稀疏版本的加速。 <a href="https://arxiv.org/pdf/2205.14135v2#page=9">Fig. 3 · 第 9 页</a> 随序列长度增加，前向加反向耗时与注意力内存占用如何变化。</p>
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>在片上分块处理查询、键和值，边计算边更新归一化统计量。反向传播时重算部分中间量，用额外计算换取更少的显存访问。</dd></div>
+      <div><dt>局限</dt><dd>精确稠密版本仍需计算所有位置对；降低显存读写没有消除二次算术量。块稀疏扩展属于近似方案，两者的结果要分开看。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2205.14135v2">arXiv v2</a> · 版本更新 2022-06-23 UTC · <a href="https://arxiv.org/pdf/2205.14135v2">论文原文</a></p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="conference" id="conference" tabindex="-1" aria-labelledby="conference-title">
+      <div class="section-banner">
+        <h2 id="conference-title"><span class="section-icon" aria-hidden="true">☆</span>顶会 Oral / Best Paper</h2>
+        <div class="section-art art-motion" data-character="conference" aria-hidden="true">
+      <img src="../assets/previews/topics/conference-360-c42c2376ade1.webp" srcset="../assets/previews/topics/conference-360-c42c2376ade1.webp 360w, ../assets/previews/topics/conference-720-c42c2376ade1.webp 720w, ../assets/previews/topics/conference-960-c42c2376ade1.webp 960w" sizes="(max-width: 848px) 54vw, (max-width: 155rem) 48vw, 75rem" width="960" height="640" alt="" loading="lazy" decoding="async">
+    </div>
+      </div>
+      <p><strong>本周对读</strong> Swin Transformer 获 <a href="https://www.thecvf.com/?page_id=413#ICCVBest">ICCV 2021 最佳论文奖（Marr Prize）</a>。本周的 <a href="2026-12-22.html#paper-9b5bed98c255">FAHA-SR</a> 直接用 Swin 块提取局部细节，再让线性注意力处理远处结构。在五套 4 倍超分测试集上，相对 MambaIRv2-light，参数减少 24.81%，平均 PSNR 提高 0.07 dB。看图 2 时，先圈出隔着旧窗口边界的两块纹理，再判断它们在哪一层能直接交换信息。这个对照也解释了为什么超分模型还要另外设计全局分支。</p>
+      <article class="paper" id="paper-068d2fb70e89" tabindex="-1">
+    <div class="paper-overview illustrated"><div class="paper-copy">
+    <span class="topic-tag"><span aria-hidden="true">☆</span> 顶会 Oral / Best Paper</span>
+    <h3>Swin Transformer：使用移位窗口的层次化视觉 Transformer（ICCV 2021 最佳论文）</h3>
+    <p class="paper-title-en" lang="en">Swin Transformer: Hierarchical Vision Transformer using Shifted Windows</p>
+    <p class="paper-takeaway">为分类、检测和分割提供同一个多尺度骨干，避免每一层都在整幅高分辨率图像上做全局注意力。</p>
+    <button type="button" class="save-button" data-save="2026-12-26.html#paper-068d2fb70e89" aria-pressed="false" hidden>＋ 加入待读</button></div>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2103.14030v2/fig-2.webp" data-figure="2" aria-label="放大 Fig. 2：左边的规则窗口移位后，原来分属不同窗口的图块可在下一层直接交互。">
+        <img src="../assets/previews/figures/2103.14030v2/fig-2-560-570723556b88.webp" alt="左边的规则窗口移位后，原来分属不同窗口的图块可在下一层直接交互。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 2</span> 左边的规则窗口移位后，原来分属不同窗口的图块可在下一层直接交互。</figcaption>
+    </figure></div>
+
+    <details class="paper-detail"><summary><span class="when-closed">展开精读</span><span class="when-open">收起精读</span></summary>
+    <div class="paper-credits"><dl><div><dt>作者</dt><dd><span class="credit-item">Ze Liu</span> · <span class="credit-item">Yutong Lin</span> · <span class="credit-item">Yue Cao</span> · <span class="credit-item">Han Hu</span> · <span class="credit-item">Yixuan Wei</span> · <span class="credit-item">Zheng Zhang</span> · <span class="credit-item">Stephen Lin</span> · <span class="credit-item">Baining Guo</span></dd></div><div><dt>署名单位</dt><dd><span class="credit-item">微软亚洲研究院（Microsoft Research Asia）。首页脚注注明 Ze Liu、Yutong Lin、Yixuan Wei 为研究院实习生。</span></dd></div></dl><p><a href="https://arxiv.org/pdf/2103.14030v2#page=1">v2 论文首页及署名脚注</a></p></div>
+    <div class="abstract-grid">
+      <section class="paper-abstract"><h4>中文简读</h4><p lang="zh-CN">Swin Transformer 交替使用规则窗口和移位窗口，在局部计算中建立跨窗口联系。论文在 COCO test-dev 上报告框 AP 58.7、掩码 AP 51.1。</p></section>
+      <section class="paper-abstract"><h4>英文简读</h4><p lang="en">Swin Transformer alternates regular and shifted local windows to connect neighboring regions. It reports 58.7 box AP and 51.1 mask AP on COCO test-dev.</p></section>
+    </div>
+    <details class="full-abstract" data-mode="both"><summary><span>完整摘要</span><small>英文原文 · 中文全译</small></summary>
+    <div class="abstract-modes" role="group" aria-label="摘要阅读语言" hidden><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="both" aria-pressed="true">中英对照</button></div>
+    <div class="abstract-grid full-abstract-grid"><section class="paper-abstract" data-text="en"><h4>英文原文</h4><p lang="en">This paper presents a new vision Transformer, called Swin Transformer, that capably serves as a general-purpose backbone for computer vision. Challenges in adapting Transformer from language to vision arise from differences between the two domains, such as large variations in the scale of visual entities and the high resolution of pixels in images compared to words in text. To address these differences, we propose a hierarchical Transformer whose representation is computed with \textbf{S}hifted \textbf{win}dows. The shifted windowing scheme brings greater efficiency by limiting self-attention computation to non-overlapping local windows while also allowing for cross-window connection. This hierarchical architecture has the flexibility to model at various scales and has linear computational complexity with respect to image size. These qualities of Swin Transformer make it compatible with a broad range of vision tasks, including image classification (87.3 top-1 accuracy on ImageNet-1K) and dense prediction tasks such as object detection (58.7 box AP and 51.1 mask AP on COCO test-dev) and semantic segmentation (53.5 mIoU on ADE20K val). Its performance surpasses the previous state-of-the-art by a large margin of +2.7 box AP and +2.6 mask AP on COCO, and +3.2 mIoU on ADE20K, demonstrating the potential of Transformer-based models as vision backbones. The hierarchical design and the shifted window approach also prove beneficial for all-MLP architectures. The code and models are publicly available at~\url{https://github.com/microsoft/Swin-Transformer}.</p></section><section class="paper-abstract" data-text="zh"><h4>中文全译</h4><p lang="zh-CN">本文提出一种新的视觉 Transformer，称为 Swin Transformer，它能够胜任计算机视觉的通用骨干网络。将 Transformer 从语言迁移到视觉所面临的挑战源于两个领域之间的差异，例如视觉实体的尺度变化很大，图像像素相较于文本中的词具有很高的分辨率。为应对这些差异，我们提出一种通过移位窗口计算表示的层次化 Transformer。移位窗口方案将自注意力计算限制在互不重叠的局部窗口内，从而提高效率，同时允许窗口之间建立联系。这种层次架构可以灵活地在多种尺度上建模，计算复杂度随图像像素数线性增长。凭借这些特性，Swin Transformer 能适应广泛的视觉任务，包括图像分类（在 ImageNet-1K 上的 Top-1 准确率为 87.3%），以及目标检测（在 COCO test-dev 上的框 AP 为 58.7、掩码 AP 为 51.1）和语义分割（在 ADE20K 验证集上的 mIoU 为 53.5）等密集预测任务。相比此前最先进的结果，它在 COCO 上的框 AP 和掩码 AP 分别提高 2.7 和 2.6，在 ADE20K 上的 mIoU 提高 3.2，展示出基于 Transformer 的模型作为视觉骨干的潜力。层次化设计与移位窗口方法也被证明有益于全多层感知机架构。代码和模型已公开，见 https://github.com/microsoft/Swin-Transformer。</p></section></div>
+    <a class="abstract-source" href="https://arxiv.org/abs/2103.14030v2" target="_blank" rel="noopener">arXiv v2 官方摘要 ↗</a></details>
+    <div class="paper-gallery"><h4>更多论文原图 <small>点击放大</small></h4><div class="figure-grid">
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2103.14030v2/fig-1.webp" data-figure="1" aria-label="放大 Fig. 1：Swin 逐级合并图块形成多尺度特征，右边的 ViT 保持单一网格尺度。">
+        <img src="../assets/previews/figures/2103.14030v2/fig-1-560-d24a1239592a.webp" alt="Swin 逐级合并图块形成多尺度特征，右边的 ViT 保持单一网格尺度。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 1</span> Swin 逐级合并图块形成多尺度特征，右边的 ViT 保持单一网格尺度。</figcaption>
+    </figure>
+    <figure class="paper-figure">
+      <a class="figure-preview" href="../assets/figures/2103.14030v2/fig-3.webp" data-figure="3" aria-label="放大 Fig. 3：Swin-T 的四个阶段，以及规则窗口和移位窗口注意力交替出现的两个连续模块。">
+        <img src="../assets/previews/figures/2103.14030v2/fig-3-560-1372a124d7af.webp" alt="Swin-T 的四个阶段，以及规则窗口和移位窗口注意力交替出现的两个连续模块。" loading="lazy" decoding="async">
+        <span class="figure-zoom" aria-hidden="true">↗</span>
+      </a>
+      <figcaption><span class="fig-number">Fig. 3</span> Swin-T 的四个阶段，以及规则窗口和移位窗口注意力交替出现的两个连续模块。</figcaption>
+    </figure></div></div>
+
+    <dl class="paper-analysis">
+      <div><dt>改进点</dt><dd>在相邻层交替改变窗口边界，让原本分开的图块在下一层共同计算注意力；再逐级合并图块，形成可供密集预测使用的多尺度特征。</dd></div>
+      <div><dt>局限</dt><dd>固定窗口大小时计算量随像素数线性增长，但相距很远的区域仍需多层传递信息。分类与检测分数也不能直接预测超分重建的细节保真度。</dd></div>
+    </dl>
+
+    <p class="paper-sources"><strong>来源</strong> <a href="https://arxiv.org/abs/2103.14030v2">arXiv v2</a> · 版本更新 2021-08-17 UTC · <a href="https://arxiv.org/pdf/2103.14030v2#page=1">Fig. 1 · 第 1 页</a> · <a href="https://arxiv.org/pdf/2103.14030v2#page=2">Fig. 2 · 第 2 页</a> · <a href="https://arxiv.org/pdf/2103.14030v2#page=4">Fig. 3 · 第 4 页</a> · 原图裁自作者 PDF 并转为 WebP · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://www.thecvf.com/?page_id=413#ICCVBest">CVF 官方获奖名录</a></p>
+    </details>
+  </article>
+    </section>
+
+    <section class="issue-section" data-topic="sources" id="sources" tabindex="-1" aria-labelledby="sources-title">
+      <div class="section-plain">
+        <h2 id="sources-title"><span class="section-icon" aria-hidden="true">↗</span>来源</h2>
+
+      </div>
+      <p>按北京时间归档的五期日报原稿统计，归档日期不是论文的 UTC 提交日。实验条件、原图和署名可由各篇链接查阅。</p>
+<p><a href="2026-12-21.html">12 月 21 日日报</a> · <a href="2026-12-22.html">12 月 22 日日报</a> · <a href="2026-12-23.html">12 月 23 日日报</a> · <a href="2026-12-24.html">12 月 24 日日报</a> · <a href="2026-12-25.html">12 月 25 日日报</a></p>
+
+    </section>
+        <nav class="adjacent" aria-label="相邻期刊"><a href="2026-12-25.html">← 上一期 2026-12-25</a></nav>
+      </div>
+    </div><p class="save-notice" role="status"></p><nav class="end-tools"><a href="../library.html?saved=1">我的待读</a><a href="../library.html">跨期检索</a></nav><script src="../library.js?v=b5a0721915f8" defer></script><script src="../reading.js?v=8ed7a2238955" defer></script></main>
+  <footer class="wrap footer">
+    <span>arXiv 日报 · 日期按北京时间记录</span>
+  </footer>
+  <script src="../reader-ui.js?v=51381b4547d8" defer></script>
+  <script src="../applause.js?v=3c4f3ecb93db" defer></script>
+  <script src="../effects.js?v=1b3ebe65b2f7" data-portrait="../portrait.js?v=6c51c5b6065f" defer></script>
+  <dialog class="figure-modal" aria-label="论文原图">
+    <form method="dialog"><button value="close" aria-label="关闭原图" autofocus>×</button></form>
+    <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+    <div class="gallery-controls"><button type="button" data-prev aria-label="上一张">←</button><span class="figure-position" aria-live="polite"></span><button type="button" data-next aria-label="下一张">→</button></div>
+    <a class="figure-open" target="_blank" rel="noopener">在新标签页打开原图 ↗</a>
+  </dialog><script src="../gallery.js?v=5c3702077051" defer></script>
+</body>
+</html>
